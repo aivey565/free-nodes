@@ -239,31 +239,6 @@ proxies:
       Host: fexzoo.net
   name: POOL-25-瑞典-Stockholm
   fingerprint: firefox
-- network: ws
-  port: 443
-  server: 60.248.219.53
-  servername: ty986gfazs.cainiaohub.xyz
-  tls: true
-  type: vless
-  uuid: c1c04450-bf71-4049-ad0c-9cf6d94d9f1f
-  ws-opts:
-    headers:
-      Host: ty986gfazs.cainiaohub.xyz
-    path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
-  name: POOL-26-台湾-Tianzhong
-  fingerprint: chrome
-- type: vless
-  server: free.fugui.lol
-  port: 47396
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-  network: tcp
-  tls: true
-  servername: swdist.apple.com
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  name: POOL-27-台湾-Taipei
-  fingerprint: chrome
 - password: 487be461-690d-480a-a59d-f46b10524e11
   port: 57180
   server: turn.gosthk.site
@@ -271,7 +246,38 @@ proxies:
   sni: turn.gosthk.site
   type: anytls
   udp: true
-  name: POOL-28-台湾-Ershui
+  name: POOL-26-台湾-Ershui
+- cipher: 2022-blake3-aes-128-gcm
+  password: qryl6xVLkWXZlqD7CccpQw==
+  port: 10002
+  server: 103.238.140.162
+  type: ss
+  udp: true
+  name: POOL-27-中国-Shanghai
+- type: vless
+  server: free.fugui.lol
+  port: 51283
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+  network: tcp
+  tls: true
+  servername: swdist.apple.com
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  name: POOL-28-台湾-Taipei
+  fingerprint: ios
+- type: vless
+  server: free.fugui.lol
+  port: 19482
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+  network: tcp
+  tls: true
+  servername: swdist.apple.com
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  name: POOL-29-台湾-Taipei
+  fingerprint: ios
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -303,9 +309,10 @@ proxy-groups:
   - POOL-23-台湾-Yuanlin
   - POOL-24-中国-Fuzhou
   - POOL-25-瑞典-Stockholm
-  - POOL-26-台湾-Tianzhong
-  - POOL-27-台湾-Taipei
-  - POOL-28-台湾-Ershui
+  - POOL-26-台湾-Ershui
+  - POOL-27-中国-Shanghai
+  - POOL-28-台湾-Taipei
+  - POOL-29-台湾-Taipei
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -334,9 +341,10 @@ proxy-groups:
   - POOL-23-台湾-Yuanlin
   - POOL-24-中国-Fuzhou
   - POOL-25-瑞典-Stockholm
-  - POOL-26-台湾-Tianzhong
-  - POOL-27-台湾-Taipei
-  - POOL-28-台湾-Ershui
+  - POOL-26-台湾-Ershui
+  - POOL-27-中国-Shanghai
+  - POOL-28-台湾-Taipei
+  - POOL-29-台湾-Taipei
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
