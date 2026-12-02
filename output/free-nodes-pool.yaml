@@ -42,14 +42,6 @@ proxies:
   udp: true
   name: POOL-05-美国-Columbia
   fingerprint: chrome
-- password: None
-  port: 31343
-  server: 120.232.204.58
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: POOL-06-中国-Guangzhou
-  fingerprint: chrome
 - password: 0324fbc29561
   port: 443
   server: sdf65h46wr.df6h451rh.xin
@@ -58,30 +50,8 @@ proxies:
   sni: images.ctfassets.net
   tls: true
   type: anytls
-  name: POOL-07-台湾-Erlin
+  name: POOL-06-台湾-Erlin
   fingerprint: chrome
-- network: ws
-  port: 443
-  server: 89.128.206.51
-  servername: cj1-e06.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  ws-opts:
-    headers:
-      Host: cj1-e06.pages.dev
-    path: /?ed=2560
-  name: POOL-08-西班牙-Badalona
-  fingerprint: random
-- password: b0a3f86d-9db9-42df-9f4a-bf2de45a091c
-  port: 443
-  server: theme.lovehk.xyz
-  skip-cert-verify: true
-  sni: theme.lovehk.xyz
-  type: anytls
-  udp: true
-  name: POOL-09-香港-Hong Kong
 - password: 1010cbba-c467-45cd-87f3-a583871f6c1a
   port: 443
   server: signal.lovehk.xyz
@@ -89,7 +59,7 @@ proxies:
   sni: signal.lovehk.xyz
   type: anytls
   udp: true
-  name: POOL-10-香港-Hong Kong
+  name: POOL-07-香港-Hong Kong
 - password: 2902c46c8493
   port: 443
   server: rtifgjdr.df6h451rh.xin
@@ -97,7 +67,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-  name: POOL-11-台湾-Yuanlin
+  name: POOL-08-台湾-Yuanlin
 - client-fingerprint: chrome
   password: 2902c46c8493
   port: 443
@@ -106,26 +76,26 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-  name: POOL-12-香港-Hong Kong
+  name: POOL-09-香港-Hong Kong
 - password: ppyefe3k
   port: 62000
   server: 23.230.200.176
   skip-cert-verify: true
   type: socks5
   username: u1f0cijj
-  name: POOL-13-美国-Santa Clara
+  name: POOL-10-美国-Santa Clara
 - port: 1080
   server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
-  name: POOL-14-韩国-Suwon
+  name: POOL-11-韩国-Suwon
 - password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls
-  name: POOL-15-台湾-Yuanlin
+  name: POOL-12-台湾-Yuanlin
 - fingerprint: ''
   password: 0324fbc29561
   port: 443
@@ -135,7 +105,7 @@ proxies:
   type: anytls
   udp: true
   username: 0324fbc29561
-  name: POOL-16-台湾-Yuanlin
+  name: POOL-13-台湾-Yuanlin
 - client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -144,7 +114,7 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-  name: POOL-17-香港-Hong Kong
+  name: POOL-14-香港-Hong Kong
 - client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
@@ -153,22 +123,14 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-  name: POOL-18-台湾-Yuanlin
-- password: 487be461-690d-480a-a59d-f46b10524e11
-  port: 57180
-  server: turn.gosthk.site
-  skip-cert-verify: true
-  sni: turn.gosthk.site
-  type: anytls
-  udp: true
-  name: POOL-19-台湾-Ershui
+  name: POOL-15-台湾-Yuanlin
 - cipher: 2022-blake3-aes-128-gcm
   password: qryl6xVLkWXZlqD7CccpQw==
   port: 10002
   server: 103.238.140.162
   type: ss
   udp: true
-  name: POOL-20-中国-Shanghai
+  name: POOL-16-中国-Shanghai
 - type: vless
   server: free.fugui.lol
   port: 51283
@@ -179,7 +141,7 @@ proxies:
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
     short-id: fa514b83
-  name: POOL-21-台湾-Taipei
+  name: POOL-17-台湾-Taipei
   fingerprint: ios
 - type: vless
   server: free.fugui.lol
@@ -191,7 +153,7 @@ proxies:
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
     short-id: fa514b83
-  name: POOL-22-台湾-Taipei
+  name: POOL-18-台湾-Taipei
   fingerprint: ios
 - password: 1fe082ef-9dce-4481-ae92-fbd53cf2f679
   port: 57180
@@ -200,11 +162,11 @@ proxies:
   sni: media.gosthk.site
   type: anytls
   udp: true
-  name: POOL-23-台湾-Yuanlin
+  name: POOL-19-台湾-Yuanlin
 - type: socks5
   server: 23.230.200.250
   port: 62000
-  name: POOL-24-美国-Santa Clara
+  name: POOL-20-美国-Santa Clara
 - network: ws
   port: 443
   server: 60.248.219.53
@@ -216,8 +178,24 @@ proxies:
     headers:
       Host: ty986gfazs.cainiaohub.xyz
     path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
-  name: POOL-25-台湾-Tianzhong
+  name: POOL-21-台湾-Tianzhong
   fingerprint: chrome
+- password: alvin9999.com
+  port: 34567
+  server: 42.200.231.107
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
+  name: POOL-22-香港-Tsuen Wan
+- password: alvin9999.com
+  port: 34567
+  server: quick.634570.xyz
+  skip-cert-verify: false
+  sni: quick.634570.xyz
+  tls: false
+  type: hysteria2
+  name: POOL-23-香港-Fanling
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -229,26 +207,24 @@ proxy-groups:
   - POOL-03-美国-Naperville
   - POOL-04-法国-Vénissieux
   - POOL-05-美国-Columbia
-  - POOL-06-中国-Guangzhou
-  - POOL-07-台湾-Erlin
-  - POOL-08-西班牙-Badalona
+  - POOL-06-台湾-Erlin
+  - POOL-07-香港-Hong Kong
+  - POOL-08-台湾-Yuanlin
   - POOL-09-香港-Hong Kong
-  - POOL-10-香港-Hong Kong
-  - POOL-11-台湾-Yuanlin
-  - POOL-12-香港-Hong Kong
-  - POOL-13-美国-Santa Clara
-  - POOL-14-韩国-Suwon
+  - POOL-10-美国-Santa Clara
+  - POOL-11-韩国-Suwon
+  - POOL-12-台湾-Yuanlin
+  - POOL-13-台湾-Yuanlin
+  - POOL-14-香港-Hong Kong
   - POOL-15-台湾-Yuanlin
-  - POOL-16-台湾-Yuanlin
-  - POOL-17-香港-Hong Kong
-  - POOL-18-台湾-Yuanlin
-  - POOL-19-台湾-Ershui
-  - POOL-20-中国-Shanghai
-  - POOL-21-台湾-Taipei
-  - POOL-22-台湾-Taipei
-  - POOL-23-台湾-Yuanlin
-  - POOL-24-美国-Santa Clara
-  - POOL-25-台湾-Tianzhong
+  - POOL-16-中国-Shanghai
+  - POOL-17-台湾-Taipei
+  - POOL-18-台湾-Taipei
+  - POOL-19-台湾-Yuanlin
+  - POOL-20-美国-Santa Clara
+  - POOL-21-台湾-Tianzhong
+  - POOL-22-香港-Tsuen Wan
+  - POOL-23-香港-Fanling
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -257,26 +233,24 @@ proxy-groups:
   - POOL-03-美国-Naperville
   - POOL-04-法国-Vénissieux
   - POOL-05-美国-Columbia
-  - POOL-06-中国-Guangzhou
-  - POOL-07-台湾-Erlin
-  - POOL-08-西班牙-Badalona
+  - POOL-06-台湾-Erlin
+  - POOL-07-香港-Hong Kong
+  - POOL-08-台湾-Yuanlin
   - POOL-09-香港-Hong Kong
-  - POOL-10-香港-Hong Kong
-  - POOL-11-台湾-Yuanlin
-  - POOL-12-香港-Hong Kong
-  - POOL-13-美国-Santa Clara
-  - POOL-14-韩国-Suwon
+  - POOL-10-美国-Santa Clara
+  - POOL-11-韩国-Suwon
+  - POOL-12-台湾-Yuanlin
+  - POOL-13-台湾-Yuanlin
+  - POOL-14-香港-Hong Kong
   - POOL-15-台湾-Yuanlin
-  - POOL-16-台湾-Yuanlin
-  - POOL-17-香港-Hong Kong
-  - POOL-18-台湾-Yuanlin
-  - POOL-19-台湾-Ershui
-  - POOL-20-中国-Shanghai
-  - POOL-21-台湾-Taipei
-  - POOL-22-台湾-Taipei
-  - POOL-23-台湾-Yuanlin
-  - POOL-24-美国-Santa Clara
-  - POOL-25-台湾-Tianzhong
+  - POOL-16-中国-Shanghai
+  - POOL-17-台湾-Taipei
+  - POOL-18-台湾-Taipei
+  - POOL-19-台湾-Yuanlin
+  - POOL-20-美国-Santa Clara
+  - POOL-21-台湾-Tianzhong
+  - POOL-22-香港-Tsuen Wan
+  - POOL-23-香港-Fanling
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
