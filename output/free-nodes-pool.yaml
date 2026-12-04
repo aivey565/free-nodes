@@ -124,37 +124,6 @@ proxies:
   type: anytls
   udp: true
   name: POOL-15-台湾-Yuanlin
-- cipher: 2022-blake3-aes-128-gcm
-  password: qryl6xVLkWXZlqD7CccpQw==
-  port: 10002
-  server: 103.238.140.162
-  type: ss
-  udp: true
-  name: POOL-16-中国-Shanghai
-- type: vless
-  server: free.fugui.lol
-  port: 51283
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-  network: tcp
-  tls: true
-  servername: swdist.apple.com
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  name: POOL-17-台湾-Taipei
-  fingerprint: ios
-- type: vless
-  server: free.fugui.lol
-  port: 19482
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-  network: tcp
-  tls: true
-  servername: swdist.apple.com
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  name: POOL-18-台湾-Taipei
-  fingerprint: ios
 - password: 1fe082ef-9dce-4481-ae92-fbd53cf2f679
   port: 57180
   server: media.gosthk.site
@@ -162,11 +131,11 @@ proxies:
   sni: media.gosthk.site
   type: anytls
   udp: true
-  name: POOL-19-台湾-Yuanlin
+  name: POOL-16-台湾-Yuanlin
 - type: socks5
   server: 23.230.200.250
   port: 62000
-  name: POOL-20-美国-Santa Clara
+  name: POOL-17-美国-Santa Clara
 - network: ws
   port: 443
   server: 60.248.219.53
@@ -178,7 +147,7 @@ proxies:
     headers:
       Host: ty986gfazs.cainiaohub.xyz
     path: /81574b6b-c9d7-44a0-b83d-dad56e8cb530
-  name: POOL-21-台湾-Tianzhong
+  name: POOL-18-台湾-Tianzhong
   fingerprint: chrome
 - password: alvin9999.com
   port: 34567
@@ -187,7 +156,7 @@ proxies:
   sni: quick.634570.xyz
   tls: false
   type: hysteria2
-  name: POOL-22-香港-Tsuen Wan
+  name: POOL-19-香港-Tsuen Wan
 - password: alvin9999.com
   port: 34567
   server: quick.634570.xyz
@@ -195,7 +164,14 @@ proxies:
   sni: quick.634570.xyz
   tls: false
   type: hysteria2
-  name: POOL-23-香港-Fanling
+  name: POOL-20-香港-Fanling
+- password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  port: 443
+  server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+  name: POOL-21-香港-Hong Kong
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -217,14 +193,12 @@ proxy-groups:
   - POOL-13-台湾-Yuanlin
   - POOL-14-香港-Hong Kong
   - POOL-15-台湾-Yuanlin
-  - POOL-16-中国-Shanghai
-  - POOL-17-台湾-Taipei
-  - POOL-18-台湾-Taipei
-  - POOL-19-台湾-Yuanlin
-  - POOL-20-美国-Santa Clara
-  - POOL-21-台湾-Tianzhong
-  - POOL-22-香港-Tsuen Wan
-  - POOL-23-香港-Fanling
+  - POOL-16-台湾-Yuanlin
+  - POOL-17-美国-Santa Clara
+  - POOL-18-台湾-Tianzhong
+  - POOL-19-香港-Tsuen Wan
+  - POOL-20-香港-Fanling
+  - POOL-21-香港-Hong Kong
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -243,14 +217,12 @@ proxy-groups:
   - POOL-13-台湾-Yuanlin
   - POOL-14-香港-Hong Kong
   - POOL-15-台湾-Yuanlin
-  - POOL-16-中国-Shanghai
-  - POOL-17-台湾-Taipei
-  - POOL-18-台湾-Taipei
-  - POOL-19-台湾-Yuanlin
-  - POOL-20-美国-Santa Clara
-  - POOL-21-台湾-Tianzhong
-  - POOL-22-香港-Tsuen Wan
-  - POOL-23-香港-Fanling
+  - POOL-16-台湾-Yuanlin
+  - POOL-17-美国-Santa Clara
+  - POOL-18-台湾-Tianzhong
+  - POOL-19-香港-Tsuen Wan
+  - POOL-20-香港-Fanling
+  - POOL-21-香港-Hong Kong
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
