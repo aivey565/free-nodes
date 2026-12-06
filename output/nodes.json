@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T22:38:20.609999",
+    "generated_at": "2026-12-06T22:39:34.705488",
     "total_rounds": 2,
     "rounds_used": [
       1,
       2
     ],
     "total_unique_nodes": 325,
-    "total_stable": 30,
-    "total_good": 24,
+    "total_stable": 28,
+    "total_good": 22,
     "min_valid_rounds": 1,
     "good_threshold_ms": 3000,
     "region_quota": {
@@ -31,12 +31,12 @@
       "country": "台湾",
       "city": "Yuanlin",
       "isp": "AS3462 Data Communication Business Group",
-      "avg_delay_ms": 930,
+      "avg_delay_ms": 970,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
         885,
-        974
+        1055
       ],
       "is_cf": false,
       "raw_config": {
@@ -67,50 +67,7 @@
       }
     },
     {
-      "real_name": "TW-Taipei-AS3462-anytls-02",
-      "type": "anytls",
-      "server": "er8u54dh.df6h451rh.xin",
-      "port": 443,
-      "ip": "111.247.41.5",
-      "country": "台湾",
-      "city": "Taipei",
-      "isp": "AS3462 Data Communication Business Group",
-      "avg_delay_ms": 996,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        1018,
-        974
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "password": "2902c46c8493",
-        "port": 443,
-        "server": "er8u54dh.df6h451rh.xin",
-        "skip-cert-verify": true,
-        "sni": "px.ads.linkedin.com",
-        "type": "anytls",
-        "udp": true,
-        "name": "node_0215",
-        "_ip_data": {
-          "ip": "111.247.41.5",
-          "info": {
-            "country": "台湾",
-            "countryCode": "TW",
-            "regionName": "Taiwan",
-            "city": "Taipei",
-            "isp": "AS3462 Data Communication Business Group",
-            "org": "AS3462 Data Communication Business Group",
-            "query": "111.247.41.5",
-            "hosting": null,
-            "asn": "AS3462"
-          },
-          "is_residential": true
-        }
-      }
-    },
-    {
-      "real_name": "TW-Shetou-AS3462-anytls-03",
+      "real_name": "TW-Shetou-AS3462-anytls-02",
       "type": "anytls",
       "server": "a54ge.df6h451rh.xin",
       "port": 443,
@@ -118,12 +75,12 @@
       "country": "台湾",
       "city": "Shetou",
       "isp": "AS3462 Data Communication Business Group",
-      "avg_delay_ms": 1068,
-      "valid_rounds": 2,
+      "avg_delay_ms": 996,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         996,
-        1140
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -154,7 +111,7 @@
       }
     },
     {
-      "real_name": "TW-Yuanlin-AS3462-anytls-04",
+      "real_name": "TW-Yuanlin-AS3462-anytls-03",
       "type": "anytls",
       "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "port": 443,
@@ -162,12 +119,12 @@
       "country": "台湾",
       "city": "Yuanlin",
       "isp": "AS3462 Data Communication Business Group",
-      "avg_delay_ms": 1529,
+      "avg_delay_ms": 1032,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
         994,
-        2064
+        1070
       ],
       "is_cf": false,
       "raw_config": {
@@ -198,6 +155,49 @@
       }
     },
     {
+      "real_name": "TW-Taipei-AS3462-anytls-04",
+      "type": "anytls",
+      "server": "er8u54dh.df6h451rh.xin",
+      "port": 443,
+      "ip": "111.247.41.5",
+      "country": "台湾",
+      "city": "Taipei",
+      "isp": "AS3462 Data Communication Business Group",
+      "avg_delay_ms": 1065,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        1018,
+        1112
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "password": "2902c46c8493",
+        "port": 443,
+        "server": "er8u54dh.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "px.ads.linkedin.com",
+        "type": "anytls",
+        "udp": true,
+        "name": "node_0215",
+        "_ip_data": {
+          "ip": "111.247.41.5",
+          "info": {
+            "country": "台湾",
+            "countryCode": "TW",
+            "regionName": "Taiwan",
+            "city": "Taipei",
+            "isp": "AS3462 Data Communication Business Group",
+            "org": "AS3462 Data Communication Business Group",
+            "query": "111.247.41.5",
+            "hosting": null,
+            "asn": "AS3462"
+          },
+          "is_residential": true
+        }
+      }
+    },
+    {
       "real_name": "TW-Changhua-AS3462-trojan-05",
       "type": "trojan",
       "server": "t2w2t2w2.bpca2026.top",
@@ -206,12 +206,12 @@
       "country": "台湾",
       "city": "Changhua",
       "isp": "AS3462 Data Communication Business Group",
-      "avg_delay_ms": 1571,
-      "valid_rounds": 2,
+      "avg_delay_ms": 1528,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         1528,
-        1614
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -256,12 +256,12 @@
       "country": "台湾",
       "city": "Erlin",
       "isp": "AS3462 Data Communication Business Group",
-      "avg_delay_ms": 2122,
+      "avg_delay_ms": 2276,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
         2866,
-        1377
+        1687
       ],
       "is_cf": false,
       "raw_config": {
@@ -293,57 +293,7 @@
       }
     },
     {
-      "real_name": "JP-Tokyo-Amazon-trojan-07",
-      "type": "trojan",
-      "server": "35.78.169.69",
-      "port": 443,
-      "ip": "35.78.169.69",
-      "country": "日本",
-      "city": "Tokyo",
-      "isp": "AS16509 Amazon.com, Inc.",
-      "avg_delay_ms": 3280,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        3359,
-        3201
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "network": "ws",
-        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-        "port": 443,
-        "server": "35.78.169.69",
-        "skip-cert-verify": true,
-        "sni": "uuu-2-8uuu.ccc3cosmo.top",
-        "type": "trojan",
-        "udp": true,
-        "ws-opts": {
-          "headers": {
-            "Host": "uuu-2-8uuu.ccc3cosmo.top"
-          },
-          "path": "/images"
-        },
-        "name": "node_0127",
-        "_ip_data": {
-          "ip": "35.78.169.69",
-          "info": {
-            "country": "日本",
-            "countryCode": "JP",
-            "regionName": "Tokyo",
-            "city": "Tokyo",
-            "isp": "AS16509 Amazon.com, Inc.",
-            "org": "AS16509 Amazon.com, Inc.",
-            "query": "35.78.169.69",
-            "hosting": null,
-            "asn": "AS16509"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "TW-Taipei-AS401443-trojan-08",
+      "real_name": "TW-Taipei-AS401443-trojan-07",
       "type": "trojan",
       "server": "85.237.207.141",
       "port": 443,
@@ -351,12 +301,12 @@
       "country": "台湾",
       "city": "Taipei",
       "isp": "AS401443 WAP.AC LLC",
-      "avg_delay_ms": 3574,
-      "valid_rounds": 2,
+      "avg_delay_ms": 3138,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         3138,
-        4010
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -393,77 +343,27 @@
       }
     },
     {
-      "real_name": "MY-Kuala Lu-Alibaba-trojan-09",
+      "real_name": "JP-Tokyo-Amazon-trojan-08",
       "type": "trojan",
-      "server": "47.250.81.46",
-      "port": 2087,
-      "ip": "47.250.81.46",
-      "country": "马来西亚",
-      "city": "Kuala Lumpur",
-      "isp": "AS45102 Alibaba (US) Technology Co., Ltd.",
-      "avg_delay_ms": 4138,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        5086,
-        3190
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "network": "ws",
-        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-        "port": 2087,
-        "server": "47.250.81.46",
-        "skip-cert-verify": true,
-        "sni": "uuu-2-8uuu.ccc3cosmo.top",
-        "type": "trojan",
-        "udp": true,
-        "ws-opts": {
-          "headers": {
-            "Host": "uuu-2-8uuu.ccc3cosmo.top"
-          },
-          "path": "/images"
-        },
-        "name": "node_0187",
-        "_ip_data": {
-          "ip": "47.250.81.46",
-          "info": {
-            "country": "马来西亚",
-            "countryCode": "MY",
-            "regionName": "Kuala Lumpur",
-            "city": "Kuala Lumpur",
-            "isp": "AS45102 Alibaba (US) Technology Co., Ltd.",
-            "org": "AS45102 Alibaba (US) Technology Co., Ltd.",
-            "query": "47.250.81.46",
-            "hosting": null,
-            "asn": "AS45102"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "SG-Singapor-DigitalOcean-trojan-10",
-      "type": "trojan",
-      "server": "206.189.146.48",
+      "server": "35.78.169.69",
       "port": 443,
-      "ip": "206.189.146.48",
-      "country": "新加坡",
-      "city": "Singapore",
-      "isp": "AS14061 DigitalOcean, LLC",
-      "avg_delay_ms": 4336,
-      "valid_rounds": 2,
+      "ip": "35.78.169.69",
+      "country": "日本",
+      "city": "Tokyo",
+      "isp": "AS16509 Amazon.com, Inc.",
+      "avg_delay_ms": 3359,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
-        4891,
-        3781
+        3359,
+        0
       ],
       "is_cf": false,
       "raw_config": {
         "network": "ws",
         "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
         "port": 443,
-        "server": "206.189.146.48",
+        "server": "35.78.169.69",
         "skip-cert-verify": true,
         "sni": "uuu-2-8uuu.ccc3cosmo.top",
         "type": "trojan",
@@ -474,26 +374,26 @@
           },
           "path": "/images"
         },
-        "name": "node_0158",
+        "name": "node_0127",
         "_ip_data": {
-          "ip": "206.189.146.48",
+          "ip": "35.78.169.69",
           "info": {
-            "country": "新加坡",
-            "countryCode": "SG",
-            "regionName": "Singapore",
-            "city": "Singapore",
-            "isp": "AS14061 DigitalOcean, LLC",
-            "org": "AS14061 DigitalOcean, LLC",
-            "query": "206.189.146.48",
+            "country": "日本",
+            "countryCode": "JP",
+            "regionName": "Tokyo",
+            "city": "Tokyo",
+            "isp": "AS16509 Amazon.com, Inc.",
+            "org": "AS16509 Amazon.com, Inc.",
+            "query": "35.78.169.69",
             "hosting": null,
-            "asn": "AS14061"
+            "asn": "AS16509"
           },
           "is_residential": false
         }
       }
     },
     {
-      "real_name": "JP-Tokyo-AS401615-trojan-11",
+      "real_name": "JP-Tokyo-AS401615-trojan-09",
       "type": "trojan",
       "server": "45.192.200.133",
       "port": 443,
@@ -501,12 +401,12 @@
       "country": "日本",
       "city": "Tokyo",
       "isp": "AS401615 ACCK LLC",
-      "avg_delay_ms": 4582,
-      "valid_rounds": 2,
+      "avg_delay_ms": 3379,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         3379,
-        5784
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -543,48 +443,107 @@
       }
     },
     {
-      "real_name": "IT-Milan-AS30088-ss-12",
-      "type": "ss",
-      "server": "202.50.253.27",
-      "port": 19999,
-      "ip": "202.50.253.27",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1425,
-      "valid_rounds": 2,
+      "real_name": "SG-Singapor-DigitalOcean-trojan-10",
+      "type": "trojan",
+      "server": "206.189.146.48",
+      "port": 443,
+      "ip": "206.189.146.48",
+      "country": "新加坡",
+      "city": "Singapore",
+      "isp": "AS14061 DigitalOcean, LLC",
+      "avg_delay_ms": 4891,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
-        1408,
-        1442
+        4891,
+        0
       ],
       "is_cf": false,
       "raw_config": {
-        "cipher": "aes-256-gcm",
-        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-        "port": 19999,
-        "server": "202.50.253.27",
-        "type": "ss",
-        "name": "node_0093",
+        "network": "ws",
+        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+        "port": 443,
+        "server": "206.189.146.48",
+        "skip-cert-verify": true,
+        "sni": "uuu-2-8uuu.ccc3cosmo.top",
+        "type": "trojan",
+        "udp": true,
+        "ws-opts": {
+          "headers": {
+            "Host": "uuu-2-8uuu.ccc3cosmo.top"
+          },
+          "path": "/images"
+        },
+        "name": "node_0158",
         "_ip_data": {
-          "ip": "202.50.253.27",
+          "ip": "206.189.146.48",
           "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.27",
+            "country": "新加坡",
+            "countryCode": "SG",
+            "regionName": "Singapore",
+            "city": "Singapore",
+            "isp": "AS14061 DigitalOcean, LLC",
+            "org": "AS14061 DigitalOcean, LLC",
+            "query": "206.189.146.48",
             "hosting": null,
-            "asn": "AS30088"
+            "asn": "AS14061"
           },
           "is_residential": false
         }
       }
     },
     {
-      "real_name": "IT-Milan-AS30088-ss-13",
+      "real_name": "MY-Kuala Lu-Alibaba-trojan-11",
+      "type": "trojan",
+      "server": "47.250.81.46",
+      "port": 2087,
+      "ip": "47.250.81.46",
+      "country": "马来西亚",
+      "city": "Kuala Lumpur",
+      "isp": "AS45102 Alibaba (US) Technology Co., Ltd.",
+      "avg_delay_ms": 5086,
+      "valid_rounds": 1,
+      "total_rounds": 2,
+      "delays": [
+        5086,
+        0
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "network": "ws",
+        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+        "port": 2087,
+        "server": "47.250.81.46",
+        "skip-cert-verify": true,
+        "sni": "uuu-2-8uuu.ccc3cosmo.top",
+        "type": "trojan",
+        "udp": true,
+        "ws-opts": {
+          "headers": {
+            "Host": "uuu-2-8uuu.ccc3cosmo.top"
+          },
+          "path": "/images"
+        },
+        "name": "node_0187",
+        "_ip_data": {
+          "ip": "47.250.81.46",
+          "info": {
+            "country": "马来西亚",
+            "countryCode": "MY",
+            "regionName": "Kuala Lumpur",
+            "city": "Kuala Lumpur",
+            "isp": "AS45102 Alibaba (US) Technology Co., Ltd.",
+            "org": "AS45102 Alibaba (US) Technology Co., Ltd.",
+            "query": "47.250.81.46",
+            "hosting": null,
+            "asn": "AS45102"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "IT-Milan-AS30088-ss-12",
       "type": "ss",
       "server": "202.50.253.45",
       "port": 19999,
@@ -592,12 +551,12 @@
       "country": "意大利",
       "city": "Milan",
       "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1426,
-      "valid_rounds": 2,
+      "avg_delay_ms": 1382,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         1382,
-        1470
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -626,7 +585,7 @@
       }
     },
     {
-      "real_name": "IT-Milan-AS30088-ss-14",
+      "real_name": "IT-Milan-AS30088-ss-13",
       "type": "ss",
       "server": "202.50.253.36",
       "port": 19999,
@@ -634,12 +593,12 @@
       "country": "意大利",
       "city": "Milan",
       "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1437,
-      "valid_rounds": 2,
+      "avg_delay_ms": 1388,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         1388,
-        1486
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -667,48 +626,7 @@
       }
     },
     {
-      "real_name": "IT-Milan-AS30088-ss-15",
-      "type": "ss",
-      "server": "202.50.253.72",
-      "port": 19999,
-      "ip": "202.50.253.72",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1457,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        1414,
-        1500
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "cipher": "aes-256-gcm",
-        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-        "port": 19999,
-        "server": "202.50.253.72",
-        "type": "ss",
-        "name": "node_0086",
-        "_ip_data": {
-          "ip": "202.50.253.72",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.72",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-ss-16",
+      "real_name": "IT-Milan-AS30088-ss-14",
       "type": "ss",
       "server": "202.50.253.63",
       "port": 19999,
@@ -716,12 +634,12 @@
       "country": "意大利",
       "city": "Milan",
       "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1464,
-      "valid_rounds": 2,
+      "avg_delay_ms": 1396,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         1396,
-        1531
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -750,90 +668,89 @@
       }
     },
     {
+      "real_name": "IT-Milan-AS30088-ss-15",
+      "type": "ss",
+      "server": "202.50.253.27",
+      "port": 19999,
+      "ip": "202.50.253.27",
+      "country": "意大利",
+      "city": "Milan",
+      "isp": "AS30088 GTHost",
+      "avg_delay_ms": 1408,
+      "valid_rounds": 1,
+      "total_rounds": 2,
+      "delays": [
+        1408,
+        0
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "cipher": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+        "port": 19999,
+        "server": "202.50.253.27",
+        "type": "ss",
+        "name": "node_0093",
+        "_ip_data": {
+          "ip": "202.50.253.27",
+          "info": {
+            "country": "意大利",
+            "countryCode": "IT",
+            "regionName": "Lombardy",
+            "city": "Milan",
+            "isp": "AS30088 GTHost",
+            "org": "AS30088 GTHost",
+            "query": "202.50.253.27",
+            "hosting": null,
+            "asn": "AS30088"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "IT-Milan-AS30088-ss-16",
+      "type": "ss",
+      "server": "202.50.253.72",
+      "port": 19999,
+      "ip": "202.50.253.72",
+      "country": "意大利",
+      "city": "Milan",
+      "isp": "AS30088 GTHost",
+      "avg_delay_ms": 1414,
+      "valid_rounds": 1,
+      "total_rounds": 2,
+      "delays": [
+        1414,
+        0
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "cipher": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+        "port": 19999,
+        "server": "202.50.253.72",
+        "type": "ss",
+        "name": "node_0086",
+        "_ip_data": {
+          "ip": "202.50.253.72",
+          "info": {
+            "country": "意大利",
+            "countryCode": "IT",
+            "regionName": "Lombardy",
+            "city": "Milan",
+            "isp": "AS30088 GTHost",
+            "org": "AS30088 GTHost",
+            "query": "202.50.253.72",
+            "hosting": null,
+            "asn": "AS30088"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
       "real_name": "IT-Milan-AS30088-ss-17",
-      "type": "ss",
-      "server": "202.50.253.99",
-      "port": 19999,
-      "ip": "202.50.253.99",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1471,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        1467,
-        1475
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "cipher": "aes-256-gcm",
-        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-        "port": 19999,
-        "server": "202.50.253.99",
-        "type": "ss",
-        "name": "node_0092",
-        "_ip_data": {
-          "ip": "202.50.253.99",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.99",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-ss-18",
-      "type": "ss",
-      "server": "202.50.253.18",
-      "port": 19999,
-      "ip": "202.50.253.18",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1472,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        1485,
-        1460
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "cipher": "aes-256-gcm",
-        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-        "port": 19999,
-        "server": "202.50.253.18",
-        "type": "ss",
-        "udp": true,
-        "name": "node_0121",
-        "_ip_data": {
-          "ip": "202.50.253.18",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.18",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-ss-19",
       "type": "ss",
       "server": "202.50.253.54",
       "port": 19999,
@@ -841,12 +758,12 @@
       "country": "意大利",
       "city": "Milan",
       "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1474,
-      "valid_rounds": 2,
+      "avg_delay_ms": 1417,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         1417,
-        1531
+        0
       ],
       "is_cf": false,
       "raw_config": {
@@ -875,94 +792,130 @@
       }
     },
     {
-      "real_name": "EE-Tallinn-AS58065-vless-20",
-      "type": "vless",
-      "server": "196.196.148.227",
+      "real_name": "DE-Frankfur-Alibaba-ss-18",
+      "type": "ss",
+      "server": "47.254.183.65",
       "port": 443,
-      "ip": "196.196.148.227",
-      "country": "EE",
-      "city": "Tallinn",
-      "isp": "AS58065 Orion Network Limited",
-      "avg_delay_ms": 2000,
-      "valid_rounds": 2,
+      "ip": "47.254.183.65",
+      "country": "德国",
+      "city": "Frankfurt am Main",
+      "isp": "AS45102 Alibaba (US) Technology Co., Ltd.",
+      "avg_delay_ms": 1422,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
-        1927,
-        2074
+        1422,
+        0
       ],
       "is_cf": false,
       "raw_config": {
-        "type": "vless",
-        "server": "196.196.148.227",
+        "type": "ss",
+        "server": "47.254.183.65",
         "port": 443,
-        "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
-        "network": "tcp",
-        "tls": true,
-        "servername": "6d0d3ct.se5.h1clayd.shop",
-        "reality-opts": {
-          "public-key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-          "short-id": "5d790b096b251cd7"
-        },
-        "client-fingerprint": "firefox",
-        "ws-opts": {
-          "path": "/",
-          "headers": {
-            "Host": "6d0d3ct.se5.h1clayd.shop"
-          }
-        },
-        "name": "node_0240",
+        "cipher": "2022-blake3-chacha20-poly1305",
+        "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+        "name": "node_0230",
         "_ip_data": {
-          "ip": "196.196.148.227",
+          "ip": "47.254.183.65",
           "info": {
-            "country": "EE",
-            "countryCode": "EE",
-            "regionName": "Harjumaa",
-            "city": "Tallinn",
-            "isp": "AS58065 Orion Network Limited",
-            "org": "AS58065 Orion Network Limited",
-            "query": "196.196.148.227",
+            "country": "德国",
+            "countryCode": "DE",
+            "regionName": "Hesse",
+            "city": "Frankfurt am Main",
+            "isp": "AS45102 Alibaba (US) Technology Co., Ltd.",
+            "org": "AS45102 Alibaba (US) Technology Co., Ltd.",
+            "query": "47.254.183.65",
             "hosting": null,
-            "asn": "AS58065"
+            "asn": "AS45102"
           },
           "is_residential": false
         }
       }
     },
     {
-      "real_name": "US-San Fran-Cloudflare-http-21",
-      "type": "http",
-      "server": "172.64.69.89",
-      "port": 443,
-      "ip": "172.64.69.89",
-      "country": "美国",
-      "city": "San Francisco",
-      "isp": "AS13335 Cloudflare, Inc.",
-      "avg_delay_ms": 2106,
-      "valid_rounds": 2,
+      "real_name": "IT-Milan-AS30088-ss-19",
+      "type": "ss",
+      "server": "202.50.253.81",
+      "port": 19999,
+      "ip": "202.50.253.81",
+      "country": "意大利",
+      "city": "Milan",
+      "isp": "AS30088 GTHost",
+      "avg_delay_ms": 1434,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
-        2042,
-        2170
+        1434,
+        0
       ],
-      "is_cf": true,
+      "is_cf": false,
       "raw_config": {
-        "port": 443,
-        "server": "172.64.69.89",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0132",
+        "cipher": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+        "port": 19999,
+        "server": "202.50.253.81",
+        "type": "ss",
+        "name": "node_0090",
         "_ip_data": {
-          "ip": "172.64.69.89",
+          "ip": "202.50.253.81",
           "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Francisco",
+            "country": "意大利",
+            "countryCode": "IT",
+            "regionName": "Lombardy",
+            "city": "Milan",
+            "isp": "AS30088 GTHost",
+            "org": "AS30088 GTHost",
+            "query": "202.50.253.81",
+            "hosting": null,
+            "asn": "AS30088"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "CA-Ottawa-Cloudflare-trojan-20",
+      "type": "trojan",
+      "server": "23.227.38.99",
+      "port": 443,
+      "ip": "23.227.38.99",
+      "country": "加拿大",
+      "city": "Ottawa",
+      "isp": "AS13335 Cloudflare, Inc.",
+      "avg_delay_ms": 1954,
+      "valid_rounds": 1,
+      "total_rounds": 2,
+      "delays": [
+        1954,
+        0
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "network": "ws",
+        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+        "port": 443,
+        "server": "23.227.38.99",
+        "skip-cert-verify": true,
+        "sni": "uuu-2-8uuu.ccc3cosmo.top",
+        "type": "trojan",
+        "udp": true,
+        "ws-opts": {
+          "headers": {
+            "Host": "uuu-2-8uuu.ccc3cosmo.top"
+          },
+          "path": "/images"
+        },
+        "name": "node_0070",
+        "_ip_data": {
+          "ip": "23.227.38.99",
+          "info": {
+            "country": "加拿大",
+            "countryCode": "CA",
+            "regionName": "Ontario",
+            "city": "Ottawa",
             "isp": "AS13335 Cloudflare, Inc.",
             "org": "AS13335 Cloudflare, Inc.",
-            "query": "172.64.69.89",
+            "query": "23.227.38.99",
             "hosting": null,
             "asn": "AS13335"
           },
@@ -971,7 +924,7 @@
       }
     },
     {
-      "real_name": "US-Columbia-AS11426-http-22",
+      "real_name": "US-Columbia-AS11426-http-21",
       "type": "http",
       "server": "173.42.49.102",
       "port": 8090,
@@ -979,12 +932,12 @@
       "country": "美国",
       "city": "Columbia",
       "isp": "AS11426 Charter Communications Inc",
-      "avg_delay_ms": 3872,
+      "avg_delay_ms": 3050,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
         3128,
-        4615
+        2973
       ],
       "is_cf": false,
       "raw_config": {
@@ -1014,7 +967,7 @@
       }
     },
     {
-      "real_name": "NL-Amsterda-Datacamp-http-23",
+      "real_name": "NL-Amsterda-Datacamp-http-22",
       "type": "http",
       "server": "84.17.47.125",
       "port": 9002,
@@ -1022,12 +975,12 @@
       "country": "荷兰",
       "city": "Amsterdam",
       "isp": "AS60068 Datacamp Limited",
-      "avg_delay_ms": 2157,
+      "avg_delay_ms": 2118,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
         2062,
-        2252
+        2173
       ],
       "is_cf": false,
       "raw_config": {
@@ -1058,178 +1011,7 @@
       }
     },
     {
-      "real_name": "NL-Amsterda-Datacamp-http-24",
-      "type": "http",
-      "server": "84.17.47.123",
-      "port": 9002,
-      "ip": "84.17.47.123",
-      "country": "荷兰",
-      "city": "Amsterdam",
-      "isp": "AS60068 Datacamp Limited",
-      "avg_delay_ms": 2158,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2095,
-        2222
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "password": "None",
-        "port": 9002,
-        "server": "84.17.47.123",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0190",
-        "_ip_data": {
-          "ip": "84.17.47.123",
-          "info": {
-            "country": "荷兰",
-            "countryCode": "NL",
-            "regionName": "North Holland",
-            "city": "Amsterdam",
-            "isp": "AS60068 Datacamp Limited",
-            "org": "AS60068 Datacamp Limited",
-            "query": "84.17.47.123",
-            "hosting": null,
-            "asn": "AS60068"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "DE-Frankfur-Datacamp-http-25",
-      "type": "http",
-      "server": "158.173.154.1",
-      "port": 9002,
-      "ip": "158.173.154.1",
-      "country": "德国",
-      "city": "Frankfurt am Main",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2164,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2111,
-        2218
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "port": 9002,
-        "server": "158.173.154.1",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0162",
-        "_ip_data": {
-          "ip": "158.173.154.1",
-          "info": {
-            "country": "德国",
-            "countryCode": "DE",
-            "regionName": "Hesse",
-            "city": "Frankfurt am Main",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "158.173.154.1",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "NL-Amsterda-Datacamp-http-26",
-      "type": "http",
-      "server": "84.17.47.148",
-      "port": 9002,
-      "ip": "84.17.47.148",
-      "country": "荷兰",
-      "city": "Amsterdam",
-      "isp": "AS60068 Datacamp Limited",
-      "avg_delay_ms": 2174,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2127,
-        2221
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "password": "null",
-        "port": 9002,
-        "server": "84.17.47.148",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "username": "null",
-        "name": "node_0175",
-        "_ip_data": {
-          "ip": "84.17.47.148",
-          "info": {
-            "country": "荷兰",
-            "countryCode": "NL",
-            "regionName": "North Holland",
-            "city": "Amsterdam",
-            "isp": "AS60068 Datacamp Limited",
-            "org": "AS60068 Datacamp Limited",
-            "query": "84.17.47.148",
-            "hosting": null,
-            "asn": "AS60068"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "NL-Amsterda-Datacamp-http-27",
-      "type": "http",
-      "server": "84.17.47.124",
-      "port": 9002,
-      "ip": "84.17.47.124",
-      "country": "荷兰",
-      "city": "Amsterdam",
-      "isp": "AS60068 Datacamp Limited",
-      "avg_delay_ms": 2175,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2170,
-        2180
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "port": 9002,
-        "server": "84.17.47.124",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0192",
-        "_ip_data": {
-          "ip": "84.17.47.124",
-          "info": {
-            "country": "荷兰",
-            "countryCode": "NL",
-            "regionName": "North Holland",
-            "city": "Amsterdam",
-            "isp": "AS60068 Datacamp Limited",
-            "org": "AS60068 Datacamp Limited",
-            "query": "84.17.47.124",
-            "hosting": null,
-            "asn": "AS60068"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "NL-Amsterda-Datacamp-http-28",
+      "real_name": "NL-Amsterda-Datacamp-http-23",
       "type": "http",
       "server": "84.17.47.147",
       "port": 9002,
@@ -1237,12 +1019,12 @@
       "country": "荷兰",
       "city": "Amsterdam",
       "isp": "AS60068 Datacamp Limited",
-      "avg_delay_ms": 2179,
+      "avg_delay_ms": 2146,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
         2106,
-        2252
+        2187
       ],
       "is_cf": false,
       "raw_config": {
@@ -1273,7 +1055,51 @@
       }
     },
     {
-      "real_name": "NL-Amsterda-Datacamp-http-29",
+      "real_name": "NL-Amsterda-Datacamp-http-24",
+      "type": "http",
+      "server": "84.17.47.148",
+      "port": 9002,
+      "ip": "84.17.47.148",
+      "country": "荷兰",
+      "city": "Amsterdam",
+      "isp": "AS60068 Datacamp Limited",
+      "avg_delay_ms": 2149,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        2127,
+        2171
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "password": "null",
+        "port": 9002,
+        "server": "84.17.47.148",
+        "skip-cert-verify": true,
+        "tls": true,
+        "type": "http",
+        "udp": true,
+        "username": "null",
+        "name": "node_0175",
+        "_ip_data": {
+          "ip": "84.17.47.148",
+          "info": {
+            "country": "荷兰",
+            "countryCode": "NL",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "isp": "AS60068 Datacamp Limited",
+            "org": "AS60068 Datacamp Limited",
+            "query": "84.17.47.148",
+            "hosting": null,
+            "asn": "AS60068"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "NL-Amsterda-Datacamp-http-25",
       "type": "http",
       "server": "84.17.47.149",
       "port": 9002,
@@ -1281,12 +1107,12 @@
       "country": "荷兰",
       "city": "Amsterdam",
       "isp": "AS60068 Datacamp Limited",
-      "avg_delay_ms": 2190,
+      "avg_delay_ms": 2161,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
         2126,
-        2254
+        2196
       ],
       "is_cf": false,
       "raw_config": {
@@ -1316,43 +1142,128 @@
       }
     },
     {
-      "real_name": "DE-Frankfur-Datacamp-http-30",
+      "real_name": "NL-Amsterda-Datacamp-http-26",
       "type": "http",
-      "server": "158.173.154.4",
+      "server": "84.17.47.123",
       "port": 9002,
-      "ip": "158.173.154.4",
-      "country": "德国",
-      "city": "Frankfurt am Main",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2198,
+      "ip": "84.17.47.123",
+      "country": "荷兰",
+      "city": "Amsterdam",
+      "isp": "AS60068 Datacamp Limited",
+      "avg_delay_ms": 2164,
       "valid_rounds": 2,
       "total_rounds": 2,
       "delays": [
-        2140,
-        2255
+        2095,
+        2234
       ],
       "is_cf": false,
       "raw_config": {
         "password": "None",
         "port": 9002,
-        "server": "158.173.154.4",
+        "server": "84.17.47.123",
         "skip-cert-verify": true,
         "tls": true,
         "type": "http",
         "udp": true,
-        "name": "node_0163",
+        "name": "node_0190",
         "_ip_data": {
-          "ip": "158.173.154.4",
+          "ip": "84.17.47.123",
           "info": {
-            "country": "德国",
-            "countryCode": "DE",
-            "regionName": "Hesse",
-            "city": "Frankfurt am Main",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "158.173.154.4",
+            "country": "荷兰",
+            "countryCode": "NL",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "isp": "AS60068 Datacamp Limited",
+            "org": "AS60068 Datacamp Limited",
+            "query": "84.17.47.123",
             "hosting": null,
-            "asn": "AS212238"
+            "asn": "AS60068"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "NL-Amsterda-Datacamp-http-27",
+      "type": "http",
+      "server": "84.17.47.124",
+      "port": 9002,
+      "ip": "84.17.47.124",
+      "country": "荷兰",
+      "city": "Amsterdam",
+      "isp": "AS60068 Datacamp Limited",
+      "avg_delay_ms": 2208,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        2170,
+        2247
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "port": 9002,
+        "server": "84.17.47.124",
+        "skip-cert-verify": true,
+        "tls": true,
+        "type": "http",
+        "udp": true,
+        "name": "node_0192",
+        "_ip_data": {
+          "ip": "84.17.47.124",
+          "info": {
+            "country": "荷兰",
+            "countryCode": "NL",
+            "regionName": "North Holland",
+            "city": "Amsterdam",
+            "isp": "AS60068 Datacamp Limited",
+            "org": "AS60068 Datacamp Limited",
+            "query": "84.17.47.124",
+            "hosting": null,
+            "asn": "AS60068"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "RO-Buchares-M247-http-28",
+      "type": "http",
+      "server": "193.176.84.24",
+      "port": 9002,
+      "ip": "193.176.84.24",
+      "country": "罗马尼亚",
+      "city": "Bucharest",
+      "isp": "AS9009 M247 Europe SRL",
+      "avg_delay_ms": 2532,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        2438,
+        2626
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "password": "None",
+        "port": 9002,
+        "server": "193.176.84.24",
+        "skip-cert-verify": true,
+        "tls": true,
+        "type": "http",
+        "udp": true,
+        "name": "node_0202",
+        "_ip_data": {
+          "ip": "193.176.84.24",
+          "info": {
+            "country": "罗马尼亚",
+            "countryCode": "RO",
+            "regionName": "Bucharest",
+            "city": "Bucharest",
+            "isp": "AS9009 M247 Europe SRL",
+            "org": "AS9009 M247 Europe SRL",
+            "query": "193.176.84.24",
+            "hosting": null,
+            "asn": "AS9009"
           },
           "is_residential": false
         }
