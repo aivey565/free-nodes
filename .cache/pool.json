@@ -24,7 +24,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -50,7 +50,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -76,7 +76,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -103,7 +103,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -130,7 +130,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -159,7 +159,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -185,7 +185,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06"
     },
@@ -216,34 +216,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "config": {
-        "password": "ppyefe3k",
-        "port": 62000,
-        "server": "23.230.200.176",
-        "skip-cert-verify": true,
-        "type": "socks5",
-        "username": "u1f0cijj"
-      },
-      "ipinfo": {
-        "ip": "23.230.200.176",
-        "info": {
-          "country": "美国",
-          "countryCode": "US",
-          "regionName": "California",
-          "city": "Santa Clara",
-          "isp": "AS33651 Comcast Cable Communications, LLC",
-          "org": "AS33651 Comcast Cable Communications, LLC",
-          "query": "23.230.200.176",
-          "hosting": null,
-          "asn": "AS33651"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -266,7 +239,7 @@
           "asn": "AS4766"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-02"
     },
@@ -293,7 +266,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06"
     },
@@ -325,7 +298,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -352,7 +325,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-06"
     },
@@ -383,63 +356,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "config": {
-        "password": "alvin9999.com",
-        "port": 34567,
-        "server": "42.200.231.107",
-        "skip-cert-verify": false,
-        "sni": "quick.634570.xyz",
-        "tls": false,
-        "type": "hysteria2"
-      },
-      "ipinfo": {
-        "ip": "42.200.231.107",
-        "info": {
-          "country": "香港",
-          "countryCode": "HK",
-          "regionName": "Tsuen Wan",
-          "city": "Tsuen Wan",
-          "isp": "AS4760 HKT Limited",
-          "org": "AS4760 HKT Limited",
-          "query": "42.200.231.107",
-          "hosting": null,
-          "asn": "AS4760"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-02",
-      "last_seen": ""
-    },
-    {
-      "config": {
-        "password": "alvin9999.com",
-        "port": 34567,
-        "server": "quick.634570.xyz",
-        "skip-cert-verify": false,
-        "sni": "quick.634570.xyz",
-        "tls": false,
-        "type": "hysteria2"
-      },
-      "ipinfo": {
-        "ip": "42.200.173.148",
-        "info": {
-          "country": "香港",
-          "countryCode": "HK",
-          "regionName": "North District",
-          "city": "Fanling",
-          "isp": "AS4760 HKT Limited",
-          "org": "AS4760 HKT Limited",
-          "query": "42.200.173.148",
-          "hosting": null,
-          "asn": "AS4760"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-02",
-      "last_seen": ""
+      "last_seen": "2026-12-08"
     },
     {
       "config": {
@@ -464,7 +381,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-04",
       "last_seen": ""
     },
@@ -499,7 +416,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-06"
     },
@@ -527,7 +444,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-05",
       "last_seen": ""
     },
@@ -554,7 +471,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-05",
       "last_seen": ""
     },
@@ -582,7 +499,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-06",
       "last_seen": ""
     },
@@ -606,7 +523,7 @@
           "asn": "AS33651"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-06",
       "last_seen": ""
     },
@@ -641,8 +558,42 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-06",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "network": "ws",
+        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+        "port": 443,
+        "server": "zhilegelian444.bpca2026.top",
+        "skip-cert-verify": true,
+        "sni": "zhilegelian444.bpca2026.top",
+        "type": "trojan",
+        "ws-opts": {
+          "headers": {
+            "Host": "zhilegelian444.bpca2026.top"
+          },
+          "path": "/images"
+        }
+      },
+      "ipinfo": {
+        "ip": "61.224.84.68",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Tianzhong",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "61.224.84.68",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-08",
       "last_seen": ""
     }
   ]
