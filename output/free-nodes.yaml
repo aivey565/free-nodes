@@ -8,105 +8,77 @@ proxies:
 - client-fingerprint: chrome
   password: 0324fbc29561
   port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-  name: TW-Yuanlin-AS3462-anytls-01
-  _ip_data:
-    ip: 111.252.180.110
-    info:
-      country: 台湾
-      countryCode: TW
-      regionName: Taiwan
-      city: Yuanlin
-      isp: AS3462 Data Communication Business Group
-      org: AS3462 Data Communication Business Group
-      query: 111.252.180.110
-      hosting: null
-      asn: AS3462
-    is_residential: true
-- client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-  name: TW-Yuanlin-AS3462-anytls-02
+  name: TW-Yongjing-AS3462-anytls-01
   _ip_data:
-    ip: 125.230.83.231
+    ip: 111.252.178.111
     info:
       country: 台湾
       countryCode: TW
       regionName: Taiwan
-      city: Yuanlin
+      city: Yongjing
       isp: AS3462 Data Communication Business Group
       org: AS3462 Data Communication Business Group
-      query: 125.230.83.231
+      query: 111.252.178.111
       hosting: null
       asn: AS3462
     is_residential: true
-- fingerprint: ''
-  password: 0324fbc29561
+- password: 2902c46c8493
   port: 443
-  server: sdf65h46wr.df6h451rh.xin
+  server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
-  sni: images.ctfassets.net
+  sni: px.ads.linkedin.com
   type: anytls
   udp: true
-  username: 0324fbc29561
-  name: TW-Changhua-AS3462-anytls-03
+  name: TW-Taipei-AS3462-anytls-02
   _ip_data:
-    ip: 61.223.71.133
+    ip: 111.247.41.4
     info:
       country: 台湾
       countryCode: TW
       regionName: Taiwan
-      city: Changhua
+      city: Taipei
       isp: AS3462 Data Communication Business Group
       org: AS3462 Data Communication Business Group
-      query: 61.223.71.133
+      query: 111.247.41.4
       hosting: null
       asn: AS3462
     is_residential: true
-- alpn:
-  - h2
-  encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: syncae60ad36af601694e92bafad
-  network: grpc
+- password: 0324fbc29561
   port: 443
-  server: 5.222.59.141
-  servername: forall.proasist.cl
+  server: sdf65h46wr.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: true
+  sni: images.ctfassets.net
   tls: true
-  type: vless
-  udp: true
-  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
-  name: FI-Helsinki-Hetzner-vless-04
+  type: anytls
+  _from_pool: true
+  name: TW-Erlin-AS3462-anytls-03
   _ip_data:
-    ip: 5.222.59.141
+    ip: 111.246.53.113
     info:
-      country: 芬兰
-      countryCode: FI
-      regionName: Uusimaa
-      city: Helsinki
-      isp: AS24940 Hetzner Online GmbH
-      org: AS24940 Hetzner Online GmbH
-      query: 5.222.59.141
+      country: 台湾
+      countryCode: TW
+      regionName: Taiwan
+      city: Erlin
+      isp: AS3462 Data Communication Business Group
+      org: AS3462 Data Communication Business Group
+      query: 111.246.53.113
       hosting: null
-      asn: AS24940
-    is_residential: false
+      asn: AS3462
+    is_residential: true
   fingerprint: chrome
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
-  name: IT-Milan-AS30088-ss-05
+  udp: true
+  name: IT-Milan-AS30088-ss-04
   _ip_data:
     ip: 202.50.253.45
     info:
@@ -120,40 +92,15 @@ proxies:
       hosting: null
       asn: AS30088
     is_residential: false
-- down: ''
-  fingerprint: ''
-  obfs: ''
-  obfs-password: ''
-  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
-  port: 443
-  server: 84.32.54.215
-  skip-cert-verify: false
-  sni: hy-us-102-154.w-mebel.pro
-  type: hysteria2
-  up: ''
-  name: US-Chicago-AS204770-hysteria2-06
-  _ip_data:
-    ip: 84.32.54.215
-    info:
-      country: 美国
-      countryCode: US
-      regionName: Illinois
-      city: Chicago
-      isp: AS204770 UAB "Cherry Servers"
-      org: AS204770 UAB "Cherry Servers"
-      query: 84.32.54.215
-      hosting: null
-      asn: AS204770
-    is_residential: false
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.99
+  server: 202.50.253.18
   type: ss
   udp: true
-  name: IT-Milan-AS30088-ss-07
+  name: IT-Milan-AS30088-ss-05
   _ip_data:
-    ip: 202.50.253.99
+    ip: 202.50.253.18
     info:
       country: 意大利
       countryCode: IT
@@ -161,27 +108,7 @@ proxies:
       city: Milan
       isp: AS30088 GTHost
       org: AS30088 GTHost
-      query: 202.50.253.99
-      hosting: null
-      asn: AS30088
-    is_residential: false
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
-  udp: true
-  name: IT-Milan-AS30088-ss-08
-  _ip_data:
-    ip: 202.50.253.72
-    info:
-      country: 意大利
-      countryCode: IT
-      regionName: Lombardy
-      city: Milan
-      isp: AS30088 GTHost
-      org: AS30088 GTHost
-      query: 202.50.253.72
+      query: 202.50.253.18
       hosting: null
       asn: AS30088
     is_residential: false
@@ -191,7 +118,7 @@ proxies:
   server: 202.50.253.63
   type: ss
   udp: true
-  name: IT-Milan-AS30088-ss-09
+  name: IT-Milan-AS30088-ss-06
   _ip_data:
     ip: 202.50.253.63
     info:
@@ -205,13 +132,55 @@ proxies:
       hosting: null
       asn: AS30088
     is_residential: false
+- password: 106a7dd1-8701-4016-82fb-eb75226390ff
+  port: 443
+  server: img.chesslore.wiki
+  tls: false
+  type: hysteria2
+  name: US-Los Ange-Google-hysteria2-07
+  _ip_data:
+    ip: 34.94.88.212
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS396982 Google LLC
+      org: AS396982 Google LLC
+      query: 34.94.88.212
+      hosting: null
+      asn: AS396982
+    is_residential: false
+- type: vless
+  server: 196.240.4.22
+  port: 443
+  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+  network: xhttp
+  tls: true
+  servername: 4c922a45.ferrin.uk
+  ws-opts:
+    path: /
+  name: NL-Amsterda-AS218461-vless-08
+  _ip_data:
+    ip: 196.240.4.22
+    info:
+      country: 荷兰
+      countryCode: NL
+      regionName: North Holland
+      city: Amsterdam
+      isp: AS218461 Itentis Group B.V.
+      org: AS218461 Itentis Group B.V.
+      query: 196.240.4.22
+      hosting: null
+      asn: AS218461
+    is_residential: false
+  fingerprint: firefox
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
-  udp: true
-  name: IT-Milan-AS30088-ss-10
+  name: IT-Milan-AS30088-ss-09
   _ip_data:
     ip: 202.50.253.54
     info:
@@ -225,39 +194,60 @@ proxies:
       hosting: null
       asn: AS30088
     is_residential: false
-- alpn:
-  - h2
-  encryption: none
-  network: xhttp
+- type: vless
+  server: 91.193.18.196
   port: 443
-  server: 777.gosru.com
-  servername: 777.gosru.com
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  network: tcp
   tls: true
-  type: vless
-  udp: true
-  uuid: 95647d85-c055-4c04-93a2-25ebf46be05b
-  xhttp-opts:
-    host: 777.gosru.com
-    mode: stream-one
-    path: /stable-in-443/
-    sc-max-each-post-bytes: 1000000
-    x-padding-bytes: 64-256
-  xudp: true
-  name: PL-Warsaw-AS219506-vless-11
+  servername: 71b840t.de7.h1clayd.click
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  ws-opts:
+    path: /
+    headers:
+      Host: 71b840t.de7.h1clayd.click
+  name: PL-Warsaw-AS59711-vless-10
   _ip_data:
-    ip: 94.183.167.32
+    ip: 91.193.18.196
     info:
       country: 波兰
       countryCode: PL
       regionName: Mazovia
       city: Warsaw
-      isp: AS219506 Vladislav Doniy
-      org: AS219506 Vladislav Doniy
-      query: 94.183.167.32
+      isp: AS59711 HZ Hosting Ltd
+      org: AS59711 HZ Hosting Ltd
+      query: 91.193.18.196
       hosting: null
-      asn: AS219506
+      asn: AS59711
     is_residential: false
-  fingerprint: firefox
+  fingerprint: chrome
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+  name: FR-Paris-Scaleway-hysteria-11
+  _ip_data:
+    ip: 62.210.70.191
+    info:
+      country: 法国
+      countryCode: FR
+      regionName: Île-de-France
+      city: Paris
+      isp: AS12876 Scaleway SAS
+      org: AS12876 Scaleway SAS
+      query: 62.210.70.191
+      hosting: null
+      asn: AS12876
+    is_residential: false
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -281,10 +271,82 @@ proxies:
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 202.50.253.72
+  type: ss
+  name: IT-Milan-AS30088-ss-13
+  _ip_data:
+    ip: 202.50.253.72
+    info:
+      country: 意大利
+      countryCode: IT
+      regionName: Lombardy
+      city: Milan
+      isp: AS30088 GTHost
+      org: AS30088 GTHost
+      query: 202.50.253.72
+      hosting: null
+      asn: AS30088
+    is_residential: false
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+  udp: true
+  name: IT-Milan-AS30088-ss-14
+  _ip_data:
+    ip: 202.50.253.81
+    info:
+      country: 意大利
+      countryCode: IT
+      regionName: Lombardy
+      city: Milan
+      isp: AS30088 GTHost
+      org: AS30088 GTHost
+      query: 202.50.253.81
+      hosting: null
+      asn: AS30088
+    is_residential: false
+- alpn:
+  - h2
+  encryption: none
+  network: xhttp
+  port: 443
+  server: 196.240.7.2
+  servername: 96c7d0b7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  xhttp-opts:
+    mode: stream-one
+    path: /lv
+    reuse-settings:
+      h-max-reusable-secs: 1140-1260
+      max-connections: '3'
+  xudp: true
+  name: NL-Amsterda-AS218461-vless-15
+  _ip_data:
+    ip: 196.240.7.2
+    info:
+      country: 荷兰
+      countryCode: NL
+      regionName: North Holland
+      city: Amsterdam
+      isp: AS218461 Itentis Group B.V.
+      org: AS218461 Itentis Group B.V.
+      query: 196.240.7.2
+      hosting: null
+      asn: AS218461
+    is_residential: false
+  fingerprint: chrome
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 202.50.253.36
   type: ss
   udp: true
-  name: IT-Milan-AS30088-ss-13
+  name: IT-Milan-AS30088-ss-16
   _ip_data:
     ip: 202.50.253.36
     info:
@@ -298,50 +360,82 @@ proxies:
       hosting: null
       asn: AS30088
     is_residential: false
-- cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- type: vless
+  server: 196.240.5.25
   port: 443
-  server: 47.254.149.88
-  type: ss
-  name: DE-Frankfur-Alibaba-ss-14
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  network: xhttp
+  tls: true
+  servername: 96c7d0b7.ferrin.uk
+  ws-opts:
+    path: /lv
+  name: NL-Amsterda-AS218461-vless-17
   _ip_data:
-    ip: 47.254.149.88
+    ip: 196.240.5.25
     info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS45102 Alibaba (US) Technology Co., Ltd.
-      org: AS45102 Alibaba (US) Technology Co., Ltd.
-      query: 47.254.149.88
+      country: 荷兰
+      countryCode: NL
+      regionName: North Holland
+      city: Amsterdam
+      isp: AS218461 Itentis Group B.V.
+      org: AS218461 Itentis Group B.V.
+      query: 196.240.5.25
       hosting: null
-      asn: AS45102
+      asn: AS218461
     is_residential: false
+  fingerprint: firefox
+- type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  name: EE-Tallinn-AS58065-vless-18
+  _ip_data:
+    ip: 196.196.148.227
+    info:
+      country: EE
+      countryCode: EE
+      regionName: Harjumaa
+      city: Tallinn
+      isp: AS58065 Orion Network Limited
+      org: AS58065 Orion Network Limited
+      query: 196.196.148.227
+      hosting: null
+      asn: AS58065
+    is_residential: false
+  fingerprint: firefox
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-  name: FR-Paris-Scaleway-hysteria-15
+  - h2
+  network: xhttp
+  port: 443
+  server: api.ferrin.uk
+  servername: 96c7d0b7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  xhttp-opts: {}
+  xudp: true
+  name: NL-Amsterda-AS218461-vless-19
   _ip_data:
-    ip: 62.210.124.132
+    ip: 196.240.4.29
     info:
-      country: 法国
-      countryCode: FR
-      regionName: Île-de-France
-      city: Paris
-      isp: AS12876 Scaleway SAS
-      org: AS12876 Scaleway SAS
-      query: 62.210.124.132
+      country: 荷兰
+      countryCode: NL
+      regionName: North Holland
+      city: Amsterdam
+      isp: AS218461 Itentis Group B.V.
+      org: AS218461 Itentis Group B.V.
+      query: 196.240.4.29
       hosting: null
-      asn: AS12876
+      asn: AS218461
     is_residential: false
+  fingerprint: firefox
 - alpn:
   - h2
   encryption: none
@@ -357,14 +451,14 @@ proxies:
     mode: auto
     path: /
   xudp: true
-  name: SC-Victoria-AS218461-vless-16
+  name: NL-Amsterda-AS218461-vless-20
   _ip_data:
     ip: 196.240.4.23
     info:
-      country: SC
-      countryCode: SC
-      regionName: La Rivière Anglaise
-      city: Victoria
+      country: 荷兰
+      countryCode: NL
+      regionName: North Holland
+      city: Amsterdam
       isp: AS218461 Itentis Group B.V.
       org: AS218461 Itentis Group B.V.
       query: 196.240.4.23
@@ -372,155 +466,12 @@ proxies:
       asn: AS218461
     is_residential: false
   fingerprint: chrome
-- type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  name: EE-Tallinn-AS58065-vless-17
-  _ip_data:
-    ip: 196.242.10.27
-    info:
-      country: EE
-      countryCode: EE
-      regionName: Harjumaa
-      city: Tallinn
-      isp: AS58065 Orion Network Limited
-      org: AS58065 Orion Network Limited
-      query: 196.242.10.27
-      hosting: null
-      asn: AS58065
-    is_residential: false
-  fingerprint: firefox
-- alpn:
-  - h2
-  network: xhttp
-  port: 443
-  server: api.ferrin.uk
-  servername: 96c7d0b7.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-  xhttp-opts:
-    host: api.ferrin.uk
-    mode: stream-one
-    path: /fr
-  name: SC-Victoria-AS218461-vless-18
-  _ip_data:
-    ip: 196.240.5.28
-    info:
-      country: SC
-      countryCode: SC
-      regionName: La Rivière Anglaise
-      city: Victoria
-      isp: AS218461 Itentis Group B.V.
-      org: AS218461 Itentis Group B.V.
-      query: 196.240.5.28
-      hosting: null
-      asn: AS218461
-    is_residential: false
-  fingerprint: firefox
-- password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-  name: DE-Frankfur-AS49683-anytls-19
-  _ip_data:
-    ip: 185.85.241.191
-    info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS49683 MASSIVEGRID LTD
-      org: AS49683 MASSIVEGRID LTD
-      query: 185.85.241.191
-      hosting: null
-      asn: AS49683
-    is_residential: false
-- type: vless
-  server: 13.141.51.162
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  network: tcp
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  name: NL-Kerkrade-AS218736-vless-20
-  _ip_data:
-    ip: 13.141.51.162
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: Limburg
-      city: Kerkrade
-      isp: AS218736 H1CLOUD LTD
-      org: AS218736 H1CLOUD LTD
-      query: 13.141.51.162
-      hosting: null
-      asn: AS218736
-    is_residential: false
-  fingerprint: firefox
-- port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-  name: US-Los Ange-Datacamp-http-21
-  _ip_data:
-    ip: 138.199.35.212
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.212
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-San Fran-Cloudflare-http-22
-  _ip_data:
-    ip: 172.64.69.89
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Francisco
-      isp: AS13335 Cloudflare, Inc.
-      org: AS13335 Cloudflare, Inc.
-      query: 172.64.69.89
-      hosting: null
-      asn: AS13335
-    is_residential: false
-  fingerprint: chrome
 - port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  name: US-San Fran-Cloudflare-http-23
+  name: US-San Fran-Cloudflare-http-21
   _ip_data:
     ip: 172.64.68.89
     info:
@@ -535,13 +486,119 @@ proxies:
       asn: AS13335
     is_residential: false
   fingerprint: chrome
+- password: x
+  port: 7167
+  server: by-us-fmt-5-edge-1.bringyour.com
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  tls: true
+  type: http
+  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
+  name: US-Fremont-Hurricane-http-22
+  _ip_data:
+    ip: 65.49.70.70
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Fremont
+      isp: AS6939 Hurricane Electric LLC
+      org: AS6939 Hurricane Electric LLC
+      query: 65.49.70.70
+      hosting: null
+      asn: AS6939
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-San Fran-Cloudflare-http-23
+  _ip_data:
+    ip: 172.64.69.89
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Francisco
+      isp: AS13335 Cloudflare, Inc.
+      org: AS13335 Cloudflare, Inc.
+      query: 172.64.69.89
+      hosting: null
+      asn: AS13335
+    is_residential: false
+  fingerprint: chrome
+- port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: US-Los Ange-Datacamp-http-24
+  _ip_data:
+    ip: 138.199.35.217
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.217
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+  name: US-Los Ange-Datacamp-http-25
+  _ip_data:
+    ip: 138.199.35.201
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.201
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- password: x
+  port: 7125
+  server: fireside.bringyour.com
+  tls: true
+  type: http
+  username: 06H2R66H334S0RS1K8DRTDAS0GO9IQ75NQKBRLMONPADNDLQBDJ50C16D0
+  name: US-Fremont-Hurricane-http-26
+  _ip_data:
+    ip: 65.49.70.92
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Fremont
+      isp: AS6939 Hurricane Electric LLC
+      org: AS6939 Hurricane Electric LLC
+      query: 65.49.70.92
+      hosting: null
+      asn: AS6939
+    is_residential: false
+  fingerprint: chrome
 - port: 9002
   server: 84.17.47.124
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: NL-Amsterda-Datacamp-http-24
+  name: NL-Amsterda-Datacamp-http-27
   _ip_data:
     ip: 84.17.47.124
     info:
@@ -557,12 +614,33 @@ proxies:
     is_residential: false
   fingerprint: chrome
 - port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: NL-Amsterda-Datacamp-http-28
+  _ip_data:
+    ip: 84.17.47.147
+    info:
+      country: 荷兰
+      countryCode: NL
+      regionName: North Holland
+      city: Amsterdam
+      isp: AS60068 Datacamp Limited
+      org: AS60068 Datacamp Limited
+      query: 84.17.47.147
+      hosting: null
+      asn: AS60068
+    is_residential: false
+  fingerprint: chrome
+- port: 9002
   server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: NL-Amsterda-Datacamp-http-25
+  name: NL-Amsterda-Datacamp-http-29
   _ip_data:
     ip: 84.17.47.148
     info:
@@ -577,58 +655,14 @@ proxies:
       asn: AS60068
     is_residential: false
   fingerprint: chrome
-- password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: NL-Amsterda-Datacamp-http-26
-  _ip_data:
-    ip: 84.17.47.123
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS60068 Datacamp Limited
-      org: AS60068 Datacamp Limited
-      query: 84.17.47.123
-      hosting: null
-      asn: AS60068
-    is_residential: false
-  fingerprint: chrome
 - port: 9002
-  server: 158.173.154.1
+  server: 193.176.84.24
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-  name: DE-Frankfur-Datacamp-http-27
+  name: RO-Buchares-M247-http-30
   _ip_data:
-    ip: 158.173.154.1
-    info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 158.173.154.1
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 193.176.84.17
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  name: RO-Buchares-M247-http-28
-  _ip_data:
-    ip: 193.176.84.17
+    ip: 193.176.84.24
     info:
       country: 罗马尼亚
       countryCode: RO
@@ -636,51 +670,9 @@ proxies:
       city: Bucharest
       isp: AS9009 M247 Europe SRL
       org: AS9009 M247 Europe SRL
-      query: 193.176.84.17
+      query: 193.176.84.24
       hosting: null
       asn: AS9009
-    is_residential: false
-  fingerprint: chrome
-- password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: DE-Frankfur-Datacamp-http-29
-  _ip_data:
-    ip: 158.173.154.4
-    info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 158.173.154.4
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 443
-  server: 63.180.250.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: DE-Frankfur-Amazon-http-30
-  _ip_data:
-    ip: 63.180.250.201
-    info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS16509 Amazon.com, Inc.
-      org: AS16509 Amazon.com, Inc.
-      query: 63.180.250.201
-      hosting: null
-      asn: AS16509
     is_residential: false
   fingerprint: chrome
 proxy-groups:
@@ -689,69 +681,69 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - TW-Yuanlin-AS3462-anytls-01
-  - TW-Yuanlin-AS3462-anytls-02
-  - TW-Changhua-AS3462-anytls-03
-  - FI-Helsinki-Hetzner-vless-04
+  - TW-Yongjing-AS3462-anytls-01
+  - TW-Taipei-AS3462-anytls-02
+  - TW-Erlin-AS3462-anytls-03
+  - IT-Milan-AS30088-ss-04
   - IT-Milan-AS30088-ss-05
-  - US-Chicago-AS204770-hysteria2-06
-  - IT-Milan-AS30088-ss-07
-  - IT-Milan-AS30088-ss-08
+  - IT-Milan-AS30088-ss-06
+  - US-Los Ange-Google-hysteria2-07
+  - NL-Amsterda-AS218461-vless-08
   - IT-Milan-AS30088-ss-09
-  - IT-Milan-AS30088-ss-10
-  - PL-Warsaw-AS219506-vless-11
+  - PL-Warsaw-AS59711-vless-10
+  - FR-Paris-Scaleway-hysteria-11
   - IT-Milan-AS30088-ss-12
   - IT-Milan-AS30088-ss-13
-  - DE-Frankfur-Alibaba-ss-14
-  - FR-Paris-Scaleway-hysteria-15
-  - SC-Victoria-AS218461-vless-16
-  - EE-Tallinn-AS58065-vless-17
-  - SC-Victoria-AS218461-vless-18
-  - DE-Frankfur-AS49683-anytls-19
-  - NL-Kerkrade-AS218736-vless-20
-  - US-Los Ange-Datacamp-http-21
-  - US-San Fran-Cloudflare-http-22
+  - IT-Milan-AS30088-ss-14
+  - NL-Amsterda-AS218461-vless-15
+  - IT-Milan-AS30088-ss-16
+  - NL-Amsterda-AS218461-vless-17
+  - EE-Tallinn-AS58065-vless-18
+  - NL-Amsterda-AS218461-vless-19
+  - NL-Amsterda-AS218461-vless-20
+  - US-San Fran-Cloudflare-http-21
+  - US-Fremont-Hurricane-http-22
   - US-San Fran-Cloudflare-http-23
-  - NL-Amsterda-Datacamp-http-24
-  - NL-Amsterda-Datacamp-http-25
-  - NL-Amsterda-Datacamp-http-26
-  - DE-Frankfur-Datacamp-http-27
-  - RO-Buchares-M247-http-28
-  - DE-Frankfur-Datacamp-http-29
-  - DE-Frankfur-Amazon-http-30
+  - US-Los Ange-Datacamp-http-24
+  - US-Los Ange-Datacamp-http-25
+  - US-Fremont-Hurricane-http-26
+  - NL-Amsterda-Datacamp-http-27
+  - NL-Amsterda-Datacamp-http-28
+  - NL-Amsterda-Datacamp-http-29
+  - RO-Buchares-M247-http-30
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - TW-Yuanlin-AS3462-anytls-01
-  - TW-Yuanlin-AS3462-anytls-02
-  - TW-Changhua-AS3462-anytls-03
-  - FI-Helsinki-Hetzner-vless-04
+  - TW-Yongjing-AS3462-anytls-01
+  - TW-Taipei-AS3462-anytls-02
+  - TW-Erlin-AS3462-anytls-03
+  - IT-Milan-AS30088-ss-04
   - IT-Milan-AS30088-ss-05
-  - US-Chicago-AS204770-hysteria2-06
-  - IT-Milan-AS30088-ss-07
-  - IT-Milan-AS30088-ss-08
+  - IT-Milan-AS30088-ss-06
+  - US-Los Ange-Google-hysteria2-07
+  - NL-Amsterda-AS218461-vless-08
   - IT-Milan-AS30088-ss-09
-  - IT-Milan-AS30088-ss-10
-  - PL-Warsaw-AS219506-vless-11
+  - PL-Warsaw-AS59711-vless-10
+  - FR-Paris-Scaleway-hysteria-11
   - IT-Milan-AS30088-ss-12
   - IT-Milan-AS30088-ss-13
-  - DE-Frankfur-Alibaba-ss-14
-  - FR-Paris-Scaleway-hysteria-15
-  - SC-Victoria-AS218461-vless-16
-  - EE-Tallinn-AS58065-vless-17
-  - SC-Victoria-AS218461-vless-18
-  - DE-Frankfur-AS49683-anytls-19
-  - NL-Kerkrade-AS218736-vless-20
-  - US-Los Ange-Datacamp-http-21
-  - US-San Fran-Cloudflare-http-22
+  - IT-Milan-AS30088-ss-14
+  - NL-Amsterda-AS218461-vless-15
+  - IT-Milan-AS30088-ss-16
+  - NL-Amsterda-AS218461-vless-17
+  - EE-Tallinn-AS58065-vless-18
+  - NL-Amsterda-AS218461-vless-19
+  - NL-Amsterda-AS218461-vless-20
+  - US-San Fran-Cloudflare-http-21
+  - US-Fremont-Hurricane-http-22
   - US-San Fran-Cloudflare-http-23
-  - NL-Amsterda-Datacamp-http-24
-  - NL-Amsterda-Datacamp-http-25
-  - NL-Amsterda-Datacamp-http-26
-  - DE-Frankfur-Datacamp-http-27
-  - RO-Buchares-M247-http-28
-  - DE-Frankfur-Datacamp-http-29
-  - DE-Frankfur-Amazon-http-30
+  - US-Los Ange-Datacamp-http-24
+  - US-Los Ange-Datacamp-http-25
+  - US-Fremont-Hurricane-http-26
+  - NL-Amsterda-Datacamp-http-27
+  - NL-Amsterda-Datacamp-http-28
+  - NL-Amsterda-Datacamp-http-29
+  - RO-Buchares-M247-http-30
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
