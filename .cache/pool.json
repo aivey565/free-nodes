@@ -24,7 +24,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -50,7 +50,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -76,7 +76,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -103,7 +103,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -130,7 +130,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -157,7 +157,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-11-10",
       "last_seen": "2026-12-10"
     },
@@ -185,9 +185,9 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -214,7 +214,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-08"
     },
@@ -243,7 +243,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -273,7 +273,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -300,9 +300,9 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 2,
+      "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -329,9 +329,9 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-11"
     },
     {
       "config": {
@@ -364,64 +364,9 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-06"
-    },
-    {
-      "config": {
-        "password": "8bb68d04-6973-11ee-b518-f23c9164ca5d",
-        "port": 443,
-        "server": "fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com",
-        "skip-cert-verify": true,
-        "sni": "fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com",
-        "tls": false,
-        "type": "hysteria2"
-      },
-      "ipinfo": {
-        "ip": "219.77.167.228",
-        "info": {
-          "country": "香港",
-          "countryCode": "HK",
-          "regionName": "Hong Kong",
-          "city": "Hong Kong",
-          "isp": "AS4760 HKT Limited",
-          "org": "AS4760 HKT Limited",
-          "query": "219.77.167.228",
-          "hosting": null,
-          "asn": "AS4760"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-05",
-      "last_seen": ""
-    },
-    {
-      "config": {
-        "password": "a4c9b7cc-a816-11ed-9f65-f23c9164ca5d",
-        "port": 443,
-        "server": "120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com",
-        "sni": "120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com",
-        "tls": false,
-        "type": "hysteria2"
-      },
-      "ipinfo": {
-        "ip": "219.77.167.228",
-        "info": {
-          "country": "香港",
-          "countryCode": "HK",
-          "regionName": "Hong Kong",
-          "city": "Hong Kong",
-          "isp": "AS4760 HKT Limited",
-          "org": "AS4760 HKT Limited",
-          "query": "219.77.167.228",
-          "hosting": null,
-          "asn": "AS4760"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-05",
-      "last_seen": ""
     },
     {
       "config": {
@@ -447,7 +392,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-06",
       "last_seen": ""
     },
@@ -471,7 +416,7 @@
           "asn": "AS33651"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-06",
       "last_seen": ""
     },
@@ -506,7 +451,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-06",
       "last_seen": ""
     },
@@ -540,7 +485,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-08",
       "last_seen": ""
     },
@@ -574,8 +519,60 @@
           "asn": "AS216475"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-10",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "port": 1080,
+        "server": "59.11.209.162",
+        "skip-cert-verify": true,
+        "type": "socks5"
+      },
+      "ipinfo": {
+        "ip": "59.11.209.162",
+        "info": {
+          "country": "韩国",
+          "countryCode": "KR",
+          "regionName": "Gyeonggi-do",
+          "city": "Suwon",
+          "isp": "AS4766 Korea Telecom",
+          "org": "AS4766 Korea Telecom",
+          "query": "59.11.209.162",
+          "hosting": null,
+          "asn": "AS4766"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "password": "aed1cc24-351d-11ef-ba52-f23c9164ca5d",
+        "port": 443,
+        "server": "00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com",
+        "sni": "00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com",
+        "tls": false,
+        "type": "hysteria2"
+      },
+      "ipinfo": {
+        "ip": "119.236.249.180",
+        "info": {
+          "country": "香港",
+          "countryCode": "HK",
+          "regionName": "Hong Kong",
+          "city": "Hong Kong",
+          "isp": "AS4760 HKT Limited",
+          "org": "AS4760 HKT Limited",
+          "query": "119.236.249.180",
+          "hosting": null,
+          "asn": "AS4760"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-11",
       "last_seen": ""
     }
   ]
