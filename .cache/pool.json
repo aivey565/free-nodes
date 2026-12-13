@@ -22,7 +22,7 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-10-14",
       "last_seen": "2026-12-11"
     },
@@ -50,7 +50,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "config": {
@@ -74,7 +74,7 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-10-16",
       "last_seen": "2026-12-11"
     },
@@ -101,7 +101,7 @@
           "asn": "AS3215"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-10-23",
       "last_seen": "2026-12-11"
     },
@@ -130,7 +130,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "config": {
@@ -157,7 +157,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-11-10",
       "last_seen": "2026-12-10"
     },
@@ -185,7 +185,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-12"
     },
@@ -214,7 +214,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-12"
     },
@@ -241,9 +241,9 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-13"
     },
     {
       "config": {
@@ -271,9 +271,9 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-13"
     },
     {
       "config": {
@@ -302,7 +302,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-13"
     },
     {
       "config": {
@@ -331,76 +331,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-12"
-    },
-    {
-      "config": {
-        "network": "ws",
-        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-        "port": 443,
-        "server": "t2w2t2w2.bpca2026.top",
-        "skip-cert-verify": true,
-        "sni": "t2w2t2w2.bpca2026.top",
-        "type": "trojan",
-        "udp": true,
-        "ws-opts": {
-          "headers": {
-            "Host": "t2w2t2w2.bpca2026.top"
-          },
-          "path": "/images"
-        }
-      },
-      "ipinfo": {
-        "ip": "61.223.123.99",
-        "info": {
-          "country": "台湾",
-          "countryCode": "TW",
-          "regionName": "Taiwan",
-          "city": "Changhua",
-          "isp": "AS3462 Data Communication Business Group",
-          "org": "AS3462 Data Communication Business Group",
-          "query": "61.223.123.99",
-          "hosting": null,
-          "asn": "AS3462"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "config": {
-        "network": "ws",
-        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-        "port": 443,
-        "server": "zhilegelian444.bpca2026.top",
-        "skip-cert-verify": true,
-        "sni": "zhilegelian444.bpca2026.top",
-        "type": "trojan",
-        "ws-opts": {
-          "headers": {
-            "Host": "zhilegelian444.bpca2026.top"
-          },
-          "path": "/images"
-        }
-      },
-      "ipinfo": {
-        "ip": "61.224.84.68",
-        "info": {
-          "country": "台湾",
-          "countryCode": "TW",
-          "regionName": "Taiwan",
-          "city": "Tianzhong",
-          "isp": "AS3462 Data Communication Business Group",
-          "org": "AS3462 Data Communication Business Group",
-          "query": "61.224.84.68",
-          "hosting": null,
-          "asn": "AS3462"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-08",
-      "last_seen": ""
+      "last_seen": "2026-12-13"
     },
     {
       "config": {
@@ -432,7 +363,7 @@
           "asn": "AS216475"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-10",
       "last_seen": ""
     },
@@ -457,7 +388,7 @@
           "asn": "AS4766"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-11",
       "last_seen": ""
     },
@@ -484,8 +415,95 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-11",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "password": "1fe082ef-9dce-4481-ae92-fbd53cf2f679",
+        "port": 57180,
+        "server": "media.gosthk.site",
+        "skip-cert-verify": true,
+        "sni": "media.gosthk.site",
+        "type": "anytls",
+        "udp": true
+      },
+      "ipinfo": {
+        "ip": "1.168.189.148",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Yuanlin",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "1.168.189.148",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "type": "socks5",
+        "server": "23.230.200.250",
+        "port": 62000
+      },
+      "ipinfo": {
+        "ip": "23.230.200.250",
+        "info": {
+          "country": "美国",
+          "countryCode": "US",
+          "regionName": "California",
+          "city": "Santa Clara",
+          "isp": "AS33651 Comcast Cable Communications, LLC",
+          "org": "AS33651 Comcast Cable Communications, LLC",
+          "query": "23.230.200.250",
+          "hosting": null,
+          "asn": "AS33651"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "client-fingerprint": "chrome",
+        "network": "ws",
+        "port": 443,
+        "server": "60.248.219.53",
+        "servername": "ty986gfazs.cainiaohub.xyz",
+        "tls": true,
+        "type": "vless",
+        "uuid": "c1c04450-bf71-4049-ad0c-9cf6d94d9f1f",
+        "ws-opts": {
+          "headers": {
+            "Host": "ty986gfazs.cainiaohub.xyz"
+          },
+          "path": "/81574b6b-c9d7-44a0-b83d-dad56e8cb530"
+        }
+      },
+      "ipinfo": {
+        "ip": "60.248.219.53",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Tianzhong",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "60.248.219.53",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-13",
       "last_seen": ""
     }
   ]
