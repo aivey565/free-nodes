@@ -152,6 +152,32 @@ proxies:
   type: anytls
   udp: true
   name: POOL-18-台湾-Taipei
+- network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+  name: POOL-19-台湾-Yuanlin
+- alpn:
+  - h2
+  - http/1.1
+  password: 06def026-5c0e-4161-b983-54c1d700964b
+  port: 27456
+  server: taiji.lol
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+  name: POOL-20-台湾-Taipei
+- password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
+  port: 12344
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+  name: POOL-21-台湾-Taipei
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -176,6 +202,9 @@ proxy-groups:
   - POOL-16-香港-Hong Kong
   - POOL-17-台湾-Taipei
   - POOL-18-台湾-Taipei
+  - POOL-19-台湾-Yuanlin
+  - POOL-20-台湾-Taipei
+  - POOL-21-台湾-Taipei
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -197,6 +226,9 @@ proxy-groups:
   - POOL-16-香港-Hong Kong
   - POOL-17-台湾-Taipei
   - POOL-18-台湾-Taipei
+  - POOL-19-台湾-Yuanlin
+  - POOL-20-台湾-Taipei
+  - POOL-21-台湾-Taipei
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
