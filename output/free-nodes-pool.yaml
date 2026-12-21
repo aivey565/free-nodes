@@ -126,32 +126,20 @@ proxies:
   type: anytls
   name: POOL-14-台湾-Erlin
   fingerprint: chrome
-- port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
-  name: POOL-15-韩国-Suwon
-- password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
-  port: 443
-  server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
-  sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-  name: POOL-16-香港-Hong Kong
 - password: 3dffebd8-311a-4838-8e9b-55f887a044d8
   port: 26558
   server: see.dongliyun.click
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-17-台湾-Taipei
+  name: POOL-15-台湾-Taipei
 - password: 15267f34-bddc-46d2-b274-99a2bd276bad
   port: 35404
   server: see.dongliyun.click
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-18-台湾-Taipei
+  name: POOL-16-台湾-Taipei
 - network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -160,7 +148,7 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-  name: POOL-19-台湾-Yuanlin
+  name: POOL-17-台湾-Yuanlin
 - alpn:
   - h2
   - http/1.1
@@ -170,14 +158,14 @@ proxies:
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-20-台湾-Taipei
+  name: POOL-18-台湾-Taipei
 - password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
   port: 12344
   server: see.dongliyun.click
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-21-台湾-Taipei
+  name: POOL-19-台湾-Taipei
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -198,13 +186,11 @@ proxy-groups:
   - POOL-12-香港-Tin Shui Wai
   - POOL-13-美国-San Jose
   - POOL-14-台湾-Erlin
-  - POOL-15-韩国-Suwon
-  - POOL-16-香港-Hong Kong
-  - POOL-17-台湾-Taipei
+  - POOL-15-台湾-Taipei
+  - POOL-16-台湾-Taipei
+  - POOL-17-台湾-Yuanlin
   - POOL-18-台湾-Taipei
-  - POOL-19-台湾-Yuanlin
-  - POOL-20-台湾-Taipei
-  - POOL-21-台湾-Taipei
+  - POOL-19-台湾-Taipei
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -222,13 +208,11 @@ proxy-groups:
   - POOL-12-香港-Tin Shui Wai
   - POOL-13-美国-San Jose
   - POOL-14-台湾-Erlin
-  - POOL-15-韩国-Suwon
-  - POOL-16-香港-Hong Kong
-  - POOL-17-台湾-Taipei
+  - POOL-15-台湾-Taipei
+  - POOL-16-台湾-Taipei
+  - POOL-17-台湾-Yuanlin
   - POOL-18-台湾-Taipei
-  - POOL-19-台湾-Yuanlin
-  - POOL-20-台湾-Taipei
-  - POOL-21-台湾-Taipei
+  - POOL-19-台湾-Taipei
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
