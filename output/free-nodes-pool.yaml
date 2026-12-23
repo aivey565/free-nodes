@@ -101,21 +101,6 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   name: POOL-12-香港-Tin Shui Wai
-- alpn:
-  - h3
-  congestion-controller: bbr
-  disable-sni: false
-  password: alvin9999.com
-  port: 33556
-  reduce-rtt: false
-  request-timeout: 0
-  server: 198.247.70.193
-  skip-cert-verify: true
-  sni: quick2.634570.xyz
-  type: tuic
-  udp-relay-mode: native
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  name: POOL-13-美国-San Jose
 - password: 0324fbc29561
   port: 443
   server: sdf65h46wr.df6h451rh.xin
@@ -124,22 +109,8 @@ proxies:
   sni: images.ctfassets.net
   tls: true
   type: anytls
-  name: POOL-14-台湾-Erlin
+  name: POOL-13-台湾-Erlin
   fingerprint: chrome
-- password: 3dffebd8-311a-4838-8e9b-55f887a044d8
-  port: 26558
-  server: see.dongliyun.click
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-  name: POOL-15-台湾-Taipei
-- password: 15267f34-bddc-46d2-b274-99a2bd276bad
-  port: 35404
-  server: see.dongliyun.click
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-  name: POOL-16-台湾-Taipei
 - network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -148,7 +119,7 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-  name: POOL-17-台湾-Yuanlin
+  name: POOL-14-台湾-Yuanlin
 - alpn:
   - h2
   - http/1.1
@@ -158,14 +129,49 @@ proxies:
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-18-台湾-Taipei
+  name: POOL-15-台湾-Taipei
 - password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
   port: 12344
   server: see.dongliyun.click
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-19-台湾-Taipei
+  name: POOL-16-台湾-Taipei
+- password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  name: POOL-17-台湾-Yuanlin
+  fingerprint: chrome
+- type: vless
+  server: 216.167.119.178
+  port: 40410
+  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
+  network: tcp
+  tls: true
+  servername: explore.amd.com
+  reality-opts:
+    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
+    short-id: d24288ca
+  name: POOL-18-美国-Los Angeles
+  fingerprint: firefox
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: 20 Mbps
+  x-toolall-mihomo: true
+  name: POOL-19-美国-San Jose
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -184,13 +190,13 @@ proxy-groups:
   - POOL-10-香港-Hong Kong
   - POOL-11-台湾-Yuanlin
   - POOL-12-香港-Tin Shui Wai
-  - POOL-13-美国-San Jose
-  - POOL-14-台湾-Erlin
+  - POOL-13-台湾-Erlin
+  - POOL-14-台湾-Yuanlin
   - POOL-15-台湾-Taipei
   - POOL-16-台湾-Taipei
   - POOL-17-台湾-Yuanlin
-  - POOL-18-台湾-Taipei
-  - POOL-19-台湾-Taipei
+  - POOL-18-美国-Los Angeles
+  - POOL-19-美国-San Jose
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -206,13 +212,13 @@ proxy-groups:
   - POOL-10-香港-Hong Kong
   - POOL-11-台湾-Yuanlin
   - POOL-12-香港-Tin Shui Wai
-  - POOL-13-美国-San Jose
-  - POOL-14-台湾-Erlin
+  - POOL-13-台湾-Erlin
+  - POOL-14-台湾-Yuanlin
   - POOL-15-台湾-Taipei
   - POOL-16-台湾-Taipei
   - POOL-17-台湾-Yuanlin
-  - POOL-18-台湾-Taipei
-  - POOL-19-台湾-Taipei
+  - POOL-18-美国-Los Angeles
+  - POOL-19-美国-San Jose
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
