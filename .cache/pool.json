@@ -24,7 +24,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -50,7 +50,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -76,7 +76,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -101,7 +101,7 @@
           "asn": "AS3215"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-10-23",
       "last_seen": "2026-12-21"
     },
@@ -130,7 +130,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -158,7 +158,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -187,7 +187,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -214,7 +214,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -244,7 +244,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -273,7 +273,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -302,7 +302,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -329,7 +329,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -358,7 +358,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -385,7 +385,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-20",
       "last_seen": ""
     },
@@ -416,7 +416,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21"
     },
@@ -443,7 +443,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21"
     },
@@ -474,7 +474,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "config": {
@@ -505,7 +505,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-23",
       "last_seen": ""
     },
@@ -541,7 +541,91 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
+    },
+    {
+      "config": {
+        "port": 1080,
+        "server": "183.106.215.208",
+        "type": "socks5"
+      },
+      "ipinfo": {
+        "ip": "183.106.215.208",
+        "info": {
+          "country": "韩国",
+          "countryCode": "KR",
+          "regionName": "Gyeongsangbuk-do",
+          "city": "Gyeongju",
+          "isp": "AS4766 Korea Telecom",
+          "org": "AS4766 Korea Telecom",
+          "query": "183.106.215.208",
+          "hosting": null,
+          "asn": "AS4766"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "type": "vless",
+        "server": "216.167.115.108",
+        "port": 443,
+        "uuid": "3fa19440-0e1f-468d-ba4b-fcc5f08d4573",
+        "network": "tcp",
+        "tls": true,
+        "servername": "tt.hysenvedio.top"
+      },
+      "ipinfo": {
+        "ip": "216.167.115.108",
+        "info": {
+          "country": "美国",
+          "countryCode": "US",
+          "regionName": "California",
+          "city": "Los Angeles",
+          "isp": "AS2914 NTT America, Inc.",
+          "org": "AS2914 NTT America, Inc.",
+          "query": "216.167.115.108",
+          "hosting": null,
+          "asn": "AS2914"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "alpn": [
+          "h3"
+        ],
+        "auth-str": "dongtaiwang.com",
+        "down": "100",
+        "port": 35678,
+        "server": "204.202.24.20",
+        "skip-cert-verify": true,
+        "type": "hysteria",
+        "up": "100",
+        "x-toolall-mihomo": true
+      },
+      "ipinfo": {
+        "ip": "204.202.24.20",
+        "info": {
+          "country": "美国",
+          "countryCode": "US",
+          "regionName": "California",
+          "city": "San Jose",
+          "isp": "AS2914 NTT America, Inc.",
+          "org": "AS2914 NTT America, Inc.",
+          "query": "204.202.24.20",
+          "hosting": null,
+          "asn": "AS2914"
+        }
+      },
+      "fail_days": 0,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     }
   ]
 }

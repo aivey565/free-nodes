@@ -172,6 +172,30 @@ proxies:
   up: 20 Mbps
   x-toolall-mihomo: true
   name: POOL-19-美国-San Jose
+- port: 1080
+  server: 183.106.215.208
+  type: socks5
+  name: POOL-20-韩国-Gyeongju
+- type: vless
+  server: 216.167.115.108
+  port: 443
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+  network: tcp
+  tls: true
+  servername: tt.hysenvedio.top
+  name: POOL-21-美国-Los Angeles
+  fingerprint: chrome
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  port: 35678
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+  name: POOL-22-美国-San Jose
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -197,6 +221,9 @@ proxy-groups:
   - POOL-17-台湾-Yuanlin
   - POOL-18-美国-Los Angeles
   - POOL-19-美国-San Jose
+  - POOL-20-韩国-Gyeongju
+  - POOL-21-美国-Los Angeles
+  - POOL-22-美国-San Jose
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -219,6 +246,9 @@ proxy-groups:
   - POOL-17-台湾-Yuanlin
   - POOL-18-美国-Los Angeles
   - POOL-19-美国-San Jose
+  - POOL-20-韩国-Gyeongju
+  - POOL-21-美国-Los Angeles
+  - POOL-22-美国-San Jose
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
