@@ -111,15 +111,6 @@ proxies:
   type: anytls
   name: POOL-13-台湾-Erlin
   fingerprint: chrome
-- network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
-  name: POOL-14-台湾-Yuanlin
 - alpn:
   - h2
   - http/1.1
@@ -129,14 +120,14 @@ proxies:
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-15-台湾-Taipei
+  name: POOL-14-台湾-Taipei
 - password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
   port: 12344
   server: see.dongliyun.click
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-16-台湾-Taipei
+  name: POOL-15-台湾-Taipei
 - password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
@@ -145,7 +136,7 @@ proxies:
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-  name: POOL-17-台湾-Yuanlin
+  name: POOL-16-台湾-Yuanlin
   fingerprint: chrome
 - type: vless
   server: 216.167.119.178
@@ -157,7 +148,7 @@ proxies:
   reality-opts:
     public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
     short-id: d24288ca
-  name: POOL-18-美国-Los Angeles
+  name: POOL-17-美国-Los Angeles
   fingerprint: firefox
 - alpn:
   - h3
@@ -171,11 +162,11 @@ proxies:
   type: hysteria
   up: 20 Mbps
   x-toolall-mihomo: true
-  name: POOL-19-美国-San Jose
+  name: POOL-18-美国-San Jose
 - port: 1080
   server: 183.106.215.208
   type: socks5
-  name: POOL-20-韩国-Gyeongju
+  name: POOL-19-韩国-Gyeongju
 - type: vless
   server: 216.167.115.108
   port: 443
@@ -183,7 +174,7 @@ proxies:
   network: tcp
   tls: true
   servername: tt.hysenvedio.top
-  name: POOL-21-美国-Los Angeles
+  name: POOL-20-美国-Los Angeles
   fingerprint: chrome
 - alpn:
   - h3
@@ -195,7 +186,15 @@ proxies:
   type: hysteria
   up: '100'
   x-toolall-mihomo: true
-  name: POOL-22-美国-San Jose
+  name: POOL-21-美国-San Jose
+- port: 443
+  server: 176.94.74.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: POOL-22-德国-Laatzen
+  fingerprint: chrome
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -215,15 +214,15 @@ proxy-groups:
   - POOL-11-台湾-Yuanlin
   - POOL-12-香港-Tin Shui Wai
   - POOL-13-台湾-Erlin
-  - POOL-14-台湾-Yuanlin
+  - POOL-14-台湾-Taipei
   - POOL-15-台湾-Taipei
-  - POOL-16-台湾-Taipei
-  - POOL-17-台湾-Yuanlin
-  - POOL-18-美国-Los Angeles
-  - POOL-19-美国-San Jose
-  - POOL-20-韩国-Gyeongju
-  - POOL-21-美国-Los Angeles
-  - POOL-22-美国-San Jose
+  - POOL-16-台湾-Yuanlin
+  - POOL-17-美国-Los Angeles
+  - POOL-18-美国-San Jose
+  - POOL-19-韩国-Gyeongju
+  - POOL-20-美国-Los Angeles
+  - POOL-21-美国-San Jose
+  - POOL-22-德国-Laatzen
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -240,15 +239,15 @@ proxy-groups:
   - POOL-11-台湾-Yuanlin
   - POOL-12-香港-Tin Shui Wai
   - POOL-13-台湾-Erlin
-  - POOL-14-台湾-Yuanlin
+  - POOL-14-台湾-Taipei
   - POOL-15-台湾-Taipei
-  - POOL-16-台湾-Taipei
-  - POOL-17-台湾-Yuanlin
-  - POOL-18-美国-Los Angeles
-  - POOL-19-美国-San Jose
-  - POOL-20-韩国-Gyeongju
-  - POOL-21-美国-Los Angeles
-  - POOL-22-美国-San Jose
+  - POOL-16-台湾-Yuanlin
+  - POOL-17-美国-Los Angeles
+  - POOL-18-美国-San Jose
+  - POOL-19-韩国-Gyeongju
+  - POOL-20-美国-Los Angeles
+  - POOL-21-美国-San Jose
+  - POOL-22-德国-Laatzen
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50

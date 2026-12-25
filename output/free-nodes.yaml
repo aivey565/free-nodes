@@ -5,279 +5,33 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  type: ss
   udp: true
-  _from_pool: true
-  name: TW-Yuanlin-AS3462-anytls-01
+  name: DE-Frankfur-Datacamp-ss-01
   _ip_data:
-    ip: 122.118.144.96
+    ip: 82.153.62.145
     info:
-      country: 台湾
-      countryCode: TW
-      regionName: Taiwan
-      city: Yuanlin
-      isp: AS3462 Data Communication Business Group
-      org: AS3462 Data Communication Business Group
-      query: 122.118.144.96
+      country: 德国
+      countryCode: DE
+      regionName: Hesse
+      city: Frankfurt am Main
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 82.153.62.145
       hosting: null
-      asn: AS3462
-    is_residential: true
-- client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-  name: TW-Chang-hu-AS3462-anytls-02
-  _ip_data:
-    ip: 125.224.60.61
-    info:
-      country: 台湾
-      countryCode: TW
-      regionName: Taiwan
-      city: Chang-hua
-      isp: AS3462 Data Communication Business Group
-      org: AS3462 Data Communication Business Group
-      query: 125.224.60.61
-      hosting: null
-      asn: AS3462
-    is_residential: true
-- client-fingerprint: chrome
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-  name: TW-Yuanlin-AS3462-anytls-03
-  _ip_data:
-    ip: 111.252.180.234
-    info:
-      country: 台湾
-      countryCode: TW
-      regionName: Taiwan
-      city: Yuanlin
-      isp: AS3462 Data Communication Business Group
-      org: AS3462 Data Communication Business Group
-      query: 111.252.180.234
-      hosting: null
-      asn: AS3462
-    is_residential: true
-- password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-  name: TW-Yuanlin-AS3462-anytls-04
-  _ip_data:
-    ip: 122.118.138.214
-    info:
-      country: 台湾
-      countryCode: TW
-      regionName: Taiwan
-      city: Yuanlin
-      isp: AS3462 Data Communication Business Group
-      org: AS3462 Data Communication Business Group
-      query: 122.118.138.214
-      hosting: null
-      asn: AS3462
-    is_residential: true
-- password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
-  _from_pool: true
-  name: TW-Erlin-AS3462-anytls-05
-  _ip_data:
-    ip: 111.246.53.113
-    info:
-      country: 台湾
-      countryCode: TW
-      regionName: Taiwan
-      city: Erlin
-      isp: AS3462 Data Communication Business Group
-      org: AS3462 Data Communication Business Group
-      query: 111.246.53.113
-      hosting: null
-      asn: AS3462
-    is_residential: true
-  fingerprint: chrome
-- password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-  name: US-Las Vega-AS53667-anytls-06
-  _ip_data:
-    ip: 209.141.54.235
-    info:
-      country: 美国
-      countryCode: US
-      regionName: Nevada
-      city: Las Vegas
-      isp: AS53667 FranTech Solutions
-      org: AS53667 FranTech Solutions
-      query: 209.141.54.235
-      hosting: null
-      asn: AS53667
+      asn: AS212238
     is_residential: false
-- auth: 21a94b87-449a-4542-8537-af5f97599d5b
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
-  ports: 33000-39000
-  server: hy1.kipfel.dev
-  skip-cert-verify: true
-  sni: hy1.kipfel.dev
-  type: hysteria2
-  udp: true
-  name: BR-Vinhedo-Oracle-hysteria2-07
-  _ip_data:
-    ip: 134.65.224.86
-    info:
-      country: 巴西
-      countryCode: BR
-      regionName: São Paulo
-      city: Vinhedo
-      isp: AS31898 Oracle Corporation
-      org: AS31898 Oracle Corporation
-      query: 134.65.224.86
-      hosting: null
-      asn: AS31898
-    is_residential: false
-- alpn:
-  - http/1.1
-  network: ws
-  port: 443
-  server: 104.18.37.154
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-  name: US-San Fran-Cloudflare-vless-08
-  _ip_data:
-    ip: 104.18.37.154
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Francisco
-      isp: AS13335 Cloudflare, Inc.
-      org: AS13335 Cloudflare, Inc.
-      query: 104.18.37.154
-      hosting: null
-      asn: AS13335
-    is_residential: false
-  fingerprint: chrome
-- alpn:
-  - http/1.1
-  network: ws
-  port: 443
-  server: 188.164.248.143
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-  name: NL-Amsterda-Cloudflare-vless-09
-  _ip_data:
-    ip: 188.164.248.143
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS209242 Cloudflare London, LLC
-      org: AS209242 Cloudflare London, LLC
-      query: 188.164.248.143
-      hosting: null
-      asn: AS209242
-    is_residential: false
-  fingerprint: chrome
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  port: 20022
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11
-  name: US-San Jose-PEG-hysteria-10
-  _ip_data:
-    ip: 137.175.82.41
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Jose
-      isp: AS54600 PEG TECH INC
-      org: AS54600 PEG TECH INC
-      query: 137.175.82.41
-      hosting: null
-      asn: AS54600
-    is_residential: false
-- alpn:
-  - http/1.1
-  network: ws
-  port: 443
-  server: cu.877774.xyz
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-  name: US-San Fran-Cloudflare-vless-11
-  _ip_data:
-    ip: 172.64.145.202
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Francisco
-      isp: AS13335 Cloudflare, Inc.
-      org: AS13335 Cloudflare, Inc.
-      query: 172.64.145.202
-      hosting: null
-      asn: AS13335
-    is_residential: false
-  fingerprint: chrome
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.244.213.27
   type: ss
   udp: true
-  name: BR-São Paul-Datacamp-ss-12
+  name: BR-São Paul-Datacamp-ss-02
   _ip_data:
     ip: 151.244.213.27
     info:
@@ -294,10 +48,30 @@ proxies:
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.244.213.45
+  type: ss
+  udp: true
+  name: BR-São Paul-Datacamp-ss-03
+  _ip_data:
+    ip: 151.244.213.45
+    info:
+      country: 巴西
+      countryCode: BR
+      regionName: São Paulo
+      city: São Paulo
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 151.244.213.45
+      hosting: null
+      asn: AS212238
+    is_residential: false
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 151.244.213.9
   type: ss
   udp: true
-  name: BR-São Paul-Datacamp-ss-13
+  name: BR-São Paul-Datacamp-ss-04
   _ip_data:
     ip: 151.244.213.9
     info:
@@ -311,54 +85,74 @@ proxies:
       hosting: null
       asn: AS212238
     is_residential: false
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.244.213.54
+  type: ss
+  udp: true
+  name: BR-São Paul-Datacamp-ss-05
+  _ip_data:
+    ip: 151.244.213.54
+    info:
+      country: 巴西
+      countryCode: BR
+      regionName: São Paulo
+      city: São Paulo
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 151.244.213.54
+      hosting: null
+      asn: AS212238
+    is_residential: false
 - alterId: 0
   cipher: auto
-  port: 11371
-  server: 82.110.60.6
+  port: 1270
+  server: 82.153.62.44
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: AT-Vienna-Datacamp-vmess-14
+  name: DE-Frankfur-Datacamp-vmess-06
   _ip_data:
-    ip: 82.110.60.6
+    ip: 82.153.62.44
     info:
-      country: 奥地利
-      countryCode: AT
-      regionName: Vienna
-      city: Vienna
+      country: 德国
+      countryCode: DE
+      regionName: Hesse
+      city: Frankfurt am Main
       isp: AS212238 Datacamp Limited
       org: AS212238 Datacamp Limited
-      query: 82.110.60.6
+      query: 82.153.62.44
       hosting: null
       asn: AS212238
     is_residential: false
   fingerprint: chrome
 - alterId: 0
   cipher: auto
-  port: 1270
-  server: 151.247.78.35
+  port: 11371
+  server: 202.50.253.69
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: ES-Madrid-Datacamp-vmess-15
+  name: IT-Milan-AS30088-vmess-07
   _ip_data:
-    ip: 151.247.78.35
+    ip: 202.50.253.69
     info:
-      country: 西班牙
-      countryCode: ES
-      regionName: Madrid
-      city: Madrid
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 151.247.78.35
+      country: 意大利
+      countryCode: IT
+      regionName: Lombardy
+      city: Milan
+      isp: AS30088 GTHost
+      org: AS30088 GTHost
+      query: 202.50.253.69
       hosting: null
-      asn: AS212238
+      asn: AS30088
     is_residential: false
   fingerprint: chrome
 - alterId: 0
@@ -371,7 +165,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: DE-Frankfur-AS30088-vmess-16
+  name: DE-Frankfur-AS30088-vmess-08
   _ip_data:
     ip: 64.204.147.69
     info:
@@ -386,53 +180,161 @@ proxies:
       asn: AS30088
     is_residential: false
   fingerprint: chrome
-- type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  network: xhttp
+  port: 8443
+  server: us1.relaysurf.icu
+  servername: us1.relaysurf.icu
   tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-  name: BE-Brussels-Datacamp-vmess-17
+  type: vless
+  udp: true
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  xhttp-opts:
+    host: us1.relaysurf.icu
+    mode: packet-up
+    path: /connect
+  name: US-New York-AS210558-vless-09
   _ip_data:
-    ip: 82.152.192.231
+    ip: 124.198.132.54
     info:
-      country: 比利时
-      countryCode: BE
-      regionName: Brussels Capital
-      city: Brussels
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 82.152.192.231
+      country: 美国
+      countryCode: US
+      regionName: New York
+      city: New York City
+      isp: AS210558 1337 Services GmbH
+      org: AS210558 1337 Services GmbH
+      query: 124.198.132.54
       hosting: null
-      asn: AS212238
+      asn: AS210558
     is_residential: false
   fingerprint: chrome
 - alterId: 0
   cipher: auto
   port: 1270
-  server: 68.67.199.44
+  server: 64.204.147.53
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: US-Atlanta-AS30088-vmess-18
+  name: DE-Frankfur-AS30088-vmess-10
   _ip_data:
-    ip: 68.67.199.44
+    ip: 64.204.147.53
+    info:
+      country: 德国
+      countryCode: DE
+      regionName: Hesse
+      city: Frankfurt am Main
+      isp: AS30088 GTHost
+      org: AS30088 GTHost
+      query: 64.204.147.53
+      hosting: null
+      asn: AS30088
+    is_residential: false
+  fingerprint: chrome
+- network: xhttp
+  port: 443
+  server: es1.efv.me
+  servername: es1.efv.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+  name: ES-Madrid-AS219359-vless-11
+  _ip_data:
+    ip: 157.228.69.151
+    info:
+      country: 西班牙
+      countryCode: ES
+      regionName: Madrid
+      city: Madrid
+      isp: AS219359 Edge Core FZE
+      org: AS219359 Edge Core FZE
+      query: 157.228.69.151
+      hosting: null
+      asn: AS219359
+    is_residential: false
+  fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 64.204.147.251
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: DE-Frankfur-AS30088-vmess-12
+  _ip_data:
+    ip: 64.204.147.251
+    info:
+      country: 德国
+      countryCode: DE
+      regionName: Hesse
+      city: Frankfurt am Main
+      isp: AS30088 GTHost
+      org: AS30088 GTHost
+      query: 64.204.147.251
+      hosting: null
+      asn: AS30088
+    is_residential: false
+  fingerprint: chrome
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: 20 Mbps
+  x-toolall-mihomo: true
+  _from_pool: true
+  name: US-San Jose-AS2914-hysteria-13
+  _ip_data:
+    ip: 204.202.24.21
     info:
       country: 美国
       countryCode: US
-      regionName: Georgia
-      city: Atlanta
+      regionName: California
+      city: San Jose
+      isp: AS2914 NTT America, Inc.
+      org: AS2914 NTT America, Inc.
+      query: 204.202.24.21
+      hosting: null
+      asn: AS2914
+    is_residential: true
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: DE-Frankfur-AS30088-vmess-14
+  _ip_data:
+    ip: 64.204.147.161
+    info:
+      country: 德国
+      countryCode: DE
+      regionName: Hesse
+      city: Frankfurt am Main
       isp: AS30088 GTHost
       org: AS30088 GTHost
-      query: 68.67.199.44
+      query: 64.204.147.161
       hosting: null
       asn: AS30088
     is_residential: false
@@ -447,7 +349,7 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: DE-Frankfur-AS30088-vmess-19
+  name: DE-Frankfur-AS30088-vmess-15
   _ip_data:
     ip: 64.204.147.89
     info:
@@ -462,30 +364,234 @@ proxies:
       asn: AS30088
     is_residential: false
   fingerprint: chrome
-- type: vmess
-  server: 185.230.230.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
+- type: vless
+  server: 153.56.231.178
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-  name: US-Washingt-AS63023-vmess-20
+  servername: 6d0d3ct.se5.h1clayd.shop
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  name: DE-Frankfur-AS58212-vless-16
   _ip_data:
-    ip: 185.230.230.17
+    ip: 153.56.231.178
+    info:
+      country: 德国
+      countryCode: DE
+      regionName: Hesse
+      city: Frankfurt am Main
+      isp: AS58212 dataforest GmbH
+      org: AS58212 dataforest GmbH
+      query: 153.56.231.178
+      hosting: null
+      asn: AS58212
+    is_residential: false
+  fingerprint: random
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  port: 35678
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+  _from_pool: true
+  name: US-San Jose-AS2914-hysteria-17
+  _ip_data:
+    ip: 204.202.24.20
     info:
       country: 美国
       countryCode: US
-      regionName: District of Columbia
-      city: Washington
-      isp: AS63023 GTHost
-      org: AS63023 GTHost
-      query: 185.230.230.17
+      regionName: California
+      city: San Jose
+      isp: AS2914 NTT America, Inc.
+      org: AS2914 NTT America, Inc.
+      query: 204.202.24.20
       hosting: null
-      asn: AS63023
+      asn: AS2914
+    is_residential: true
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 151.244.213.53
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: BR-São Paul-Datacamp-vmess-18
+  _ip_data:
+    ip: 151.244.213.53
+    info:
+      country: 巴西
+      countryCode: BR
+      regionName: São Paulo
+      city: São Paulo
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 151.244.213.53
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: 20
+  name: FR-Paris-Scaleway-hysteria-19
+  _ip_data:
+    ip: 195.154.44.227
+    info:
+      country: 法国
+      countryCode: FR
+      regionName: Île-de-France
+      city: Paris
+      isp: AS12876 Scaleway SAS
+      org: AS12876 Scaleway SAS
+      query: 195.154.44.227
+      hosting: null
+      asn: AS12876
+    is_residential: false
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  type: hysteria
+  up: 11
+  name: FR-Paris-Scaleway-hysteria-20
+  _ip_data:
+    ip: 163.172.117.163
+    info:
+      country: 法国
+      countryCode: FR
+      regionName: Île-de-France
+      city: Paris
+      isp: AS12876 Scaleway SAS
+      org: AS12876 Scaleway SAS
+      query: 163.172.117.163
+      hosting: null
+      asn: AS12876
+    is_residential: false
+- port: 443
+  server: fan.365747.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: bnVsbDpudWxs
+  name: US-San Jose-PEG-http-21
+  _ip_data:
+    ip: 137.175.22.5
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS54600 PEG TECH INC
+      org: AS54600 PEG TECH INC
+      query: 137.175.22.5
+      hosting: null
+      asn: AS54600
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 137.175.22.52
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-San Jose-PEG-http-22
+  _ip_data:
+    ip: 137.175.22.52
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS54600 PEG TECH INC
+      org: AS54600 PEG TECH INC
+      query: 137.175.22.52
+      hosting: null
+      asn: AS54600
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 137.175.22.96
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-San Jose-PEG-http-23
+  _ip_data:
+    ip: 137.175.22.96
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS54600 PEG TECH INC
+      org: AS54600 PEG TECH INC
+      query: 137.175.22.96
+      hosting: null
+      asn: AS54600
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Dallas-AS29802-http-24
+  _ip_data:
+    ip: 23.133.176.14
+    info:
+      country: 美国
+      countryCode: US
+      regionName: Texas
+      city: Dallas
+      isp: AS29802 HIVELOCITY, Inc.
+      org: AS29802 HIVELOCITY, Inc.
+      query: 23.133.176.14
+      hosting: null
+      asn: AS29802
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-San Fran-Cloudflare-http-25
+  _ip_data:
+    ip: 172.64.68.89
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Francisco
+      isp: AS13335 Cloudflare, Inc.
+      org: AS13335 Cloudflare, Inc.
+      query: 172.64.68.89
+      hosting: null
+      asn: AS13335
     is_residential: false
   fingerprint: chrome
 - port: 443
@@ -494,7 +600,7 @@ proxies:
   tls: true
   type: http
   udp: true
-  name: US-San Fran-Cloudflare-http-21
+  name: US-San Fran-Cloudflare-http-26
   _ip_data:
     ip: 172.64.69.89
     info:
@@ -509,198 +615,90 @@ proxies:
       asn: AS13335
     is_residential: false
   fingerprint: chrome
-- password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  name: TW-Yuanlin-AS3462-http-22
-  _ip_data:
-    ip: 111.246.24.182
-    info:
-      country: 台湾
-      countryCode: TW
-      regionName: Taiwan
-      city: Yuanlin
-      isp: AS3462 Data Communication Business Group
-      org: AS3462 Data Communication Business Group
-      query: 111.246.24.182
-      hosting: null
-      asn: AS3462
-    is_residential: true
-  fingerprint: chrome
-- port: 9002
-  server: 84.17.47.148
+- port: 443
+  server: 3.224.225.34
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: NL-Amsterda-Datacamp-http-23
+  name: US-Ashburn-Amazon-http-27
   _ip_data:
-    ip: 84.17.47.148
+    ip: 3.224.225.34
     info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS60068 Datacamp Limited
-      org: AS60068 Datacamp Limited
-      query: 84.17.47.148
+      country: 美国
+      countryCode: US
+      regionName: Virginia
+      city: Ashburn
+      isp: AS14618 Amazon.com, Inc.
+      org: AS14618 Amazon.com, Inc.
+      query: 3.224.225.34
       hosting: null
-      asn: AS60068
+      asn: AS14618
     is_residential: false
   fingerprint: chrome
-- port: 9002
-  server: 158.173.154.5
+- port: 443
+  server: 64.98.50.100
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: DE-Frankfur-Datacamp-http-24
+  name: US-Englewoo-AS32133-http-28
   _ip_data:
-    ip: 158.173.154.5
+    ip: 64.98.50.100
     info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 158.173.154.5
+      country: 美国
+      countryCode: US
+      regionName: Colorado
+      city: Englewood
+      isp: AS32133 Ting Fiber Inc.
+      org: AS32133 Ting Fiber Inc.
+      query: 64.98.50.100
       hosting: null
-      asn: AS212238
+      asn: AS32133
     is_residential: false
   fingerprint: chrome
-- port: 9002
-  server: 158.173.154.1
+- port: 443
+  server: 38.28.193.188
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: DE-Frankfur-Datacamp-http-25
+  name: US-San Jose-PEG-http-29
   _ip_data:
-    ip: 158.173.154.1
+    ip: 38.28.193.188
     info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 158.173.154.1
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS398823 PEG TECH INC
+      org: AS398823 PEG TECH INC
+      query: 38.28.193.188
       hosting: null
-      asn: AS212238
+      asn: AS398823
     is_residential: false
   fingerprint: chrome
-- port: 9002
-  server: 84.17.47.147
+- password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: NL-Amsterda-Datacamp-http-26
+  username: testuser1
+  name: US-San Fran-DigitalOcean-http-30
   _ip_data:
-    ip: 84.17.47.147
+    ip: 162.243.146.243
     info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS60068 Datacamp Limited
-      org: AS60068 Datacamp Limited
-      query: 84.17.47.147
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Francisco
+      isp: AS14061 DigitalOcean, LLC
+      org: AS14061 DigitalOcean, LLC
+      query: 162.243.146.243
       hosting: null
-      asn: AS60068
-    is_residential: false
-  fingerprint: chrome
-- password: None
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: NL-Amsterda-Datacamp-http-27
-  _ip_data:
-    ip: 84.17.47.149
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS60068 Datacamp Limited
-      org: AS60068 Datacamp Limited
-      query: 84.17.47.149
-      hosting: null
-      asn: AS60068
-    is_residential: false
-  fingerprint: chrome
-- password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: DE-Frankfur-Datacamp-http-28
-  _ip_data:
-    ip: 158.173.154.4
-    info:
-      country: 德国
-      countryCode: DE
-      regionName: Hesse
-      city: Frankfurt am Main
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 158.173.154.4
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: NL-Amsterda-Datacamp-http-29
-  _ip_data:
-    ip: 84.17.47.125
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS60068 Datacamp Limited
-      org: AS60068 Datacamp Limited
-      query: 84.17.47.125
-      hosting: null
-      asn: AS60068
-    is_residential: false
-  fingerprint: chrome
-- password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: NL-Amsterda-Datacamp-http-30
-  _ip_data:
-    ip: 84.17.47.123
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS60068 Datacamp Limited
-      org: AS60068 Datacamp Limited
-      query: 84.17.47.123
-      hosting: null
-      asn: AS60068
+      asn: AS14061
     is_residential: false
   fingerprint: chrome
 proxy-groups:
@@ -709,69 +707,69 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - TW-Yuanlin-AS3462-anytls-01
-  - TW-Chang-hu-AS3462-anytls-02
-  - TW-Yuanlin-AS3462-anytls-03
-  - TW-Yuanlin-AS3462-anytls-04
-  - TW-Erlin-AS3462-anytls-05
-  - US-Las Vega-AS53667-anytls-06
-  - BR-Vinhedo-Oracle-hysteria2-07
-  - US-San Fran-Cloudflare-vless-08
-  - NL-Amsterda-Cloudflare-vless-09
-  - US-San Jose-PEG-hysteria-10
-  - US-San Fran-Cloudflare-vless-11
-  - BR-São Paul-Datacamp-ss-12
-  - BR-São Paul-Datacamp-ss-13
-  - AT-Vienna-Datacamp-vmess-14
-  - ES-Madrid-Datacamp-vmess-15
-  - DE-Frankfur-AS30088-vmess-16
-  - BE-Brussels-Datacamp-vmess-17
-  - US-Atlanta-AS30088-vmess-18
-  - DE-Frankfur-AS30088-vmess-19
-  - US-Washingt-AS63023-vmess-20
-  - US-San Fran-Cloudflare-http-21
-  - TW-Yuanlin-AS3462-http-22
-  - NL-Amsterda-Datacamp-http-23
-  - DE-Frankfur-Datacamp-http-24
-  - DE-Frankfur-Datacamp-http-25
-  - NL-Amsterda-Datacamp-http-26
-  - NL-Amsterda-Datacamp-http-27
-  - DE-Frankfur-Datacamp-http-28
-  - NL-Amsterda-Datacamp-http-29
-  - NL-Amsterda-Datacamp-http-30
+  - DE-Frankfur-Datacamp-ss-01
+  - BR-São Paul-Datacamp-ss-02
+  - BR-São Paul-Datacamp-ss-03
+  - BR-São Paul-Datacamp-ss-04
+  - BR-São Paul-Datacamp-ss-05
+  - DE-Frankfur-Datacamp-vmess-06
+  - IT-Milan-AS30088-vmess-07
+  - DE-Frankfur-AS30088-vmess-08
+  - US-New York-AS210558-vless-09
+  - DE-Frankfur-AS30088-vmess-10
+  - ES-Madrid-AS219359-vless-11
+  - DE-Frankfur-AS30088-vmess-12
+  - US-San Jose-AS2914-hysteria-13
+  - DE-Frankfur-AS30088-vmess-14
+  - DE-Frankfur-AS30088-vmess-15
+  - DE-Frankfur-AS58212-vless-16
+  - US-San Jose-AS2914-hysteria-17
+  - BR-São Paul-Datacamp-vmess-18
+  - FR-Paris-Scaleway-hysteria-19
+  - FR-Paris-Scaleway-hysteria-20
+  - US-San Jose-PEG-http-21
+  - US-San Jose-PEG-http-22
+  - US-San Jose-PEG-http-23
+  - US-Dallas-AS29802-http-24
+  - US-San Fran-Cloudflare-http-25
+  - US-San Fran-Cloudflare-http-26
+  - US-Ashburn-Amazon-http-27
+  - US-Englewoo-AS32133-http-28
+  - US-San Jose-PEG-http-29
+  - US-San Fran-DigitalOcean-http-30
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - TW-Yuanlin-AS3462-anytls-01
-  - TW-Chang-hu-AS3462-anytls-02
-  - TW-Yuanlin-AS3462-anytls-03
-  - TW-Yuanlin-AS3462-anytls-04
-  - TW-Erlin-AS3462-anytls-05
-  - US-Las Vega-AS53667-anytls-06
-  - BR-Vinhedo-Oracle-hysteria2-07
-  - US-San Fran-Cloudflare-vless-08
-  - NL-Amsterda-Cloudflare-vless-09
-  - US-San Jose-PEG-hysteria-10
-  - US-San Fran-Cloudflare-vless-11
-  - BR-São Paul-Datacamp-ss-12
-  - BR-São Paul-Datacamp-ss-13
-  - AT-Vienna-Datacamp-vmess-14
-  - ES-Madrid-Datacamp-vmess-15
-  - DE-Frankfur-AS30088-vmess-16
-  - BE-Brussels-Datacamp-vmess-17
-  - US-Atlanta-AS30088-vmess-18
-  - DE-Frankfur-AS30088-vmess-19
-  - US-Washingt-AS63023-vmess-20
-  - US-San Fran-Cloudflare-http-21
-  - TW-Yuanlin-AS3462-http-22
-  - NL-Amsterda-Datacamp-http-23
-  - DE-Frankfur-Datacamp-http-24
-  - DE-Frankfur-Datacamp-http-25
-  - NL-Amsterda-Datacamp-http-26
-  - NL-Amsterda-Datacamp-http-27
-  - DE-Frankfur-Datacamp-http-28
-  - NL-Amsterda-Datacamp-http-29
-  - NL-Amsterda-Datacamp-http-30
+  - DE-Frankfur-Datacamp-ss-01
+  - BR-São Paul-Datacamp-ss-02
+  - BR-São Paul-Datacamp-ss-03
+  - BR-São Paul-Datacamp-ss-04
+  - BR-São Paul-Datacamp-ss-05
+  - DE-Frankfur-Datacamp-vmess-06
+  - IT-Milan-AS30088-vmess-07
+  - DE-Frankfur-AS30088-vmess-08
+  - US-New York-AS210558-vless-09
+  - DE-Frankfur-AS30088-vmess-10
+  - ES-Madrid-AS219359-vless-11
+  - DE-Frankfur-AS30088-vmess-12
+  - US-San Jose-AS2914-hysteria-13
+  - DE-Frankfur-AS30088-vmess-14
+  - DE-Frankfur-AS30088-vmess-15
+  - DE-Frankfur-AS58212-vless-16
+  - US-San Jose-AS2914-hysteria-17
+  - BR-São Paul-Datacamp-vmess-18
+  - FR-Paris-Scaleway-hysteria-19
+  - FR-Paris-Scaleway-hysteria-20
+  - US-San Jose-PEG-http-21
+  - US-San Jose-PEG-http-22
+  - US-San Jose-PEG-http-23
+  - US-Dallas-AS29802-http-24
+  - US-San Fran-Cloudflare-http-25
+  - US-San Fran-Cloudflare-http-26
+  - US-Ashburn-Amazon-http-27
+  - US-Englewoo-AS32133-http-28
+  - US-San Jose-PEG-http-29
+  - US-San Fran-DigitalOcean-http-30
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
