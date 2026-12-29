@@ -126,19 +126,6 @@ proxies:
   up: 20 Mbps
   x-toolall-mihomo: true
   name: POOL-14-美国-San Jose
-- port: 1080
-  server: 183.106.215.208
-  type: socks5
-  name: POOL-15-韩国-Gyeongju
-- type: vless
-  server: 216.167.115.108
-  port: 443
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-  network: tcp
-  tls: true
-  servername: tt.hysenvedio.top
-  name: POOL-16-美国-Los Angeles
-  fingerprint: chrome
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -149,14 +136,14 @@ proxies:
   type: hysteria
   up: '100'
   x-toolall-mihomo: true
-  name: POOL-17-美国-San Jose
+  name: POOL-15-美国-San Jose
 - port: 443
   server: 176.94.74.21
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: POOL-18-德国-Laatzen
+  name: POOL-16-德国-Laatzen
   fingerprint: chrome
 - network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -166,7 +153,44 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-  name: POOL-19-台湾-Yuanlin
+  name: POOL-17-台湾-Yuanlin
+- port: 8090
+  server: 83.206.1.225
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: POOL-18-法国-Vénissieux
+  fingerprint: chrome
+- alpn:
+  - h2
+  - http/1.1
+  password: 06def026-5c0e-4161-b983-54c1d700964b
+  port: 27456
+  server: taiji.lol
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+  name: POOL-19-台湾-Taipei
+- password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
+  port: 12344
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+  name: POOL-20-台湾-Taipei
+- type: vless
+  server: 216.167.119.178
+  port: 40410
+  uuid: 0ef50eb6-5115-4809-8092-ae42e254aa83
+  network: tcp
+  tls: true
+  servername: explore.amd.com
+  reality-opts:
+    public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
+    short-id: d24288ca
+  name: POOL-21-美国-Los Angeles
+  fingerprint: firefox
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -187,11 +211,13 @@ proxy-groups:
   - POOL-12-台湾-Erlin
   - POOL-13-台湾-Yuanlin
   - POOL-14-美国-San Jose
-  - POOL-15-韩国-Gyeongju
-  - POOL-16-美国-Los Angeles
-  - POOL-17-美国-San Jose
-  - POOL-18-德国-Laatzen
-  - POOL-19-台湾-Yuanlin
+  - POOL-15-美国-San Jose
+  - POOL-16-德国-Laatzen
+  - POOL-17-台湾-Yuanlin
+  - POOL-18-法国-Vénissieux
+  - POOL-19-台湾-Taipei
+  - POOL-20-台湾-Taipei
+  - POOL-21-美国-Los Angeles
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -209,11 +235,13 @@ proxy-groups:
   - POOL-12-台湾-Erlin
   - POOL-13-台湾-Yuanlin
   - POOL-14-美国-San Jose
-  - POOL-15-韩国-Gyeongju
-  - POOL-16-美国-Los Angeles
-  - POOL-17-美国-San Jose
-  - POOL-18-德国-Laatzen
-  - POOL-19-台湾-Yuanlin
+  - POOL-15-美国-San Jose
+  - POOL-16-德国-Laatzen
+  - POOL-17-台湾-Yuanlin
+  - POOL-18-法国-Vénissieux
+  - POOL-19-台湾-Taipei
+  - POOL-20-台湾-Taipei
+  - POOL-21-美国-Los Angeles
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
