@@ -22,9 +22,9 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "config": {
@@ -48,9 +48,9 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "config": {
@@ -74,7 +74,7 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-10-16",
       "last_seen": "2026-12-29"
     },
@@ -101,7 +101,7 @@
           "asn": "AS11426"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-10-25",
       "last_seen": "2026-12-29"
     },
@@ -132,7 +132,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "config": {
@@ -164,7 +164,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-29"
     },
@@ -196,7 +196,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-29"
     },
@@ -223,38 +223,9 @@
           "asn": "AS3209"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-29"
-    },
-    {
-      "config": {
-        "network": "tcp",
-        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-        "port": 443,
-        "server": "zhilegelian444.bpca2026.top",
-        "skip-cert-verify": true,
-        "sni": "zhilegelian444.bpca2026.top",
-        "type": "trojan",
-        "udp": true
-      },
-      "ipinfo": {
-        "ip": "61.224.88.58",
-        "info": {
-          "country": "台湾",
-          "countryCode": "TW",
-          "regionName": "Taiwan",
-          "city": "Yuanlin",
-          "isp": "AS3462 Data Communication Business Group",
-          "org": "AS3462 Data Communication Business Group",
-          "query": "61.224.88.58",
-          "hosting": null,
-          "asn": "AS3462"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-26",
-      "last_seen": ""
     },
     {
       "config": {
@@ -279,7 +250,7 @@
           "asn": "AS3215"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -310,7 +281,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -337,7 +308,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -370,7 +341,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -398,7 +369,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -432,7 +403,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29"
     },
@@ -456,8 +427,236 @@
           "asn": "AS4766"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-29",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "password": "2902c46c8493",
+        "port": 443,
+        "server": "rtifgjdr.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "docs.microsoft.com",
+        "type": "anytls",
+        "udp": true
+      },
+      "ipinfo": {
+        "ip": "122.118.144.96",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Yuanlin",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "122.118.144.96",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "client-fingerprint": "chrome",
+        "password": "2902c46c8493",
+        "port": 443,
+        "server": "ibsdsf.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "docs.microsoft.com",
+        "type": "anytls",
+        "udp": true
+      },
+      "ipinfo": {
+        "ip": "218.250.145.235",
+        "info": {
+          "country": "香港",
+          "countryCode": "HK",
+          "regionName": "Hong Kong",
+          "city": "Hong Kong",
+          "isp": "AS4760 HKT Limited",
+          "org": "AS4760 HKT Limited",
+          "query": "218.250.145.235",
+          "hosting": null,
+          "asn": "AS4760"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "password": "2902c46c8493",
+        "port": 443,
+        "server": "er8u54dh.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "px.ads.linkedin.com",
+        "type": "anytls"
+      },
+      "ipinfo": {
+        "ip": "61.224.91.37",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Yuanlin",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "61.224.91.37",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "fingerprint": "",
+        "password": "0324fbc29561",
+        "port": 443,
+        "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "px.ads.linkedin.com",
+        "type": "anytls",
+        "udp": true,
+        "username": "0324fbc29561"
+      },
+      "ipinfo": {
+        "ip": "125.230.77.153",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Yuanlin",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "125.230.77.153",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "client-fingerprint": "chrome",
+        "password": "0324fbc29561",
+        "port": 443,
+        "server": "5641sdds.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "images.ctfassets.net",
+        "type": "anytls",
+        "udp": true
+      },
+      "ipinfo": {
+        "ip": "119.236.179.44",
+        "info": {
+          "country": "香港",
+          "countryCode": "HK",
+          "regionName": "Hong Kong",
+          "city": "Hong Kong",
+          "isp": "AS4760 HKT Limited",
+          "org": "AS4760 HKT Limited",
+          "query": "119.236.179.44",
+          "hosting": null,
+          "asn": "AS4760"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "client-fingerprint": "chrome",
+        "password": "0324fbc29561",
+        "port": 443,
+        "server": "a54ge.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "docs.microsoft.com",
+        "type": "anytls",
+        "udp": true
+      },
+      "ipinfo": {
+        "ip": "125.224.51.253",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Yuanlin",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "125.224.51.253",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "password": "2902c46c8493",
+        "port": 443,
+        "server": "56481.df6h451rh.xin",
+        "skip-cert-verify": true,
+        "sni": "images.ctfassets.net",
+        "type": "anytls"
+      },
+      "ipinfo": {
+        "ip": "219.79.65.122",
+        "info": {
+          "country": "香港",
+          "countryCode": "HK",
+          "regionName": "Yuen Long",
+          "city": "Tin Shui Wai",
+          "isp": "AS4760 HKT Limited",
+          "org": "AS4760 HKT Limited",
+          "query": "219.79.65.122",
+          "hosting": null,
+          "asn": "AS4760"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "password": "0324fbc29561",
+        "port": 443,
+        "server": "sdf65h46wr.df6h451rh.xin",
+        "servername": "images.ctfassets.net",
+        "skip-cert-verify": true,
+        "sni": "images.ctfassets.net",
+        "tls": true,
+        "type": "anytls"
+      },
+      "ipinfo": {
+        "ip": "111.246.53.113",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Erlin",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "111.246.53.113",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-30",
       "last_seen": ""
     }
   ]

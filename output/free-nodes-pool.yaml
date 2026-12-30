@@ -76,22 +76,13 @@ proxies:
   udp: true
   name: POOL-08-德国-Laatzen
   fingerprint: chrome
-- network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
-  name: POOL-09-台湾-Yuanlin
 - port: 8090
   server: 83.206.1.225
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  name: POOL-10-法国-Vénissieux
+  name: POOL-09-法国-Vénissieux
   fingerprint: chrome
 - alpn:
   - h2
@@ -102,14 +93,14 @@ proxies:
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-11-台湾-Taipei
+  name: POOL-10-台湾-Taipei
 - password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
   port: 12344
   server: see.dongliyun.click
   skip-cert-verify: true
   type: anytls
   udp: true
-  name: POOL-12-台湾-Taipei
+  name: POOL-11-台湾-Taipei
 - type: vless
   server: 216.167.119.178
   port: 40410
@@ -120,7 +111,7 @@ proxies:
   reality-opts:
     public-key: wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw
     short-id: d24288ca
-  name: POOL-13-美国-Los Angeles
+  name: POOL-12-美国-Los Angeles
   fingerprint: firefox
 - type: vless
   server: 216.167.115.108
@@ -129,7 +120,7 @@ proxies:
   network: tcp
   tls: true
   servername: tt.hysenvedio.top
-  name: POOL-14-美国-Los Angeles
+  name: POOL-13-美国-Los Angeles
   fingerprint: chrome
 - alpn:
   - h3
@@ -143,11 +134,80 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-  name: POOL-15-美国-San Jose
+  name: POOL-14-美国-San Jose
 - port: 1080
   server: 183.106.215.208
   type: socks5
-  name: POOL-16-韩国-Gyeongju
+  name: POOL-15-韩国-Gyeongju
+- password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  name: POOL-16-台湾-Yuanlin
+- client-fingerprint: chrome
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  name: POOL-17-香港-Hong Kong
+- password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  name: POOL-18-台湾-Yuanlin
+- fingerprint: ''
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  username: 0324fbc29561
+  name: POOL-19-台湾-Yuanlin
+- client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+  name: POOL-20-香港-Hong Kong
+- client-fingerprint: chrome
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  name: POOL-21-台湾-Yuanlin
+- password: 2902c46c8493
+  port: 443
+  server: 56481.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  name: POOL-22-香港-Tin Shui Wai
+- password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  tls: true
+  type: anytls
+  name: POOL-23-台湾-Erlin
+  fingerprint: chrome
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -162,14 +222,21 @@ proxy-groups:
   - POOL-06-美国-San Jose
   - POOL-07-美国-San Jose
   - POOL-08-德国-Laatzen
-  - POOL-09-台湾-Yuanlin
-  - POOL-10-法国-Vénissieux
+  - POOL-09-法国-Vénissieux
+  - POOL-10-台湾-Taipei
   - POOL-11-台湾-Taipei
-  - POOL-12-台湾-Taipei
+  - POOL-12-美国-Los Angeles
   - POOL-13-美国-Los Angeles
-  - POOL-14-美国-Los Angeles
-  - POOL-15-美国-San Jose
-  - POOL-16-韩国-Gyeongju
+  - POOL-14-美国-San Jose
+  - POOL-15-韩国-Gyeongju
+  - POOL-16-台湾-Yuanlin
+  - POOL-17-香港-Hong Kong
+  - POOL-18-台湾-Yuanlin
+  - POOL-19-台湾-Yuanlin
+  - POOL-20-香港-Hong Kong
+  - POOL-21-台湾-Yuanlin
+  - POOL-22-香港-Tin Shui Wai
+  - POOL-23-台湾-Erlin
 - name: ♻️ 自动选择
   type: url-test
   proxies:
@@ -181,14 +248,21 @@ proxy-groups:
   - POOL-06-美国-San Jose
   - POOL-07-美国-San Jose
   - POOL-08-德国-Laatzen
-  - POOL-09-台湾-Yuanlin
-  - POOL-10-法国-Vénissieux
+  - POOL-09-法国-Vénissieux
+  - POOL-10-台湾-Taipei
   - POOL-11-台湾-Taipei
-  - POOL-12-台湾-Taipei
+  - POOL-12-美国-Los Angeles
   - POOL-13-美国-Los Angeles
-  - POOL-14-美国-Los Angeles
-  - POOL-15-美国-San Jose
-  - POOL-16-韩国-Gyeongju
+  - POOL-14-美国-San Jose
+  - POOL-15-韩国-Gyeongju
+  - POOL-16-台湾-Yuanlin
+  - POOL-17-香港-Hong Kong
+  - POOL-18-台湾-Yuanlin
+  - POOL-19-台湾-Yuanlin
+  - POOL-20-香港-Hong Kong
+  - POOL-21-台湾-Yuanlin
+  - POOL-22-香港-Tin Shui Wai
+  - POOL-23-台湾-Erlin
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
