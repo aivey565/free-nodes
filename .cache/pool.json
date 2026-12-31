@@ -22,7 +22,7 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-10-14",
       "last_seen": "2026-12-30"
     },
@@ -48,7 +48,7 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-30"
     },
@@ -74,7 +74,7 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-10-16",
       "last_seen": "2026-12-29"
     },
@@ -101,9 +101,9 @@
           "asn": "AS11426"
         }
       },
-      "fail_days": 2,
+      "fail_days": 0,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-31"
     },
     {
       "config": {
@@ -130,7 +130,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-30"
     },
@@ -164,9 +164,9 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-31"
     },
     {
       "config": {
@@ -196,9 +196,9 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-31"
     },
     {
       "config": {
@@ -223,9 +223,9 @@
           "asn": "AS3209"
         }
       },
-      "fail_days": 2,
+      "fail_days": 0,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-31"
     },
     {
       "config": {
@@ -250,7 +250,7 @@
           "asn": "AS3215"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -281,7 +281,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -308,7 +308,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -341,7 +341,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -369,7 +369,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -403,9 +403,9 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-31"
     },
     {
       "config": {
@@ -427,7 +427,7 @@
           "asn": "AS4766"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -455,7 +455,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -484,7 +484,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -511,7 +511,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -541,7 +541,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -570,7 +570,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -599,7 +599,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -626,7 +626,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -655,8 +655,37 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-30",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "network": "tcp",
+        "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+        "port": 443,
+        "server": "zhilegelian444.bpca2026.top",
+        "skip-cert-verify": true,
+        "sni": "zhilegelian444.bpca2026.top",
+        "type": "trojan",
+        "udp": true
+      },
+      "ipinfo": {
+        "ip": "61.224.88.58",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Yuanlin",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "61.224.88.58",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2026-12-31",
       "last_seen": ""
     }
   ]

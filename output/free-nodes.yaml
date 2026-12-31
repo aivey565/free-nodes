@@ -5,90 +5,21 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  name: DE-Falkenst-Hetzner-vless-01
-  _ip_data:
-    ip: 91.98.33.152
-    info:
-      country: 德国
-      countryCode: DE
-      regionName: Saxony
-      city: Falkenstein
-      isp: AS24940 Hetzner Online GmbH
-      org: AS24940 Hetzner Online GmbH
-      query: 91.98.33.152
-      hosting: null
-      asn: AS24940
-    is_residential: false
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.74
-  type: ss
-  udp: true
-  name: IT-Milan-AS30088-ss-02
-  _ip_data:
-    ip: 202.50.253.74
-    info:
-      country: 意大利
-      countryCode: IT
-      regionName: Lombardy
-      city: Milan
-      isp: AS30088 GTHost
-      org: AS30088 GTHost
-      query: 202.50.253.74
-      hosting: null
-      asn: AS30088
-    is_residential: false
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.83
-  type: ss
-  udp: true
-  name: IT-Milan-AS30088-ss-03
-  _ip_data:
-    ip: 202.50.253.83
-    info:
-      country: 意大利
-      countryCode: IT
-      regionName: Lombardy
-      city: Milan
-      isp: AS30088 GTHost
-      org: AS30088 GTHost
-      query: 202.50.253.83
-      hosting: null
-      asn: AS30088
-    is_residential: false
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  port: 25672
+  port: 45678
   protocol: udp
-  server: 137.175.82.43
+  server: 137.175.82.41
   skip-cert-verify: true
   type: hysteria
   udp: true
   up: 11
-  name: US-San Jose-PEG-hysteria-04
+  name: US-San Jose-PEG-hysteria-01
   _ip_data:
-    ip: 137.175.82.43
+    ip: 137.175.82.41
     info:
       country: 美国
       countryCode: US
@@ -96,29 +27,55 @@ proxies:
       city: San Jose
       isp: AS54600 PEG TECH INC
       org: AS54600 PEG TECH INC
-      query: 137.175.82.43
+      query: 137.175.82.41
       hosting: null
       asn: AS54600
     is_residential: false
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.56
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  port: 25674
+  protocol: udp
+  server: 38.174.184.195
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
+  name: US-San Jose-PEG-hysteria-02
+  _ip_data:
+    ip: 38.174.184.195
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS54600 PEG TECH INC
+      org: AS54600 PEG TECH INC
+      query: 38.174.184.195
+      hosting: null
+      asn: AS54600
+    is_residential: false
+- cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-  name: IT-Milan-AS30088-ss-05
+  name: NL-Eygelsho-AS49592-ss-03
   _ip_data:
-    ip: 202.50.253.56
+    ip: 130.78.27.172
     info:
-      country: 意大利
-      countryCode: IT
-      regionName: Lombardy
-      city: Milan
-      isp: AS30088 GTHost
-      org: AS30088 GTHost
-      query: 202.50.253.56
+      country: 荷兰
+      countryCode: NL
+      regionName: Limburg
+      city: Eygelshoven
+      isp: AS49592 Pipe Networks GmbH
+      org: AS49592 Pipe Networks GmbH
+      query: 130.78.27.172
       hosting: null
-      asn: AS30088
+      asn: AS49592
     is_residential: false
 - alpn:
   - h3
@@ -132,7 +89,7 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-  name: US-San Jose-PEG-hysteria-06
+  name: US-San Jose-PEG-hysteria-04
   _ip_data:
     ip: 137.175.82.44
     info:
@@ -149,18 +106,20 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  port: 20022
-  protocol: udp
-  server: 137.175.82.42
+  down: '55'
+  password: dongtaiwang.com
+  port: 25671
+  server: 137.175.82.41
+  servername: bing.com
   skip-cert-verify: true
+  sni: bing.com
+  tls: true
   type: hysteria
-  udp: true
-  up: 20
-  name: US-San Jose-PEG-hysteria-07
+  up: '11'
+  x-toolall-mihomo: true
+  name: US-San Jose-PEG-hysteria-05
   _ip_data:
-    ip: 137.175.82.42
+    ip: 137.175.82.41
     info:
       country: 美国
       countryCode: US
@@ -168,91 +127,11 @@ proxies:
       city: San Jose
       isp: AS54600 PEG TECH INC
       org: AS54600 PEG TECH INC
-      query: 137.175.82.42
+      query: 137.175.82.41
       hosting: null
       asn: AS54600
     is_residential: false
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  port: 20022
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-  name: US-San Jose-PEG-hysteria-08
-  _ip_data:
-    ip: 137.175.82.43
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Jose
-      isp: AS54600 PEG TECH INC
-      org: AS54600 PEG TECH INC
-      query: 137.175.82.43
-      hosting: null
-      asn: AS54600
-    is_residential: false
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  network: http
-  port: 80
-  server: grs2.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  name: DE-Falkenst-Hetzner-vless-09
-  _ip_data:
-    ip: 91.99.154.192
-    info:
-      country: 德国
-      countryCode: DE
-      regionName: Saxony
-      city: Falkenstein
-      isp: AS24940 Hetzner Online GmbH
-      org: AS24940 Hetzner Online GmbH
-      query: 91.99.154.192
-      hosting: null
-      asn: AS24940
-    is_residential: false
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  port: 25674
-  protocol: udp
-  server: 38.174.184.195
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-  name: US-San Jose-PEG-hysteria-10
-  _ip_data:
-    ip: 38.174.184.195
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Jose
-      isp: AS54600 PEG TECH INC
-      org: AS54600 PEG TECH INC
-      query: 38.174.184.195
-      hosting: null
-      asn: AS54600
-    is_residential: false
+  fingerprint: chrome
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -265,7 +144,7 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-  name: US-San Jose-PEG-hysteria-11
+  name: US-San Jose-PEG-hysteria-06
   _ip_data:
     ip: 38.174.184.194
     info:
@@ -283,17 +162,17 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 20
-  port: 25674
+  down: 55
+  port: 25672
   protocol: udp
-  server: 137.175.82.41
+  server: 137.175.82.43
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 20
-  name: US-San Jose-PEG-hysteria-12
+  up: 11
+  name: US-San Jose-PEG-hysteria-07
   _ip_data:
-    ip: 137.175.82.41
+    ip: 137.175.82.43
     info:
       country: 美国
       countryCode: US
@@ -301,319 +180,89 @@ proxies:
       city: San Jose
       isp: AS54600 PEG TECH INC
       org: AS54600 PEG TECH INC
-      query: 137.175.82.41
+      query: 137.175.82.43
       hosting: null
       asn: AS54600
     is_residential: false
-- alterId: 0
-  cipher: auto
-  port: 11371
-  server: 202.50.253.78
-  servername: xmfhlpy.com
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  password: dongtaiwang.com
+  port: 25671
+  server: 137.175.82.42
+  servername: bing.com
   skip-cert-verify: true
+  sni: bing.com
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: IT-Milan-AS30088-vmess-13
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+  name: US-San Jose-PEG-hysteria-08
   _ip_data:
-    ip: 202.50.253.78
+    ip: 137.175.82.42
     info:
-      country: 意大利
-      countryCode: IT
-      regionName: Lombardy
-      city: Milan
-      isp: AS30088 GTHost
-      org: AS30088 GTHost
-      query: 202.50.253.78
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS54600 PEG TECH INC
+      org: AS54600 PEG TECH INC
+      query: 137.175.82.42
       hosting: null
-      asn: AS30088
-    is_residential: false
-  fingerprint: chrome
-- alterId: 0
-  cipher: auto
-  port: 11371
-  server: 202.50.253.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: IT-Milan-AS30088-vmess-14
-  _ip_data:
-    ip: 202.50.253.87
-    info:
-      country: 意大利
-      countryCode: IT
-      regionName: Lombardy
-      city: Milan
-      isp: AS30088 GTHost
-      org: AS30088 GTHost
-      query: 202.50.253.87
-      hosting: null
-      asn: AS30088
-    is_residential: false
-  fingerprint: chrome
-- alterId: 0
-  cipher: auto
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: IT-Milan-AS30088-vmess-15
-  _ip_data:
-    ip: 202.50.253.60
-    info:
-      country: 意大利
-      countryCode: IT
-      regionName: Lombardy
-      city: Milan
-      isp: AS30088 GTHost
-      org: AS30088 GTHost
-      query: 202.50.253.60
-      hosting: null
-      asn: AS30088
+      asn: AS54600
     is_residential: false
   fingerprint: chrome
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: 55 Mbps
-  port: 33221
+  auth_str: dongtaiwang.com
+  down: 20
+  port: 20022
   protocol: udp
-  server: 62.210.70.191
+  server: 137.175.82.42
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
-  up: 11 Mbps
-  name: FR-Paris-Scaleway-hysteria-16
-  _ip_data:
-    ip: 62.210.70.191
-    info:
-      country: 法国
-      countryCode: FR
-      regionName: Île-de-France
-      city: Paris
-      isp: AS12876 Scaleway SAS
-      org: AS12876 Scaleway SAS
-      query: 62.210.70.191
-      hosting: null
-      asn: AS12876
-    is_residential: false
-- port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
   udp: true
-  name: US-Dallas-AS29802-http-17
+  up: 20
+  name: US-San Jose-PEG-hysteria-09
   _ip_data:
-    ip: 23.133.176.14
-    info:
-      country: 美国
-      countryCode: US
-      regionName: Texas
-      city: Dallas
-      isp: AS29802 HIVELOCITY, Inc.
-      org: AS29802 HIVELOCITY, Inc.
-      query: 23.133.176.14
-      hosting: null
-      asn: AS29802
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-Los Ange-Datacamp-http-18
-  _ip_data:
-    ip: 138.199.35.208
+    ip: 137.175.82.42
     info:
       country: 美国
       countryCode: US
       regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.208
+      city: San Jose
+      isp: AS54600 PEG TECH INC
+      org: AS54600 PEG TECH INC
+      query: 137.175.82.42
       hosting: null
-      asn: AS212238
+      asn: AS54600
     is_residential: false
-  fingerprint: chrome
-- password: None
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
+- network: xhttp
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
   tls: true
-  type: http
+  type: vless
   udp: true
-  name: US-Los Ange-Datacamp-http-19
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  name: DE-Frankfur-AS218731-vless-10
   _ip_data:
-    ip: 138.199.35.201
+    ip: 84.21.189.167
     info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.201
+      country: 德国
+      countryCode: DE
+      regionName: Hesse
+      city: Frankfurt am Main
+      isp: AS218731 Andris Jakovlevs
+      org: AS218731 Andris Jakovlevs
+      query: 84.21.189.167
       hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-Los Ange-Datacamp-http-20
-  _ip_data:
-    ip: 138.199.35.197
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.197
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-Los Ange-Datacamp-http-21
-  _ip_data:
-    ip: 138.199.35.212
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.212
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-Los Ange-Datacamp-http-22
-  _ip_data:
-    ip: 138.199.35.204
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.204
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-Los Ange-Datacamp-http-23
-  _ip_data:
-    ip: 138.199.35.211
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.211
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-Los Ange-Datacamp-http-24
-  _ip_data:
-    ip: 138.199.35.205
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: Los Angeles
-      isp: AS212238 Datacamp Limited
-      org: AS212238 Datacamp Limited
-      query: 138.199.35.205
-      hosting: null
-      asn: AS212238
-    is_residential: false
-  fingerprint: chrome
-- port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: US-San Fran-Cloudflare-http-25
-  _ip_data:
-    ip: 172.64.69.89
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Francisco
-      isp: AS13335 Cloudflare, Inc.
-      org: AS13335 Cloudflare, Inc.
-      query: 172.64.69.89
-      hosting: null
-      asn: AS13335
-    is_residential: false
-  fingerprint: chrome
-- port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  name: NL-Amsterda-Scaleway-http-26
-  _ip_data:
-    ip: 51.159.225.197
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: North Holland
-      city: Amsterdam
-      isp: AS12876 Scaleway SAS
-      org: AS12876 Scaleway SAS
-      query: 51.159.225.197
-      hosting: null
-      asn: AS12876
+      asn: AS218731
     is_residential: false
   fingerprint: chrome
 proxy-groups:
@@ -622,61 +271,29 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - DE-Falkenst-Hetzner-vless-01
-  - IT-Milan-AS30088-ss-02
-  - IT-Milan-AS30088-ss-03
+  - US-San Jose-PEG-hysteria-01
+  - US-San Jose-PEG-hysteria-02
+  - NL-Eygelsho-AS49592-ss-03
   - US-San Jose-PEG-hysteria-04
-  - IT-Milan-AS30088-ss-05
+  - US-San Jose-PEG-hysteria-05
   - US-San Jose-PEG-hysteria-06
   - US-San Jose-PEG-hysteria-07
   - US-San Jose-PEG-hysteria-08
-  - DE-Falkenst-Hetzner-vless-09
-  - US-San Jose-PEG-hysteria-10
-  - US-San Jose-PEG-hysteria-11
-  - US-San Jose-PEG-hysteria-12
-  - IT-Milan-AS30088-vmess-13
-  - IT-Milan-AS30088-vmess-14
-  - IT-Milan-AS30088-vmess-15
-  - FR-Paris-Scaleway-hysteria-16
-  - US-Dallas-AS29802-http-17
-  - US-Los Ange-Datacamp-http-18
-  - US-Los Ange-Datacamp-http-19
-  - US-Los Ange-Datacamp-http-20
-  - US-Los Ange-Datacamp-http-21
-  - US-Los Ange-Datacamp-http-22
-  - US-Los Ange-Datacamp-http-23
-  - US-Los Ange-Datacamp-http-24
-  - US-San Fran-Cloudflare-http-25
-  - NL-Amsterda-Scaleway-http-26
+  - US-San Jose-PEG-hysteria-09
+  - DE-Frankfur-AS218731-vless-10
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - DE-Falkenst-Hetzner-vless-01
-  - IT-Milan-AS30088-ss-02
-  - IT-Milan-AS30088-ss-03
+  - US-San Jose-PEG-hysteria-01
+  - US-San Jose-PEG-hysteria-02
+  - NL-Eygelsho-AS49592-ss-03
   - US-San Jose-PEG-hysteria-04
-  - IT-Milan-AS30088-ss-05
+  - US-San Jose-PEG-hysteria-05
   - US-San Jose-PEG-hysteria-06
   - US-San Jose-PEG-hysteria-07
   - US-San Jose-PEG-hysteria-08
-  - DE-Falkenst-Hetzner-vless-09
-  - US-San Jose-PEG-hysteria-10
-  - US-San Jose-PEG-hysteria-11
-  - US-San Jose-PEG-hysteria-12
-  - IT-Milan-AS30088-vmess-13
-  - IT-Milan-AS30088-vmess-14
-  - IT-Milan-AS30088-vmess-15
-  - FR-Paris-Scaleway-hysteria-16
-  - US-Dallas-AS29802-http-17
-  - US-Los Ange-Datacamp-http-18
-  - US-Los Ange-Datacamp-http-19
-  - US-Los Ange-Datacamp-http-20
-  - US-Los Ange-Datacamp-http-21
-  - US-Los Ange-Datacamp-http-22
-  - US-Los Ange-Datacamp-http-23
-  - US-Los Ange-Datacamp-http-24
-  - US-San Fran-Cloudflare-http-25
-  - NL-Amsterda-Scaleway-http-26
+  - US-San Jose-PEG-hysteria-09
+  - DE-Frankfur-AS218731-vless-10
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50

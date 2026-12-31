@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T23:53:45.804654",
+    "generated_at": "2026-12-31T21:47:04.561593",
     "total_rounds": 2,
     "rounds_used": [
       1,
       2
     ],
-    "total_unique_nodes": 460,
-    "total_stable": 26,
-    "total_good": 24,
+    "total_unique_nodes": 461,
+    "total_stable": 10,
+    "total_good": 10,
     "min_valid_rounds": 1,
     "good_threshold_ms": 3000,
     "region_quota": {
@@ -23,550 +23,20 @@
   },
   "nodes": [
     {
-      "real_name": "DE-Falkenst-Hetzner-vless-01",
-      "type": "vless",
-      "server": "grs3.camellora1.ir",
-      "port": 80,
-      "ip": "91.98.33.152",
-      "country": "德国",
-      "city": "Falkenstein",
-      "isp": "AS24940 Hetzner Online GmbH",
-      "avg_delay_ms": 1380,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        1380
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM",
-        "http-opts": {
-          "headers": {
-            "Host": [
-              "tgju.org"
-            ]
-          },
-          "method": "GET",
-          "path": [
-            "/api/v1/stream"
-          ]
-        },
-        "network": "http",
-        "port": 80,
-        "server": "grs3.camellora1.ir",
-        "tls": false,
-        "type": "vless",
-        "udp": true,
-        "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168",
-        "name": "node_0233",
-        "_ip_data": {
-          "ip": "91.98.33.152",
-          "info": {
-            "country": "德国",
-            "countryCode": "DE",
-            "regionName": "Saxony",
-            "city": "Falkenstein",
-            "isp": "AS24940 Hetzner Online GmbH",
-            "org": "AS24940 Hetzner Online GmbH",
-            "query": "91.98.33.152",
-            "hosting": null,
-            "asn": "AS24940"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-ss-02",
-      "type": "ss",
-      "server": "202.50.253.74",
-      "port": 19999,
-      "ip": "202.50.253.74",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1484,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        1484,
-        0
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "cipher": "aes-256-gcm",
-        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-        "port": 19999,
-        "server": "202.50.253.74",
-        "type": "ss",
-        "udp": true,
-        "name": "node_0106",
-        "_ip_data": {
-          "ip": "202.50.253.74",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.74",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-ss-03",
-      "type": "ss",
-      "server": "202.50.253.83",
-      "port": 19999,
-      "ip": "202.50.253.83",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1516,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        1516,
-        0
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "cipher": "aes-256-gcm",
-        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-        "port": 19999,
-        "server": "202.50.253.83",
-        "type": "ss",
-        "udp": true,
-        "name": "node_0111",
-        "_ip_data": {
-          "ip": "202.50.253.83",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.83",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Jose-PEG-hysteria-04",
-      "type": "hysteria",
-      "server": "137.175.82.43",
-      "port": 25672,
-      "ip": "137.175.82.43",
-      "country": "美国",
-      "city": "San Jose",
-      "isp": "AS54600 PEG TECH INC",
-      "avg_delay_ms": 1570,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        1570
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alpn": [
-          "h3"
-        ],
-        "auth-str": "dongtaiwang.com",
-        "auth_str": "dongtaiwang.com",
-        "down": 55,
-        "port": 25672,
-        "protocol": "udp",
-        "server": "137.175.82.43",
-        "skip-cert-verify": true,
-        "type": "hysteria",
-        "udp": true,
-        "up": 11,
-        "name": "node_0434",
-        "_ip_data": {
-          "ip": "137.175.82.43",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Jose",
-            "isp": "AS54600 PEG TECH INC",
-            "org": "AS54600 PEG TECH INC",
-            "query": "137.175.82.43",
-            "hosting": null,
-            "asn": "AS54600"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-ss-05",
-      "type": "ss",
-      "server": "202.50.253.56",
-      "port": 19999,
-      "ip": "202.50.253.56",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 1716,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        1716,
-        0
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "cipher": "aes-256-gcm",
-        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-        "port": 19999,
-        "server": "202.50.253.56",
-        "type": "ss",
-        "udp": true,
-        "name": "node_0201",
-        "_ip_data": {
-          "ip": "202.50.253.56",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.56",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Jose-PEG-hysteria-06",
-      "type": "hysteria",
-      "server": "137.175.82.44",
-      "port": 20022,
-      "ip": "137.175.82.44",
-      "country": "美国",
-      "city": "San Jose",
-      "isp": "AS54600 PEG TECH INC",
-      "avg_delay_ms": 1782,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        1782
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alpn": [
-          "h3"
-        ],
-        "auth-str": "dongtaiwang.com",
-        "auth_str": "dongtaiwang.com",
-        "down": 55,
-        "port": 20022,
-        "protocol": "udp",
-        "server": "137.175.82.44",
-        "skip-cert-verify": true,
-        "type": "hysteria",
-        "udp": true,
-        "up": 11,
-        "name": "node_0439",
-        "_ip_data": {
-          "ip": "137.175.82.44",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Jose",
-            "isp": "AS54600 PEG TECH INC",
-            "org": "AS54600 PEG TECH INC",
-            "query": "137.175.82.44",
-            "hosting": null,
-            "asn": "AS54600"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Jose-PEG-hysteria-07",
-      "type": "hysteria",
-      "server": "137.175.82.42",
-      "port": 20022,
-      "ip": "137.175.82.42",
-      "country": "美国",
-      "city": "San Jose",
-      "isp": "AS54600 PEG TECH INC",
-      "avg_delay_ms": 1950,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        1950
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alpn": [
-          "h3"
-        ],
-        "auth-str": "dongtaiwang.com",
-        "auth_str": "dongtaiwang.com",
-        "down": 20,
-        "port": 20022,
-        "protocol": "udp",
-        "server": "137.175.82.42",
-        "skip-cert-verify": true,
-        "type": "hysteria",
-        "udp": true,
-        "up": 20,
-        "name": "node_0435",
-        "_ip_data": {
-          "ip": "137.175.82.42",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Jose",
-            "isp": "AS54600 PEG TECH INC",
-            "org": "AS54600 PEG TECH INC",
-            "query": "137.175.82.42",
-            "hosting": null,
-            "asn": "AS54600"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Jose-PEG-hysteria-08",
-      "type": "hysteria",
-      "server": "137.175.82.43",
-      "port": 20022,
-      "ip": "137.175.82.43",
-      "country": "美国",
-      "city": "San Jose",
-      "isp": "AS54600 PEG TECH INC",
-      "avg_delay_ms": 2011,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        2011
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alpn": [
-          "h3"
-        ],
-        "auth-str": "dongtaiwang.com",
-        "auth_str": "dongtaiwang.com",
-        "down": 20,
-        "port": 20022,
-        "protocol": "udp",
-        "server": "137.175.82.43",
-        "skip-cert-verify": true,
-        "type": "hysteria",
-        "udp": true,
-        "up": 20,
-        "name": "node_0438",
-        "_ip_data": {
-          "ip": "137.175.82.43",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Jose",
-            "isp": "AS54600 PEG TECH INC",
-            "org": "AS54600 PEG TECH INC",
-            "query": "137.175.82.43",
-            "hosting": null,
-            "asn": "AS54600"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "DE-Falkenst-Hetzner-vless-09",
-      "type": "vless",
-      "server": "grs2.camellora1.ir",
-      "port": 80,
-      "ip": "91.99.154.192",
-      "country": "德国",
-      "city": "Falkenstein",
-      "isp": "AS24940 Hetzner Online GmbH",
-      "avg_delay_ms": 2033,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        2033
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM",
-        "http-opts": {
-          "headers": {
-            "Host": [
-              "tgju.org"
-            ]
-          },
-          "method": "GET",
-          "path": [
-            "/api/v1/stream"
-          ]
-        },
-        "network": "http",
-        "port": 80,
-        "server": "grs2.camellora1.ir",
-        "tls": false,
-        "type": "vless",
-        "udp": true,
-        "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168",
-        "name": "node_0235",
-        "_ip_data": {
-          "ip": "91.99.154.192",
-          "info": {
-            "country": "德国",
-            "countryCode": "DE",
-            "regionName": "Saxony",
-            "city": "Falkenstein",
-            "isp": "AS24940 Hetzner Online GmbH",
-            "org": "AS24940 Hetzner Online GmbH",
-            "query": "91.99.154.192",
-            "hosting": null,
-            "asn": "AS24940"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Jose-PEG-hysteria-10",
-      "type": "hysteria",
-      "server": "38.174.184.195",
-      "port": 25674,
-      "ip": "38.174.184.195",
-      "country": "美国",
-      "city": "San Jose",
-      "isp": "AS54600 PEG TECH INC",
-      "avg_delay_ms": 2324,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        2324
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alpn": [
-          "h3"
-        ],
-        "auth-str": "dongtaiwang.com",
-        "auth_str": "dongtaiwang.com",
-        "down": 20,
-        "port": 25674,
-        "protocol": "udp",
-        "server": "38.174.184.195",
-        "skip-cert-verify": true,
-        "type": "hysteria",
-        "udp": true,
-        "up": 20,
-        "name": "node_0436",
-        "_ip_data": {
-          "ip": "38.174.184.195",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Jose",
-            "isp": "AS54600 PEG TECH INC",
-            "org": "AS54600 PEG TECH INC",
-            "query": "38.174.184.195",
-            "hosting": null,
-            "asn": "AS54600"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Jose-PEG-hysteria-11",
-      "type": "hysteria",
-      "server": "38.174.184.194",
-      "port": 20022,
-      "ip": "38.174.184.194",
-      "country": "美国",
-      "city": "San Jose",
-      "isp": "AS54600 PEG TECH INC",
-      "avg_delay_ms": 2567,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        2567
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alpn": [
-          "h3"
-        ],
-        "auth-str": "dongtaiwang.com",
-        "auth_str": "dongtaiwang.com",
-        "down": 20,
-        "port": 20022,
-        "protocol": "udp",
-        "server": "38.174.184.194",
-        "skip-cert-verify": true,
-        "type": "hysteria",
-        "udp": true,
-        "up": 20,
-        "name": "node_0440",
-        "_ip_data": {
-          "ip": "38.174.184.194",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Jose",
-            "isp": "AS54600 PEG TECH INC",
-            "org": "AS54600 PEG TECH INC",
-            "query": "38.174.184.194",
-            "hosting": null,
-            "asn": "AS54600"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Jose-PEG-hysteria-12",
+      "real_name": "US-San Jose-PEG-hysteria-01",
       "type": "hysteria",
       "server": "137.175.82.41",
-      "port": 25674,
+      "port": 45678,
       "ip": "137.175.82.41",
       "country": "美国",
       "city": "San Jose",
       "isp": "AS54600 PEG TECH INC",
-      "avg_delay_ms": 2647,
+      "avg_delay_ms": 1323,
       "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
         0,
-        2647
+        1323
       ],
       "is_cf": false,
       "raw_config": {
@@ -575,15 +45,15 @@
         ],
         "auth-str": "dongtaiwang.com",
         "auth_str": "dongtaiwang.com",
-        "down": 20,
-        "port": 25674,
+        "down": 55,
+        "port": 45678,
         "protocol": "udp",
         "server": "137.175.82.41",
         "skip-cert-verify": true,
         "type": "hysteria",
         "udp": true,
-        "up": 20,
-        "name": "node_0437",
+        "up": 11,
+        "name": "node_0435",
         "_ip_data": {
           "ip": "137.175.82.41",
           "info": {
@@ -602,158 +72,20 @@
       }
     },
     {
-      "real_name": "IT-Milan-AS30088-vmess-13",
-      "type": "vmess",
-      "server": "202.50.253.78",
-      "port": 11371,
-      "ip": "202.50.253.78",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 2676,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        2676,
-        0
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alterId": 0,
-        "cipher": "auto",
-        "port": 11371,
-        "server": "202.50.253.78",
-        "servername": "xmfhlpy.com",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "vmess",
-        "udp": true,
-        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "name": "node_0202",
-        "_ip_data": {
-          "ip": "202.50.253.78",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.78",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-vmess-14",
-      "type": "vmess",
-      "server": "202.50.253.87",
-      "port": 11371,
-      "ip": "202.50.253.87",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 2830,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        2830
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alterId": 0,
-        "cipher": "auto",
-        "port": 11371,
-        "server": "202.50.253.87",
-        "servername": "xmfhlpy.com",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "vmess",
-        "udp": true,
-        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "name": "node_0198",
-        "_ip_data": {
-          "ip": "202.50.253.87",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.87",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "IT-Milan-AS30088-vmess-15",
-      "type": "vmess",
-      "server": "202.50.253.60",
-      "port": 11371,
-      "ip": "202.50.253.60",
-      "country": "意大利",
-      "city": "Milan",
-      "isp": "AS30088 GTHost",
-      "avg_delay_ms": 2873,
-      "valid_rounds": 1,
-      "total_rounds": 2,
-      "delays": [
-        0,
-        2873
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "alterId": 0,
-        "cipher": "auto",
-        "port": 11371,
-        "server": "202.50.253.60",
-        "servername": "xmfhlpy.com",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "vmess",
-        "udp": true,
-        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-        "name": "node_0199",
-        "_ip_data": {
-          "ip": "202.50.253.60",
-          "info": {
-            "country": "意大利",
-            "countryCode": "IT",
-            "regionName": "Lombardy",
-            "city": "Milan",
-            "isp": "AS30088 GTHost",
-            "org": "AS30088 GTHost",
-            "query": "202.50.253.60",
-            "hosting": null,
-            "asn": "AS30088"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "FR-Paris-Scaleway-hysteria-16",
+      "real_name": "US-San Jose-PEG-hysteria-02",
       "type": "hysteria",
-      "server": "62.210.70.191",
-      "port": 33221,
-      "ip": "62.210.70.191",
-      "country": "法国",
-      "city": "Paris",
-      "isp": "AS12876 Scaleway SAS",
-      "avg_delay_ms": 3186,
+      "server": "38.174.184.195",
+      "port": 25674,
+      "ip": "38.174.184.195",
+      "country": "美国",
+      "city": "San Jose",
+      "isp": "AS54600 PEG TECH INC",
+      "avg_delay_ms": 1376,
       "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
-        3186,
-        0
+        0,
+        1376
       ],
       "is_cf": false,
       "raw_config": {
@@ -761,453 +93,417 @@
           "h3"
         ],
         "auth-str": "dongtaiwang.com",
-        "down": "55 Mbps",
-        "port": 33221,
+        "auth_str": "dongtaiwang.com",
+        "down": 20,
+        "port": 25674,
         "protocol": "udp",
-        "server": "62.210.70.191",
+        "server": "38.174.184.195",
         "skip-cert-verify": true,
-        "sni": "bing.com",
         "type": "hysteria",
-        "up": "11 Mbps",
-        "name": "node_0401",
+        "udp": true,
+        "up": 20,
+        "name": "node_0446",
         "_ip_data": {
-          "ip": "62.210.70.191",
+          "ip": "38.174.184.195",
           "info": {
-            "country": "法国",
-            "countryCode": "FR",
-            "regionName": "Île-de-France",
-            "city": "Paris",
-            "isp": "AS12876 Scaleway SAS",
-            "org": "AS12876 Scaleway SAS",
-            "query": "62.210.70.191",
+            "country": "美国",
+            "countryCode": "US",
+            "regionName": "California",
+            "city": "San Jose",
+            "isp": "AS54600 PEG TECH INC",
+            "org": "AS54600 PEG TECH INC",
+            "query": "38.174.184.195",
             "hosting": null,
-            "asn": "AS12876"
+            "asn": "AS54600"
           },
           "is_residential": false
         }
       }
     },
     {
-      "real_name": "US-Dallas-AS29802-http-17",
-      "type": "http",
-      "server": "23.133.176.14",
+      "real_name": "NL-Eygelsho-AS49592-ss-03",
+      "type": "ss",
+      "server": "a-3f5364904830.cuivert.ir",
       "port": 443,
-      "ip": "23.133.176.14",
-      "country": "美国",
-      "city": "Dallas",
-      "isp": "AS29802 HIVELOCITY, Inc.",
-      "avg_delay_ms": 2258,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2200,
-        2316
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "port": 443,
-        "server": "23.133.176.14",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0257",
-        "_ip_data": {
-          "ip": "23.133.176.14",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "Texas",
-            "city": "Dallas",
-            "isp": "AS29802 HIVELOCITY, Inc.",
-            "org": "AS29802 HIVELOCITY, Inc.",
-            "query": "23.133.176.14",
-            "hosting": null,
-            "asn": "AS29802"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-Los Ange-Datacamp-http-18",
-      "type": "http",
-      "server": "138.199.35.208",
-      "port": 9002,
-      "ip": "138.199.35.208",
-      "country": "美国",
-      "city": "Los Angeles",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2376,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2440,
-        2312
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "password": "null",
-        "port": 9002,
-        "server": "138.199.35.208",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "username": "null",
-        "name": "node_0263",
-        "_ip_data": {
-          "ip": "138.199.35.208",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "Los Angeles",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "138.199.35.208",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-Los Ange-Datacamp-http-19",
-      "type": "http",
-      "server": "138.199.35.201",
-      "port": 9002,
-      "ip": "138.199.35.201",
-      "country": "美国",
-      "city": "Los Angeles",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2394,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2500,
-        2288
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "password": "None",
-        "port": 9002,
-        "server": "138.199.35.201",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "username": "null",
-        "name": "node_0262",
-        "_ip_data": {
-          "ip": "138.199.35.201",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "Los Angeles",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "138.199.35.201",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-Los Ange-Datacamp-http-20",
-      "type": "http",
-      "server": "138.199.35.197",
-      "port": 9002,
-      "ip": "138.199.35.197",
-      "country": "美国",
-      "city": "Los Angeles",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2430,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2521,
-        2340
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "port": 9002,
-        "server": "138.199.35.197",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0270",
-        "_ip_data": {
-          "ip": "138.199.35.197",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "Los Angeles",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "138.199.35.197",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-Los Ange-Datacamp-http-21",
-      "type": "http",
-      "server": "138.199.35.212",
-      "port": 9002,
-      "ip": "138.199.35.212",
-      "country": "美国",
-      "city": "Los Angeles",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2510,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2684,
-        2337
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "port": 9002,
-        "server": "138.199.35.212",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0266",
-        "_ip_data": {
-          "ip": "138.199.35.212",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "Los Angeles",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "138.199.35.212",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-Los Ange-Datacamp-http-22",
-      "type": "http",
-      "server": "138.199.35.204",
-      "port": 9002,
-      "ip": "138.199.35.204",
-      "country": "美国",
-      "city": "Los Angeles",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2522,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2650,
-        2394
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "port": 9002,
-        "server": "138.199.35.204",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0267",
-        "_ip_data": {
-          "ip": "138.199.35.204",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "Los Angeles",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "138.199.35.204",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-Los Ange-Datacamp-http-23",
-      "type": "http",
-      "server": "138.199.35.211",
-      "port": 9002,
-      "ip": "138.199.35.211",
-      "country": "美国",
-      "city": "Los Angeles",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2536,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2712,
-        2359
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "port": 9002,
-        "server": "138.199.35.211",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0268",
-        "_ip_data": {
-          "ip": "138.199.35.211",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "Los Angeles",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "138.199.35.211",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-Los Ange-Datacamp-http-24",
-      "type": "http",
-      "server": "138.199.35.205",
-      "port": 9002,
-      "ip": "138.199.35.205",
-      "country": "美国",
-      "city": "Los Angeles",
-      "isp": "AS212238 Datacamp Limited",
-      "avg_delay_ms": 2550,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2770,
-        2330
-      ],
-      "is_cf": false,
-      "raw_config": {
-        "password": "null",
-        "port": 9002,
-        "server": "138.199.35.205",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "username": "null",
-        "name": "node_0269",
-        "_ip_data": {
-          "ip": "138.199.35.205",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "Los Angeles",
-            "isp": "AS212238 Datacamp Limited",
-            "org": "AS212238 Datacamp Limited",
-            "query": "138.199.35.205",
-            "hosting": null,
-            "asn": "AS212238"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "US-San Fran-Cloudflare-http-25",
-      "type": "http",
-      "server": "172.64.69.89",
-      "port": 443,
-      "ip": "172.64.69.89",
-      "country": "美国",
-      "city": "San Francisco",
-      "isp": "AS13335 Cloudflare, Inc.",
-      "avg_delay_ms": 3024,
-      "valid_rounds": 2,
-      "total_rounds": 2,
-      "delays": [
-        2200,
-        3848
-      ],
-      "is_cf": true,
-      "raw_config": {
-        "port": 443,
-        "server": "172.64.69.89",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true,
-        "name": "node_0145",
-        "_ip_data": {
-          "ip": "172.64.69.89",
-          "info": {
-            "country": "美国",
-            "countryCode": "US",
-            "regionName": "California",
-            "city": "San Francisco",
-            "isp": "AS13335 Cloudflare, Inc.",
-            "org": "AS13335 Cloudflare, Inc.",
-            "query": "172.64.69.89",
-            "hosting": null,
-            "asn": "AS13335"
-          },
-          "is_residential": false
-        }
-      }
-    },
-    {
-      "real_name": "NL-Amsterda-Scaleway-http-26",
-      "type": "http",
-      "server": "51.159.225.197",
-      "port": 19362,
-      "ip": "51.159.225.197",
+      "ip": "130.78.27.172",
       "country": "荷兰",
-      "city": "Amsterdam",
-      "isp": "AS12876 Scaleway SAS",
-      "avg_delay_ms": 2146,
-      "valid_rounds": 2,
+      "city": "Eygelshoven",
+      "isp": "AS49592 Pipe Networks GmbH",
+      "avg_delay_ms": 1442,
+      "valid_rounds": 1,
       "total_rounds": 2,
       "delays": [
-        2228,
-        2064
+        0,
+        1442
       ],
       "is_cf": false,
       "raw_config": {
-        "port": 19362,
-        "server": "51.159.225.197",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
+        "cipher": "chacha20-ietf-poly1305",
+        "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo",
+        "port": 443,
+        "server": "a-3f5364904830.cuivert.ir",
+        "type": "ss",
         "udp": true,
-        "name": "node_0218",
+        "name": "node_0180",
         "_ip_data": {
-          "ip": "51.159.225.197",
+          "ip": "130.78.27.172",
           "info": {
             "country": "荷兰",
             "countryCode": "NL",
-            "regionName": "North Holland",
-            "city": "Amsterdam",
-            "isp": "AS12876 Scaleway SAS",
-            "org": "AS12876 Scaleway SAS",
-            "query": "51.159.225.197",
+            "regionName": "Limburg",
+            "city": "Eygelshoven",
+            "isp": "AS49592 Pipe Networks GmbH",
+            "org": "AS49592 Pipe Networks GmbH",
+            "query": "130.78.27.172",
             "hosting": null,
-            "asn": "AS12876"
+            "asn": "AS49592"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "US-San Jose-PEG-hysteria-04",
+      "type": "hysteria",
+      "server": "137.175.82.44",
+      "port": 20022,
+      "ip": "137.175.82.44",
+      "country": "美国",
+      "city": "San Jose",
+      "isp": "AS54600 PEG TECH INC",
+      "avg_delay_ms": 1500,
+      "valid_rounds": 1,
+      "total_rounds": 2,
+      "delays": [
+        0,
+        1500
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "alpn": [
+          "h3"
+        ],
+        "auth-str": "dongtaiwang.com",
+        "auth_str": "dongtaiwang.com",
+        "down": 55,
+        "port": 20022,
+        "protocol": "udp",
+        "server": "137.175.82.44",
+        "skip-cert-verify": true,
+        "type": "hysteria",
+        "udp": true,
+        "up": 11,
+        "name": "node_0449",
+        "_ip_data": {
+          "ip": "137.175.82.44",
+          "info": {
+            "country": "美国",
+            "countryCode": "US",
+            "regionName": "California",
+            "city": "San Jose",
+            "isp": "AS54600 PEG TECH INC",
+            "org": "AS54600 PEG TECH INC",
+            "query": "137.175.82.44",
+            "hosting": null,
+            "asn": "AS54600"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "US-San Jose-PEG-hysteria-05",
+      "type": "hysteria",
+      "server": "137.175.82.41",
+      "port": 25671,
+      "ip": "137.175.82.41",
+      "country": "美国",
+      "city": "San Jose",
+      "isp": "AS54600 PEG TECH INC",
+      "avg_delay_ms": 1504,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        1644,
+        1363
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "alpn": [
+          "h3"
+        ],
+        "auth-str": "dongtaiwang.com",
+        "down": "55",
+        "password": "dongtaiwang.com",
+        "port": 25671,
+        "server": "137.175.82.41",
+        "servername": "bing.com",
+        "skip-cert-verify": true,
+        "sni": "bing.com",
+        "tls": true,
+        "type": "hysteria",
+        "up": "11",
+        "x-toolall-mihomo": true,
+        "name": "node_0439",
+        "_ip_data": {
+          "ip": "137.175.82.41",
+          "info": {
+            "country": "美国",
+            "countryCode": "US",
+            "regionName": "California",
+            "city": "San Jose",
+            "isp": "AS54600 PEG TECH INC",
+            "org": "AS54600 PEG TECH INC",
+            "query": "137.175.82.41",
+            "hosting": null,
+            "asn": "AS54600"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "US-San Jose-PEG-hysteria-06",
+      "type": "hysteria",
+      "server": "38.174.184.194",
+      "port": 20022,
+      "ip": "38.174.184.194",
+      "country": "美国",
+      "city": "San Jose",
+      "isp": "AS54600 PEG TECH INC",
+      "avg_delay_ms": 1517,
+      "valid_rounds": 1,
+      "total_rounds": 2,
+      "delays": [
+        0,
+        1517
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "alpn": [
+          "h3"
+        ],
+        "auth-str": "dongtaiwang.com",
+        "auth_str": "dongtaiwang.com",
+        "down": 20,
+        "port": 20022,
+        "protocol": "udp",
+        "server": "38.174.184.194",
+        "skip-cert-verify": true,
+        "type": "hysteria",
+        "udp": true,
+        "up": 20,
+        "name": "node_0445",
+        "_ip_data": {
+          "ip": "38.174.184.194",
+          "info": {
+            "country": "美国",
+            "countryCode": "US",
+            "regionName": "California",
+            "city": "San Jose",
+            "isp": "AS54600 PEG TECH INC",
+            "org": "AS54600 PEG TECH INC",
+            "query": "38.174.184.194",
+            "hosting": null,
+            "asn": "AS54600"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "US-San Jose-PEG-hysteria-07",
+      "type": "hysteria",
+      "server": "137.175.82.43",
+      "port": 25672,
+      "ip": "137.175.82.43",
+      "country": "美国",
+      "city": "San Jose",
+      "isp": "AS54600 PEG TECH INC",
+      "avg_delay_ms": 1556,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        1676,
+        1437
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "alpn": [
+          "h3"
+        ],
+        "auth-str": "dongtaiwang.com",
+        "auth_str": "dongtaiwang.com",
+        "down": 55,
+        "port": 25672,
+        "protocol": "udp",
+        "server": "137.175.82.43",
+        "skip-cert-verify": true,
+        "type": "hysteria",
+        "udp": true,
+        "up": 11,
+        "name": "node_0447",
+        "_ip_data": {
+          "ip": "137.175.82.43",
+          "info": {
+            "country": "美国",
+            "countryCode": "US",
+            "regionName": "California",
+            "city": "San Jose",
+            "isp": "AS54600 PEG TECH INC",
+            "org": "AS54600 PEG TECH INC",
+            "query": "137.175.82.43",
+            "hosting": null,
+            "asn": "AS54600"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "US-San Jose-PEG-hysteria-08",
+      "type": "hysteria",
+      "server": "137.175.82.42",
+      "port": 25671,
+      "ip": "137.175.82.42",
+      "country": "美国",
+      "city": "San Jose",
+      "isp": "AS54600 PEG TECH INC",
+      "avg_delay_ms": 1568,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        1678,
+        1457
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "alpn": [
+          "h3"
+        ],
+        "auth-str": "dongtaiwang.com",
+        "down": "55",
+        "password": "dongtaiwang.com",
+        "port": 25671,
+        "server": "137.175.82.42",
+        "servername": "bing.com",
+        "skip-cert-verify": true,
+        "sni": "bing.com",
+        "tls": true,
+        "type": "hysteria",
+        "up": "11",
+        "x-toolall-mihomo": true,
+        "name": "node_0438",
+        "_ip_data": {
+          "ip": "137.175.82.42",
+          "info": {
+            "country": "美国",
+            "countryCode": "US",
+            "regionName": "California",
+            "city": "San Jose",
+            "isp": "AS54600 PEG TECH INC",
+            "org": "AS54600 PEG TECH INC",
+            "query": "137.175.82.42",
+            "hosting": null,
+            "asn": "AS54600"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "US-San Jose-PEG-hysteria-09",
+      "type": "hysteria",
+      "server": "137.175.82.42",
+      "port": 20022,
+      "ip": "137.175.82.42",
+      "country": "美国",
+      "city": "San Jose",
+      "isp": "AS54600 PEG TECH INC",
+      "avg_delay_ms": 1625,
+      "valid_rounds": 2,
+      "total_rounds": 2,
+      "delays": [
+        1758,
+        1492
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "alpn": [
+          "h3"
+        ],
+        "auth-str": "dongtaiwang.com",
+        "auth_str": "dongtaiwang.com",
+        "down": 20,
+        "port": 20022,
+        "protocol": "udp",
+        "server": "137.175.82.42",
+        "skip-cert-verify": true,
+        "type": "hysteria",
+        "udp": true,
+        "up": 20,
+        "name": "node_0437",
+        "_ip_data": {
+          "ip": "137.175.82.42",
+          "info": {
+            "country": "美国",
+            "countryCode": "US",
+            "regionName": "California",
+            "city": "San Jose",
+            "isp": "AS54600 PEG TECH INC",
+            "org": "AS54600 PEG TECH INC",
+            "query": "137.175.82.42",
+            "hosting": null,
+            "asn": "AS54600"
+          },
+          "is_residential": false
+        }
+      }
+    },
+    {
+      "real_name": "DE-Frankfur-AS218731-vless-10",
+      "type": "vless",
+      "server": "84.21.189.167",
+      "port": 8443,
+      "ip": "84.21.189.167",
+      "country": "德国",
+      "city": "Frankfurt am Main",
+      "isp": "AS218731 Andris Jakovlevs",
+      "avg_delay_ms": 1676,
+      "valid_rounds": 1,
+      "total_rounds": 2,
+      "delays": [
+        0,
+        1676
+      ],
+      "is_cf": false,
+      "raw_config": {
+        "client-fingerprint": "chrome",
+        "network": "xhttp",
+        "port": 8443,
+        "server": "84.21.189.167",
+        "servername": "de3.relaysurf.icu",
+        "tls": true,
+        "type": "vless",
+        "udp": true,
+        "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7",
+        "xhttp-opts": {
+          "mode": "packet-up",
+          "path": "/connect"
+        },
+        "name": "node_0219",
+        "_ip_data": {
+          "ip": "84.21.189.167",
+          "info": {
+            "country": "德国",
+            "countryCode": "DE",
+            "regionName": "Hesse",
+            "city": "Frankfurt am Main",
+            "isp": "AS218731 Andris Jakovlevs",
+            "org": "AS218731 Andris Jakovlevs",
+            "query": "84.21.189.167",
+            "hosting": null,
+            "asn": "AS218731"
           },
           "is_residential": false
         }
