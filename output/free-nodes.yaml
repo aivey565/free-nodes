@@ -5,31 +5,34 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  port: 45678
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
   udp: true
-  up: 11
-  name: US-San Jose-PEG-hysteria-01
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  name: DE-Falkenst-Hetzner-vless-01
   _ip_data:
-    ip: 137.175.82.41
+    ip: 91.98.33.152
     info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Jose
-      isp: AS54600 PEG TECH INC
-      org: AS54600 PEG TECH INC
-      query: 137.175.82.41
+      country: 德国
+      countryCode: DE
+      regionName: Saxony
+      city: Falkenstein
+      isp: AS24940 Hetzner Online GmbH
+      org: AS24940 Hetzner Online GmbH
+      query: 91.98.33.152
       hosting: null
-      asn: AS54600
+      asn: AS24940
     is_residential: false
 - alpn:
   - h3
@@ -57,67 +60,19 @@ proxies:
       hosting: null
       asn: AS54600
     is_residential: false
-- cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
-  udp: true
-  name: NL-Eygelsho-AS49592-ss-03
-  _ip_data:
-    ip: 130.78.27.172
-    info:
-      country: 荷兰
-      countryCode: NL
-      regionName: Limburg
-      city: Eygelshoven
-      isp: AS49592 Pipe Networks GmbH
-      org: AS49592 Pipe Networks GmbH
-      query: 130.78.27.172
-      hosting: null
-      asn: AS49592
-    is_residential: false
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 55
-  port: 20022
+  down: 50
+  port: 25673
   protocol: udp
-  server: 137.175.82.44
+  server: 137.175.82.41
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 11
-  name: US-San Jose-PEG-hysteria-04
-  _ip_data:
-    ip: 137.175.82.44
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Jose
-      isp: AS54600 PEG TECH INC
-      org: AS54600 PEG TECH INC
-      query: 137.175.82.44
-      hosting: null
-      asn: AS54600
-    is_residential: false
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  password: dongtaiwang.com
-  port: 25671
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-  name: US-San Jose-PEG-hysteria-05
+  up: 10
+  name: US-San Jose-PEG-hysteria-03
   _ip_data:
     ip: 137.175.82.41
     info:
@@ -131,7 +86,81 @@ proxies:
       hosting: null
       asn: AS54600
     is_residential: false
-  fingerprint: chrome
+- cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
+  name: NL-Eygelsho-AS49592-ss-04
+  _ip_data:
+    ip: 130.78.27.172
+    info:
+      country: 荷兰
+      countryCode: NL
+      regionName: Limburg
+      city: Eygelshoven
+      isp: AS49592 Pipe Networks GmbH
+      org: AS49592 Pipe Networks GmbH
+      query: 130.78.27.172
+      hosting: null
+      asn: AS49592
+    is_residential: false
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  name: DE-Falkenst-Hetzner-vless-05
+  _ip_data:
+    ip: 91.99.154.192
+    info:
+      country: 德国
+      countryCode: DE
+      regionName: Saxony
+      city: Falkenstein
+      isp: AS24940 Hetzner Online GmbH
+      org: AS24940 Hetzner Online GmbH
+      query: 91.99.154.192
+      hosting: null
+      asn: AS24940
+    is_residential: false
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  port: 45678
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+  name: US-San Jose-PEG-hysteria-06
+  _ip_data:
+    ip: 137.175.82.41
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS54600 PEG TECH INC
+      org: AS54600 PEG TECH INC
+      query: 137.175.82.41
+      hosting: null
+      asn: AS54600
+    is_residential: false
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -144,7 +173,7 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-  name: US-San Jose-PEG-hysteria-06
+  name: US-San Jose-PEG-hysteria-07
   _ip_data:
     ip: 38.174.184.194
     info:
@@ -170,7 +199,7 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-  name: US-San Jose-PEG-hysteria-07
+  name: US-San Jose-PEG-hysteria-08
   _ip_data:
     ip: 137.175.82.43
     info:
@@ -181,61 +210,6 @@ proxies:
       isp: AS54600 PEG TECH INC
       org: AS54600 PEG TECH INC
       query: 137.175.82.43
-      hosting: null
-      asn: AS54600
-    is_residential: false
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  password: dongtaiwang.com
-  port: 25671
-  server: 137.175.82.42
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-  name: US-San Jose-PEG-hysteria-08
-  _ip_data:
-    ip: 137.175.82.42
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Jose
-      isp: AS54600 PEG TECH INC
-      org: AS54600 PEG TECH INC
-      query: 137.175.82.42
-      hosting: null
-      asn: AS54600
-    is_residential: false
-  fingerprint: chrome
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  port: 20022
-  protocol: udp
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-  name: US-San Jose-PEG-hysteria-09
-  _ip_data:
-    ip: 137.175.82.42
-    info:
-      country: 美国
-      countryCode: US
-      regionName: California
-      city: San Jose
-      isp: AS54600 PEG TECH INC
-      org: AS54600 PEG TECH INC
-      query: 137.175.82.42
       hosting: null
       asn: AS54600
     is_residential: false
@@ -250,7 +224,7 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /connect
-  name: DE-Frankfur-AS218731-vless-10
+  name: DE-Frankfur-AS218731-vless-09
   _ip_data:
     ip: 84.21.189.167
     info:
@@ -265,35 +239,377 @@ proxies:
       asn: AS218731
     is_residential: false
   fingerprint: chrome
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
+  name: US-San Jose-AS2914-hysteria-10
+  _ip_data:
+    ip: 204.202.24.21
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS2914 NTT America, Inc.
+      org: AS2914 NTT America, Inc.
+      query: 204.202.24.21
+      hosting: null
+      asn: AS2914
+    is_residential: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  port: 35678
+  protocol: udp
+  server: 204.202.24.22
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
+  _from_pool: true
+  name: US-San Jose-AS2914-hysteria-11
+  _ip_data:
+    ip: 204.202.24.22
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS2914 NTT America, Inc.
+      org: AS2914 NTT America, Inc.
+      query: 204.202.24.22
+      hosting: null
+      asn: AS2914
+    is_residential: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  port: 35678
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+  _from_pool: true
+  name: US-San Jose-AS2914-hysteria-12
+  _ip_data:
+    ip: 204.202.24.20
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Jose
+      isp: AS2914 NTT America, Inc.
+      org: AS2914 NTT America, Inc.
+      query: 204.202.24.20
+      hosting: null
+      asn: AS2914
+    is_residential: true
+- type: vless
+  server: 194.147.173.117
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  network: ws
+  tls: true
+  servername: uk1.connectsuite.org
+  ws-opts:
+    path: /cdn-cgi/ws
+  name: CH-Suhr-AS6730-vless-13
+  _ip_data:
+    ip: 194.147.173.117
+    info:
+      country: 瑞士
+      countryCode: CH
+      regionName: Aargau
+      city: Suhr
+      isp: AS6730 Sunrise GmbH
+      org: AS6730 Sunrise GmbH
+      query: 194.147.173.117
+      hosting: null
+      asn: AS6730
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 64.98.50.100
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Englewoo-AS32133-http-14
+  _ip_data:
+    ip: 64.98.50.100
+    info:
+      country: 美国
+      countryCode: US
+      regionName: Colorado
+      city: Englewood
+      isp: AS32133 Ting Fiber Inc.
+      org: AS32133 Ting Fiber Inc.
+      query: 64.98.50.100
+      hosting: null
+      asn: AS32133
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Ashburn-Amazon-http-15
+  _ip_data:
+    ip: 3.224.225.34
+    info:
+      country: 美国
+      countryCode: US
+      regionName: Virginia
+      city: Ashburn
+      isp: AS14618 Amazon.com, Inc.
+      org: AS14618 Amazon.com, Inc.
+      query: 3.224.225.34
+      hosting: null
+      asn: AS14618
+    is_residential: false
+  fingerprint: chrome
+- password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+  name: US-San Fran-DigitalOcean-http-16
+  _ip_data:
+    ip: 162.243.146.243
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: San Francisco
+      isp: AS14061 DigitalOcean, LLC
+      org: AS14061 DigitalOcean, LLC
+      query: 162.243.146.243
+      hosting: null
+      asn: AS14061
+    is_residential: false
+  fingerprint: chrome
+- port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Dallas-AS29802-http-17
+  _ip_data:
+    ip: 23.133.176.14
+    info:
+      country: 美国
+      countryCode: US
+      regionName: Texas
+      city: Dallas
+      isp: AS29802 HIVELOCITY, Inc.
+      org: AS29802 HIVELOCITY, Inc.
+      query: 23.133.176.14
+      hosting: null
+      asn: AS29802
+    is_residential: false
+  fingerprint: chrome
+- port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Los Ange-Datacamp-http-18
+  _ip_data:
+    ip: 138.199.35.208
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.208
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Los Ange-Datacamp-http-19
+  _ip_data:
+    ip: 138.199.35.212
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.212
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Los Ange-Datacamp-http-20
+  _ip_data:
+    ip: 138.199.35.204
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.204
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- password: None
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Los Ange-Datacamp-http-21
+  _ip_data:
+    ip: 138.199.35.201
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.201
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Los Ange-Datacamp-http-22
+  _ip_data:
+    ip: 138.199.35.206
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.206
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
+- password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: US-Los Ange-Datacamp-http-23
+  _ip_data:
+    ip: 138.199.35.216
+    info:
+      country: 美国
+      countryCode: US
+      regionName: California
+      city: Los Angeles
+      isp: AS212238 Datacamp Limited
+      org: AS212238 Datacamp Limited
+      query: 138.199.35.216
+      hosting: null
+      asn: AS212238
+    is_residential: false
+  fingerprint: chrome
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - US-San Jose-PEG-hysteria-01
+  - DE-Falkenst-Hetzner-vless-01
   - US-San Jose-PEG-hysteria-02
-  - NL-Eygelsho-AS49592-ss-03
-  - US-San Jose-PEG-hysteria-04
-  - US-San Jose-PEG-hysteria-05
+  - US-San Jose-PEG-hysteria-03
+  - NL-Eygelsho-AS49592-ss-04
+  - DE-Falkenst-Hetzner-vless-05
   - US-San Jose-PEG-hysteria-06
   - US-San Jose-PEG-hysteria-07
   - US-San Jose-PEG-hysteria-08
-  - US-San Jose-PEG-hysteria-09
-  - DE-Frankfur-AS218731-vless-10
+  - DE-Frankfur-AS218731-vless-09
+  - US-San Jose-AS2914-hysteria-10
+  - US-San Jose-AS2914-hysteria-11
+  - US-San Jose-AS2914-hysteria-12
+  - CH-Suhr-AS6730-vless-13
+  - US-Englewoo-AS32133-http-14
+  - US-Ashburn-Amazon-http-15
+  - US-San Fran-DigitalOcean-http-16
+  - US-Dallas-AS29802-http-17
+  - US-Los Ange-Datacamp-http-18
+  - US-Los Ange-Datacamp-http-19
+  - US-Los Ange-Datacamp-http-20
+  - US-Los Ange-Datacamp-http-21
+  - US-Los Ange-Datacamp-http-22
+  - US-Los Ange-Datacamp-http-23
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - US-San Jose-PEG-hysteria-01
+  - DE-Falkenst-Hetzner-vless-01
   - US-San Jose-PEG-hysteria-02
-  - NL-Eygelsho-AS49592-ss-03
-  - US-San Jose-PEG-hysteria-04
-  - US-San Jose-PEG-hysteria-05
+  - US-San Jose-PEG-hysteria-03
+  - NL-Eygelsho-AS49592-ss-04
+  - DE-Falkenst-Hetzner-vless-05
   - US-San Jose-PEG-hysteria-06
   - US-San Jose-PEG-hysteria-07
   - US-San Jose-PEG-hysteria-08
-  - US-San Jose-PEG-hysteria-09
-  - DE-Frankfur-AS218731-vless-10
+  - DE-Frankfur-AS218731-vless-09
+  - US-San Jose-AS2914-hysteria-10
+  - US-San Jose-AS2914-hysteria-11
+  - US-San Jose-AS2914-hysteria-12
+  - CH-Suhr-AS6730-vless-13
+  - US-Englewoo-AS32133-http-14
+  - US-Ashburn-Amazon-http-15
+  - US-San Fran-DigitalOcean-http-16
+  - US-Dallas-AS29802-http-17
+  - US-Los Ange-Datacamp-http-18
+  - US-Los Ange-Datacamp-http-19
+  - US-Los Ange-Datacamp-http-20
+  - US-Los Ange-Datacamp-http-21
+  - US-Los Ange-Datacamp-http-22
+  - US-Los Ange-Datacamp-http-23
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50

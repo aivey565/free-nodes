@@ -22,9 +22,9 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -48,9 +48,9 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -74,9 +74,9 @@
           "asn": "AS7018"
         }
       },
-      "fail_days": 3,
+      "fail_days": 0,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-29"
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -101,7 +101,7 @@
           "asn": "AS11426"
         }
       },
-      "fail_days": 0,
+      "fail_days": 1,
       "first_seen": "2026-10-25",
       "last_seen": "2026-12-31"
     },
@@ -130,9 +130,9 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 0,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -166,7 +166,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -198,7 +198,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -225,125 +225,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-31"
-    },
-    {
-      "config": {
-        "port": 8090,
-        "server": "83.206.1.225",
-        "skip-cert-verify": true,
-        "tls": true,
-        "type": "http",
-        "udp": true
-      },
-      "ipinfo": {
-        "ip": "83.206.1.225",
-        "info": {
-          "country": "法国",
-          "countryCode": "FR",
-          "regionName": "Auvergne-Rhône-Alpes",
-          "city": "Vénissieux",
-          "isp": "AS3215 Orange S.A.",
-          "org": "AS3215 Orange S.A.",
-          "query": "83.206.1.225",
-          "hosting": null,
-          "asn": "AS3215"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-29",
-      "last_seen": ""
-    },
-    {
-      "config": {
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "password": "06def026-5c0e-4161-b983-54c1d700964b",
-        "port": 27456,
-        "server": "taiji.lol",
-        "skip-cert-verify": true,
-        "type": "anytls",
-        "udp": true
-      },
-      "ipinfo": {
-        "ip": "1.160.13.84",
-        "info": {
-          "country": "台湾",
-          "countryCode": "TW",
-          "regionName": "Taiwan",
-          "city": "Taipei",
-          "isp": "AS3462 Data Communication Business Group",
-          "org": "AS3462 Data Communication Business Group",
-          "query": "1.160.13.84",
-          "hosting": null,
-          "asn": "AS3462"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-29",
-      "last_seen": ""
-    },
-    {
-      "config": {
-        "password": "1a265b66-318b-45dc-abc5-7d876c7d6cf1",
-        "port": 12344,
-        "server": "see.dongliyun.click",
-        "skip-cert-verify": true,
-        "type": "anytls",
-        "udp": true
-      },
-      "ipinfo": {
-        "ip": "1.160.22.110",
-        "info": {
-          "country": "台湾",
-          "countryCode": "TW",
-          "regionName": "Taiwan",
-          "city": "Taipei",
-          "isp": "AS3462 Data Communication Business Group",
-          "org": "AS3462 Data Communication Business Group",
-          "query": "1.160.22.110",
-          "hosting": null,
-          "asn": "AS3462"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-29",
-      "last_seen": ""
-    },
-    {
-      "config": {
-        "type": "vless",
-        "server": "216.167.119.178",
-        "port": 40410,
-        "uuid": "0ef50eb6-5115-4809-8092-ae42e254aa83",
-        "network": "tcp",
-        "tls": true,
-        "servername": "explore.amd.com",
-        "reality-opts": {
-          "public-key": "wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw",
-          "short-id": "d24288ca"
-        },
-        "client-fingerprint": "firefox"
-      },
-      "ipinfo": {
-        "ip": "216.167.119.178",
-        "info": {
-          "country": "美国",
-          "countryCode": "US",
-          "regionName": "California",
-          "city": "Los Angeles",
-          "isp": "AS2914 NTT America, Inc.",
-          "org": "AS2914 NTT America, Inc.",
-          "query": "216.167.119.178",
-          "hosting": null,
-          "asn": "AS2914"
-        }
-      },
-      "fail_days": 4,
-      "first_seen": "2026-12-29",
-      "last_seen": ""
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -369,7 +251,7 @@
           "asn": "AS2914"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -405,7 +287,7 @@
       },
       "fail_days": 0,
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "config": {
@@ -427,7 +309,7 @@
           "asn": "AS4766"
         }
       },
-      "fail_days": 3,
+      "fail_days": 4,
       "first_seen": "2026-12-29",
       "last_seen": ""
     },
@@ -455,7 +337,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -484,7 +366,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -511,7 +393,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -541,7 +423,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -570,7 +452,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -599,7 +481,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -626,7 +508,7 @@
           "asn": "AS4760"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -655,7 +537,7 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 2,
+      "fail_days": 3,
       "first_seen": "2026-12-30",
       "last_seen": ""
     },
@@ -684,8 +566,43 @@
           "asn": "AS3462"
         }
       },
-      "fail_days": 1,
+      "fail_days": 2,
       "first_seen": "2026-12-31",
+      "last_seen": ""
+    },
+    {
+      "config": {
+        "network": "ws",
+        "password": "a8a9664f-4d98-49bd-8c61-be1d2af257e1",
+        "port": 443,
+        "server": "zephyr-tw1.bpca2026.top",
+        "skip-cert-verify": true,
+        "sni": "zephyr-tw1.bpca2026.top",
+        "type": "trojan",
+        "udp": true,
+        "ws-opts": {
+          "headers": {
+            "Host": "zephyr-tw1.bpca2026.top"
+          },
+          "path": "/images"
+        }
+      },
+      "ipinfo": {
+        "ip": "36.232.25.12",
+        "info": {
+          "country": "台湾",
+          "countryCode": "TW",
+          "regionName": "Taiwan",
+          "city": "Xihu",
+          "isp": "AS3462 Data Communication Business Group",
+          "org": "AS3462 Data Communication Business Group",
+          "query": "36.232.25.12",
+          "hosting": null,
+          "asn": "AS3462"
+        }
+      },
+      "fail_days": 1,
+      "first_seen": "2027-01-01",
       "last_seen": ""
     }
   ]
